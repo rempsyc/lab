@@ -11,24 +11,32 @@ share: false
 
 A **power user** knows their tools well enough to work more efficiently. That might mean adjusting an app’s settings to fit the way you work, learning a feature that saves several steps, or automating a task you do often.
 
-**Keyboard shortcuts are a good place to start.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing. Pick two shortcuts from Tier 1 that you can practise in your own work this week.
+**Keyboard shortcuts are a good place to start.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing.
 
-## Tier 1 · Everyday shortcuts
+These are shortcuts I use myself and recommend because they save me time. I’ve grouped them by when I reach for them, so you can go straight to the task you have in mind. Try two that fit your own work this week.
+
+## Everyday navigation
 
 | Shortcut | What it does |
 | --- | --- |
 | **Ctrl + F** | Find a word or phrase on a web page, in a PDF, or in a document. |
 | **Alt + Tab** | Switch between open Windows apps or windows, for example between an article and your notes. |
-| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Go to the next or previous browser tab. |
-| **Ctrl + T** / **Ctrl + W** | Open a new browser tab or close the current one. |
-| **Ctrl + Shift + T** | Reopen the most recently closed tab. Repeat to bring back earlier tabs. |
 | **Tab** / **Shift + Tab** | Move to the next or previous link, button, or form field within a window. Press **Enter** to activate a focused link or button. |
-| **Alt + D** / **Ctrl + L** | Press **Alt + D** with one hand to jump to the browser’s address bar. If Google Docs intercepts it, try **Ctrl + L**. |
-| **F11** | Toggle full screen in Chrome and other browsers that support it. This hides the browser bars, leaving more room for a PDF or a screenshot. |
+| **Esc** | Dismiss a menu or dialog, or cancel the current action where supported. |
 | **F2** | Rename the selected file or folder in Windows File Explorer. |
 | **Ctrl + Shift + Esc** | Open Task Manager directly to check what is running or close an unresponsive app. |
 
-## Tier 2 · Windows tools
+## Browser controls
+
+| Shortcut | What it does |
+| --- | --- |
+| **Ctrl + Tab** / **Ctrl + Shift + Tab** | Go to the next or previous browser tab. |
+| **Ctrl + T** / **Ctrl + W** | Open a new browser tab or close the current one. |
+| **Ctrl + Shift + T** | Reopen the most recently closed tab. Repeat to bring back earlier tabs. |
+| **Alt + D** / **Ctrl + L** | Press **Alt + D** with one hand to jump to the browser’s address bar. If Google Docs intercepts it, try **Ctrl + L**. |
+| **F11** | Toggle full screen in Chrome and other browsers that support it. This hides the browser bars, leaving more room for a PDF or a screenshot. In Chrome, press **F11** again or hold **Esc** to exit full screen. |
+
+## Windows tools
 
 | Shortcut | What it does |
 | --- | --- |
@@ -38,7 +46,7 @@ A **power user** knows their tools well enough to work more efficiently. That mi
 | **Win + .** | Open the emoji panel. Start typing to find an emoji. |
 | **Win + S** | Open Windows Search to find an app or file. |
 
-## Tier 3 · Navigate and edit text
+## Navigate and edit text
 
 | Shortcut | What it does |
 | --- | --- |
@@ -61,7 +69,7 @@ Use these on a YouTube video page when you’re outside a search box or comment 
 | **K** | Pause or resume playback. The spacebar can activate the focused player button, so **K** is the better choice when you just want to pause. |
 | **J** / **L** | Jump back or forward 10 seconds. Handy for replaying a sentence in a lecture or skipping ahead in a tutorial. |
 | **←** / **→** | Jump back or forward 5 seconds when the playback bar has focus. |
-| **F** | Enter or exit full screen for the video. |
+| **F** | Enter or exit full screen for the video. **Esc** also exits video full screen. |
 
 [See YouTube’s keyboard shortcut reference](https://support.google.com/youtube/answer/7631406?hl=en).
 

@@ -11,24 +11,32 @@ share: false
 
 Un **power user** connaît assez bien ses outils pour s’en servir plus efficacement. Ça peut vouloir dire adapter les réglages d’une application à sa façon de travailler, découvrir une fonction qui évite plusieurs étapes ou automatiser une tâche qu’on fait souvent.
 
-**Les raccourcis clavier sont un bon point de départ.** Quand on peut changer de fenêtre, retrouver un passage dans un article ou modifier une phrase sans prendre la souris ni ouvrir un menu, il est plus facile de garder le fil. Choisissez deux raccourcis du Tier 1 à essayer dans votre travail cette semaine. **Maj** désigne la touche **Shift**.
+**Les raccourcis clavier sont un bon point de départ.** Quand on peut changer de fenêtre, retrouver un passage dans un article ou modifier une phrase sans prendre la souris ni ouvrir un menu, il est plus facile de garder le fil.
 
-## Tier 1 · Les raccourcis du quotidien
+J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recommande parce qu’ils me font gagner du temps. Je les ai regroupés selon le contexte où ils me servent. Pour commencer, choisissez-en deux que vous pourrez essayer cette semaine. **Maj** désigne la touche **Shift**.
+
+## Navigation au quotidien
 
 | Raccourci | Action |
 | --- | --- |
 | **Ctrl + F** | Trouver un mot ou une expression sur une page Web, dans un PDF ou dans un document. |
 | **Alt + Tab** | Passer d’une application ou d’une fenêtre Windows à l’autre, par exemple entre un article et vos notes. |
-| **Ctrl + Tab** / **Ctrl + Maj + Tab** | Passer à l’onglet suivant ou précédent dans le navigateur. |
-| **Ctrl + T** / **Ctrl + W** | Ouvrir un nouvel onglet ou fermer l’onglet actif. |
-| **Ctrl + Maj + T** | Rouvrir le dernier onglet fermé. Répétez le raccourci pour retrouver les précédents. |
 | **Tab** / **Maj + Tab** | Passer au lien, au bouton ou au champ suivant ou précédent dans une fenêtre. Appuyez sur **Entrée** pour activer un lien ou un bouton sélectionné. |
-| **Alt + D** / **Ctrl + L** | Utilisez **Alt + D** d’une seule main pour aller à la barre d’adresse du navigateur. Si Google Docs intercepte le raccourci, essayez **Ctrl + L**. |
-| **F11** | Activer ou quitter le plein écran dans Chrome et les autres navigateurs compatibles. Les barres du navigateur disparaissent, ce qui laisse plus de place pour afficher un PDF ou prendre une capture d’écran. |
+| **Échap** (*Esc*) | Fermer un menu ou une boîte de dialogue, ou annuler l’action en cours selon l’application. |
 | **F2** | Renommer le fichier ou le dossier sélectionné dans l’Explorateur de fichiers Windows. |
 | **Ctrl + Maj + Échap** | Ouvrir le Gestionnaire des tâches pour voir les applications en cours ou fermer une application qui ne répond plus. |
 
-## Tier 2 · Les outils Windows
+## Commandes du navigateur
+
+| Raccourci | Action |
+| --- | --- |
+| **Ctrl + Tab** / **Ctrl + Maj + Tab** | Passer à l’onglet suivant ou précédent dans le navigateur. |
+| **Ctrl + T** / **Ctrl + W** | Ouvrir un nouvel onglet ou fermer l’onglet actif. |
+| **Ctrl + Maj + T** | Rouvrir le dernier onglet fermé. Répétez le raccourci pour retrouver les précédents. |
+| **Alt + D** / **Ctrl + L** | Utilisez **Alt + D** d’une seule main pour aller à la barre d’adresse du navigateur. Si Google Docs intercepte le raccourci, essayez **Ctrl + L**. |
+| **F11** | Activer ou quitter le plein écran dans Chrome et les autres navigateurs compatibles. Les barres du navigateur disparaissent, ce qui laisse plus de place pour afficher un PDF ou prendre une capture d’écran. Dans Chrome, appuyez de nouveau sur **F11** ou maintenez **Échap** pour quitter le plein écran. |
+
+## Les outils Windows
 
 | Raccourci | Action |
 | --- | --- |
@@ -38,7 +46,7 @@ Un **power user** connaît assez bien ses outils pour s’en servir plus efficac
 | **Win + .** | Ouvrir le panneau d’émojis. Tapez un mot pour trouver un émoji. |
 | **Win + S** | Ouvrir la recherche Windows pour trouver une application ou un fichier. |
 
-## Tier 3 · Naviguer dans un texte et le modifier
+## Naviguer dans un texte et le modifier
 
 | Raccourci | Action |
 | --- | --- |
@@ -61,7 +69,7 @@ Utilisez ces raccourcis sur la page d’une vidéo YouTube, avec le curseur hors
 | **K** | Mettre la vidéo en pause ou reprendre la lecture. La barre d’espacement peut activer le bouton sélectionné dans le lecteur. Pour mettre la vidéo en pause, **K** est donc plus fiable. |
 | **J** / **L** | Reculer ou avancer de 10 secondes. Pratique pour réécouter une phrase dans un cours ou avancer dans un tutoriel. |
 | **←** / **→** | Reculer ou avancer de 5 secondes lorsque la barre de lecture est sélectionnée. |
-| **F** | Activer ou quitter le plein écran de la vidéo. |
+| **F** | Activer ou quitter le plein écran de la vidéo. **Échap** permet aussi de quitter le plein écran. |
 
 [Consultez les raccourcis clavier de YouTube](https://support.google.com/youtube/answer/7631406?hl=fr).
 
