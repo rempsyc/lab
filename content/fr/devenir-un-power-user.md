@@ -24,6 +24,7 @@ Un **power user** connaît assez bien ses outils pour s’en servir plus efficac
 | **Ctrl + Maj + T** | Rouvrir le dernier onglet fermé. Répétez le raccourci pour retrouver les précédents. |
 | **Tab** / **Maj + Tab** | Passer au lien, au bouton ou au champ suivant ou précédent dans une fenêtre. Appuyez sur **Entrée** pour activer un lien ou un bouton sélectionné. |
 | **Alt + D** / **Ctrl + L** | Utilisez **Alt + D** d’une seule main pour aller à la barre d’adresse du navigateur. Si Google Docs intercepte le raccourci, essayez **Ctrl + L**. |
+| **F11** | Activer ou quitter le plein écran dans Chrome et les autres navigateurs compatibles. Les barres du navigateur disparaissent, ce qui laisse plus de place pour afficher un PDF ou prendre une capture d’écran. |
 | **F2** | Renommer le fichier ou le dossier sélectionné dans l’Explorateur de fichiers Windows. |
 | **Ctrl + Maj + Échap** | Ouvrir le Gestionnaire des tâches pour voir les applications en cours ou fermer une application qui ne répond plus. |
 
@@ -50,6 +51,19 @@ Un **power user** connaît assez bien ses outils pour s’en servir plus efficac
 | **Ctrl + Maj + ←** / **Ctrl + Maj + →** / **Ctrl + Maj + ↑** / **Ctrl + Maj + ↓** | Étendre la sélection par mots avec **←** ou **→**, ou par paragraphes avec **↑** ou **↓** dans les éditeurs compatibles. |
 
 Consultez les [raccourcis de Chrome](https://support.google.com/chrome/answer/157179?hl=fr) et les [raccourcis de Windows](https://support.microsoft.com/fr-fr/accessibility/windows/keyboard-shortcuts-in-windows). Microsoft explique aussi comment [copier du texte avec l’Outil Capture d’écran](https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots). [Le raccourci de l’extracteur de texte](https://blogs.windows.com/windows-insider/2025/05/19/announcing-windows-11-insider-preview-build-26120-4151-beta-channel/).
+
+## Raccourcis YouTube
+
+Utilisez ces raccourcis sur la page d’une vidéo YouTube, avec le curseur hors du champ de recherche ou de commentaire.
+
+| Raccourci | Action |
+| --- | --- |
+| **K** | Mettre la vidéo en pause ou reprendre la lecture. La barre d’espacement peut activer le bouton sélectionné dans le lecteur. Pour mettre la vidéo en pause, **K** est donc plus fiable. |
+| **J** / **L** | Reculer ou avancer de 10 secondes. Pratique pour réécouter une phrase dans un cours ou avancer dans un tutoriel. |
+| **←** / **→** | Reculer ou avancer de 5 secondes lorsque la barre de lecture est sélectionnée. |
+| **F** | Activer ou quitter le plein écran de la vidéo. |
+
+[Consultez les raccourcis clavier de YouTube](https://support.google.com/youtube/answer/7631406?hl=fr).
 
 ## Taper sans regarder le clavier
 

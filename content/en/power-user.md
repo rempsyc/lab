@@ -24,6 +24,7 @@ A **power user** knows their tools well enough to work more efficiently. That mi
 | **Ctrl + Shift + T** | Reopen the most recently closed tab. Repeat to bring back earlier tabs. |
 | **Tab** / **Shift + Tab** | Move to the next or previous link, button, or form field within a window. Press **Enter** to activate a focused link or button. |
 | **Alt + D** / **Ctrl + L** | Press **Alt + D** with one hand to jump to the browser’s address bar. If Google Docs intercepts it, try **Ctrl + L**. |
+| **F11** | Toggle full screen in Chrome and other browsers that support it. This hides the browser bars, leaving more room for a PDF or a screenshot. |
 | **F2** | Rename the selected file or folder in Windows File Explorer. |
 | **Ctrl + Shift + Esc** | Open Task Manager directly to check what is running or close an unresponsive app. |
 
@@ -50,6 +51,19 @@ A **power user** knows their tools well enough to work more efficiently. That mi
 | **Ctrl + Shift + ←** / **Ctrl + Shift + →** / **Ctrl + Shift + ↑** / **Ctrl + Shift + ↓** | Extend the selection by words with **←** or **→**, or by paragraphs with **↑** or **↓** in supported editors. |
 
 See the [Chrome shortcut reference](https://support.google.com/chrome/answer/157179) and the [Windows shortcut reference](https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows). Microsoft also explains how to [copy text with Snipping Tool](https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots). [Snipping Tool’s text extraction shortcut](https://blogs.windows.com/windows-insider/2025/05/19/announcing-windows-11-insider-preview-build-26120-4151-beta-channel/).
+
+## YouTube shortcuts
+
+Use these on a YouTube video page when you’re outside a search box or comment field.
+
+| Shortcut | What it does |
+| --- | --- |
+| **K** | Pause or resume playback. The spacebar can activate the focused player button, so **K** is the better choice when you just want to pause. |
+| **J** / **L** | Jump back or forward 10 seconds. Handy for replaying a sentence in a lecture or skipping ahead in a tutorial. |
+| **←** / **→** | Jump back or forward 5 seconds when the playback bar has focus. |
+| **F** | Enter or exit full screen for the video. |
+
+[See YouTube’s keyboard shortcut reference](https://support.google.com/youtube/answer/7631406?hl=en).
 
 ## Type without looking at the keyboard
 
