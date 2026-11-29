@@ -74,11 +74,11 @@ Want to turn your course outline into a weekly plan? See [Planning your universi
 
 ### How do I email an instructor for the first time?
 
-In English, “Hello Professor [Last Name]” is a reasonable opening. In French, “Bonjour,” and using vous are good defaults. Name your course or program and ask one specific question. Follow the instructor’s preference if they invite you to use their first name. If a week or so passes without a reply, a brief, polite follow-up is reasonable. If there is a deadline coming up, give the date and check the contact instructions in the course outline.
+For a first email, address the instructor by title and last name. For example, you could write “Hello Professor Thériault,” in English. In French, you could write “Bonjour Professeur Thériault,” or “Bonjour Monsieur Thériault,” and use *vous*. Name your course or program and ask one specific question. Follow the instructor’s preference if they invite you to use their first name. If a week or so passes without a reply, a brief, polite follow-up is reasonable. If there is a deadline coming up, give the date and check the contact instructions in the course outline.
 
 > **Subject — PSY [course code]: question about the assignment**
 >
-> Hello Professor [Last Name],
+> Hello Professor Thériault,
 >
 > I’m in your [course name] class. I’ve read the rubric and have a question about what you’re looking for in the methods section. Could I stop by during office hours to ask about it?
 >

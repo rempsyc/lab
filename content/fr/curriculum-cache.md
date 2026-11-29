@@ -74,11 +74,11 @@ Pour transformer votre plan de cours en horaire d’étude, consultez [Planifier
 
 ### Comment écrire à une personne enseignante pour la première fois?
 
-« Bonjour, » et le vouvoiement constituent un point de départ simple. Indiquez votre cours ou votre programme et posez une question précise. Si la personne vous invite à utiliser son prénom ou à la tutoyer, vous pouvez suivre sa préférence. En l’absence de réponse, une relance polie après environ une semaine ouvrable est raisonnable. Pour une échéance proche, précisez la date et vérifiez aussi le canal indiqué dans le plan de cours.
+Pour un premier courriel, adressez-vous à la personne par son titre et son nom de famille. Par exemple, pour écrire au professeur Thériault, vous pouvez commencer par « Bonjour Professeur Thériault, » ou « Bonjour Monsieur Thériault, ». Utilisez le vouvoiement. Indiquez votre cours ou votre programme et posez une question précise. Si la personne vous invite à utiliser son prénom ou à la tutoyer, vous pouvez suivre sa préférence. En l’absence de réponse, une relance polie après environ une semaine ouvrable est raisonnable. Pour une échéance proche, précisez la date et vérifiez aussi le canal indiqué dans le plan de cours.
 
 > **Objet — PSY [code du cours] : question sur le travail**
 >
-> Bonjour,
+> Bonjour Professeur Thériault,
 >
 > Je suis dans votre cours de [nom]. J’ai lu la grille et j’hésite sur ce que vous attendez dans la section « méthode ». Est-ce que je pourrais vous poser une courte question pendant vos disponibilités?
 >
