@@ -1,6 +1,6 @@
 ---
 title: Devenir un Power User
-summary: Raccourcis du quotidien, outils Windows, édition de texte et schéma du clavier pour apprendre à taper sans regarder.
+summary: Des façons de réduire les frictions au quotidien avec le courriel, le calendrier, les commandes vocales, les raccourcis clavier et la frappe à dix doigts.
 translationKey: power-user
 type: page
 layout: compact
@@ -9,13 +9,43 @@ reading_time: false
 share: false
 ---
 
-Un **power user** connaît assez bien ses outils pour s’en servir plus efficacement. Ça peut vouloir dire adapter les réglages d’une application à sa façon de travailler, découvrir une fonction qui évite plusieurs étapes ou automatiser une tâche qu’on fait souvent.
+Être **power user**, c’est chercher à réduire les frictions. Je repère les petites étapes que je répète souvent, comme retaper ma signature, chercher un lien de réunion ou ouvrir un menu pour une commande que j’utilise tous les jours. En sciences comportementales, le terme **sludge** désigne les frictions inutiles ou excessives qui compliquent une démarche. L’idée ici est de remarquer où ces étapes s’accumulent et d’adapter ses outils pour pouvoir se consacrer à son travail. [En savoir plus sur le sludge dans le rapport de l’OCDE](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
+
+## Signatures et modèles de réponse
+
+### Préparer des signatures pour différents contextes
+
+Dans [Outlook](https://support.microsoft.com/fr-fr/outlook/mail/how-to-add-and-change-an-email-signature-in-outlook) ou [Gmail](https://support.google.com/mail/answer/8395?hl=fr), enregistrez quelques versions de votre signature pour insérer celle qui convient au message. Voici comment j’utilise les miennes.
+
+- **Signatures par défaut en anglais et en français.** J’ai une signature standard dans chaque langue.
+- **Signature courte.** Seulement mon nom, Rémi Thériault, pour un échange rapide.
+- **Signature officielle.** Ma signature professionnelle complète, avec mon titre, mon affiliation et mes coordonnées.
+- **Prénom seulement.** On peut aussi enregistrer une version qui dit simplement « Rémi » pour les échanges plus familiers.
+
+### Enregistrer les réponses qu’on écrit souvent
+
+Si vous répondez régulièrement à la même question, gardez un modèle contenant les renseignements qui reviennent. Comme professeur, je peux réutiliser une réponse aux questions fréquentes sur le labo ou les étapes pour poser sa candidature, puis l’adapter à la situation de la personne. Aux études, on a parfois moins de réponses répétitives à envoyer, mais on peut, par exemple, adapter un même courriel de prise de contact pour écrire à des personnes susceptibles de diriger son projet.
+
+[Gmail propose des modèles sur ordinateur](https://support.google.com/mail/answer/14864208?hl=fr), et [Outlook propose aussi des modèles de messages](https://support.microsoft.com/fr-fr/outlook/send-an-email-message-based-on-a-template). La marche à suivre dans Outlook varie selon la version. Dans l’application de bureau, il m’arrive d’enregistrer **une réponse entière comme signature**. J’insère cette signature dans ma réponse, puis je personnalise le texte avant de l’envoyer.
+
+## Utiliser son calendrier avec soin
+
+- **Inscrivez chaque événement au calendrier.** Ajoutez l’adresse, le numéro du local ou le lien de réunion dès la création de l’événement pour que tout soit au même endroit.
+- **Programmez des rappels pour les échéances.** Inscrivez la date limite et prévoyez un rappel assez tôt pour avoir le temps d’agir.
+- **Gardez une trace.** Ajustez l’heure de fin si l’activité dure plus longtemps que prévu et ajoutez une courte note dans la description au besoin. Vous pourrez ensuite retrouver ce que vous avez fait et le temps que ça a pris.
+- **Utilisez un code de couleurs et regardez deux semaines à l’avance.** Donnez une couleur aux activités qui reviennent, comme les cours, les réunions du labo et les échéances. Sur deux semaines, on repère plus facilement les journées chargées et on peut s’organiser en conséquence. Avec l’habitude, on voit plus vite ce qui s’en vient. [Utiliser les catégories et les rappels dans Outlook](https://support.microsoft.com/fr-fr/outlook/training/use-calendar-categories-and-reminders-in-outlook).
+
+## Utiliser la voix quand elle fait gagner du temps
+
+En marchant, je peux demander à [Siri](https://support.apple.com/fr-ca/guide/iphone/iph0193a9d54/ios) de lancer un minuteur, d’ajouter un rappel ou un événement au calendrier, ou de me donner la météo, sans rien taper. Essayez « Lance un minuteur de 10 minutes » ou « Rappelle-moi à 16 h de vérifier l’horaire du labo ». Les autres assistants vocaux peuvent répondre à des demandes semblables. La dictée peut aussi faire gagner du temps pour prendre une note rapide. Et si vous avez envie d’écouter quelque chose, une marche ou une séance au gym peut être un bon moment pour un balado.
+
+## Raccourcis clavier
 
 **Les raccourcis clavier sont un bon point de départ.** Quand on peut changer de fenêtre, retrouver un passage dans un article ou modifier une phrase sans prendre la souris ni ouvrir un menu, il est plus facile de garder le fil.
 
 J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recommande parce qu’ils me font gagner du temps. Je les ai regroupés selon le contexte où ils me servent. Pour commencer, choisissez-en deux que vous pourrez essayer cette semaine. **Maj** désigne la touche **Shift**.
 
-## Navigation au quotidien
+### Navigation au quotidien
 
 | Raccourci | Action |
 | --- | --- |
@@ -26,7 +56,7 @@ J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recomma
 | **F2** | Renommer le fichier ou le dossier sélectionné dans l’Explorateur de fichiers Windows. |
 | **Ctrl + Maj + Échap** | Ouvrir le Gestionnaire des tâches pour voir les applications en cours ou fermer une application qui ne répond plus. |
 
-## Commandes du navigateur
+### Commandes du navigateur
 
 | Raccourci | Action |
 | --- | --- |
@@ -36,7 +66,7 @@ J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recomma
 | **Alt + D** / **Ctrl + L** | Utilisez **Alt + D** d’une seule main pour aller à la barre d’adresse du navigateur. Si Google Docs intercepte le raccourci, essayez **Ctrl + L**. |
 | **F11** | Activer ou quitter le plein écran dans Chrome et les autres navigateurs compatibles. Les barres du navigateur disparaissent, ce qui laisse plus de place pour afficher un PDF ou prendre une capture d’écran. Dans Chrome, appuyez de nouveau sur **F11** ou maintenez **Échap** pour quitter le plein écran. |
 
-## Les outils Windows
+### Les outils Windows
 
 | Raccourci | Action |
 | --- | --- |
@@ -46,7 +76,7 @@ J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recomma
 | **Win + .** | Ouvrir le panneau d’émojis. Tapez un mot pour trouver un émoji. |
 | **Win + S** | Ouvrir la recherche Windows pour trouver une application ou un fichier. |
 
-## Naviguer dans un texte et le modifier
+### Naviguer dans un texte et le modifier
 
 | Raccourci | Action |
 | --- | --- |
@@ -60,7 +90,7 @@ J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recomma
 
 Consultez les [raccourcis de Chrome](https://support.google.com/chrome/answer/157179?hl=fr) et les [raccourcis de Windows](https://support.microsoft.com/fr-fr/accessibility/windows/keyboard-shortcuts-in-windows). Microsoft explique aussi comment [copier du texte avec l’Outil Capture d’écran](https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots). [Le raccourci de l’extracteur de texte](https://blogs.windows.com/windows-insider/2025/05/19/announcing-windows-11-insider-preview-build-26120-4151-beta-channel/).
 
-## Raccourcis YouTube
+### Raccourcis YouTube
 
 Utilisez ces raccourcis sur la page d’une vidéo YouTube, avec le curseur hors du champ de recherche ou de commentaire.
 

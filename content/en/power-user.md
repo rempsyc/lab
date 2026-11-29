@@ -1,6 +1,6 @@
 ---
 title: Become a Power User
-summary: Everyday shortcuts, built-in Windows tools, text editing, and a finger map for learning to touch-type.
+summary: Ways to reduce everyday friction with email, calendars, voice commands, keyboard shortcuts, and touch typing.
 translationKey: power-user
 type: page
 layout: compact
@@ -9,13 +9,43 @@ reading_time: false
 share: false
 ---
 
-A **power user** knows their tools well enough to work more efficiently. That might mean adjusting an app’s settings to fit the way you work, learning a feature that saves several steps, or automating a task you do often.
+Being a **power user** is about reducing friction. I look for small steps I repeat often, such as typing the same sign-off, hunting for a meeting link, or opening a menu for a command I use every day. In behavioural science, **sludge** refers to unnecessary or excessive friction that makes it harder to get something done. Here, the idea is to notice where those extra steps add up and set up your tools so you can get on with the work. [Read more about sludge in the OECD’s guide](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
+
+## Email signatures and reply templates
+
+### Set up signatures for different situations
+
+In [Outlook](https://support.microsoft.com/en-us/outlook/mail/how-to-add-and-change-an-email-signature-in-outlook) or [Gmail](https://support.google.com/mail/answer/8395?hl=en), save a few versions of your signature so you can insert the one that fits the message. Here’s how I use mine.
+
+- **English and French defaults.** I have a standard signature in each language.
+- **Short.** Just my name, Rémi Thériault, for a quick exchange.
+- **Formal.** My full professional signature, with my role, affiliation, and contact information.
+- **First name only.** You can also save a version that simply says “Rémi” for familiar exchanges.
+
+### Save replies you write often
+
+If you regularly answer the same question, save a draft reply with the information you usually need to share. As a professor, I can reuse wording for recurring questions about the lab or the steps to apply, then adapt it to the person’s situation. Even if you’re a student and send fewer repeat replies, you might have a standard note you adapt when contacting potential supervisors.
+
+[Gmail has reusable templates on desktop](https://support.google.com/mail/answer/14864208?hl=en), and [Outlook has message templates](https://support.microsoft.com/en-us/outlook/send-an-email-message-based-on-a-template). The Outlook workflow depends on your version. On Outlook desktop, I sometimes save the **whole reply as a signature**. I insert that signature into my reply, then personalize it before sending.
+
+## Use your calendar deliberately
+
+- **Put every event on the calendar.** Add the street address, room number, or meeting link when you create the entry so it’s there when you need it.
+- **Use reminders for deadlines.** Put the due date on the calendar and set a reminder early enough to leave yourself time to act.
+- **Keep a record.** Update the time if an event runs longer than expected and add a short note in its description when useful. Later, you can look back at what you did and how long it took.
+- **Use consistent colours and look two weeks ahead.** Give recurring types of events, such as teaching, lab meetings, and deadlines, their own colours. Looking across the next two weeks makes it easier to spot a busy stretch and plan around it. With practice, you get quicker at reading the week ahead. [Set categories and reminders in Outlook](https://support.microsoft.com/en-us/outlook/training/use-calendar-categories-and-reminders-in-outlook).
+
+## Use voice commands when they save a step
+
+While I’m walking, I can ask [Siri](https://support.apple.com/en-ca/guide/iphone/iph0193a9d54/ios) to start a timer, set a reminder, add a calendar event, or tell me the weather without typing. Try requests like “Set a timer for 10 minutes” or “Remind me at 4 p.m. to check the lab schedule.” You can make similar requests with other phone assistants. Dictation can also save time when you want to capture a quick note. And if you feel like listening to something, a walk or a workout can be a good time for a podcast.
+
+## Keyboard shortcuts
 
 **Keyboard shortcuts are a good place to start.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing.
 
 These are shortcuts I use myself and recommend because they save me time. I’ve grouped them by when I reach for them, so you can go straight to the task you have in mind. Try two that fit your own work this week.
 
-## Everyday navigation
+### Everyday navigation
 
 | Shortcut | What it does |
 | --- | --- |
@@ -26,7 +56,7 @@ These are shortcuts I use myself and recommend because they save me time. I’ve
 | **F2** | Rename the selected file or folder in Windows File Explorer. |
 | **Ctrl + Shift + Esc** | Open Task Manager directly to check what is running or close an unresponsive app. |
 
-## Browser controls
+### Browser controls
 
 | Shortcut | What it does |
 | --- | --- |
@@ -36,7 +66,7 @@ These are shortcuts I use myself and recommend because they save me time. I’ve
 | **Alt + D** / **Ctrl + L** | Press **Alt + D** with one hand to jump to the browser’s address bar. If Google Docs intercepts it, try **Ctrl + L**. |
 | **F11** | Toggle full screen in Chrome and other browsers that support it. This hides the browser bars, leaving more room for a PDF or a screenshot. In Chrome, press **F11** again or hold **Esc** to exit full screen. |
 
-## Windows tools
+### Windows tools
 
 | Shortcut | What it does |
 | --- | --- |
@@ -46,7 +76,7 @@ These are shortcuts I use myself and recommend because they save me time. I’ve
 | **Win + .** | Open the emoji panel. Start typing to find an emoji. |
 | **Win + S** | Open Windows Search to find an app or file. |
 
-## Navigate and edit text
+### Navigate and edit text
 
 | Shortcut | What it does |
 | --- | --- |
@@ -60,7 +90,7 @@ These are shortcuts I use myself and recommend because they save me time. I’ve
 
 See the [Chrome shortcut reference](https://support.google.com/chrome/answer/157179) and the [Windows shortcut reference](https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows). Microsoft also explains how to [copy text with Snipping Tool](https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots). [Snipping Tool’s text extraction shortcut](https://blogs.windows.com/windows-insider/2025/05/19/announcing-windows-11-insider-preview-build-26120-4151-beta-channel/).
 
-## YouTube shortcuts
+### YouTube shortcuts
 
 Use these on a YouTube video page when you’re outside a search box or comment field.
 
