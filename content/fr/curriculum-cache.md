@@ -126,11 +126,25 @@ Certains doctorats cliniques québécois, dont le D.Psy. de l’UQAR à Rimouski
 
 [Doctorat à l’UQAR](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Diplômes donnant accès au permis au Québec](https://www.ordrepsy.qc.ca/fr/permis-psychologue-diplome-quebecois) · [Devenir psychologue au Canada](https://cpa.ca/students/career/becomingapsychologist/)
 
+### Comment se déroule le doctorat en psychologie?
+
+Le déroulement varie selon le programme. À l’UQAR, le **D.Psy. s’échelonne sur quatre ans à temps complet**, incluant les trimestres d’été. La formation de 120 crédits combine des cours, un projet de recherche encadré qui mène à l’essai doctoral, un stage sous l’égide de la Clinique universitaire de psychologie et deux internats en milieu de pratique, en troisième et en quatrième années. L’essai avance tout au long de la formation, en parallèle des cours et de la pratique clinique supervisée.
+
+[Structure et cheminement du D.Psy. de l’UQAR](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/)
+
 ### Qu’est-ce qu’un dossier admissible? Qu’est-ce qui le rend compétitif?
 
 L’admissibilité répond aux conditions minimales publiées. La sélection compare les candidatures admissibles selon les critères et les places du programme. Pour chaque programme visé, vérifiez les cours requis, la moyenne minimale, la marche à suivre pour trouver une direction de recherche, les expériences évaluées, les références et les échéances. Le D.Psy. de l’UQAR exige notamment les 42 crédits de base en psychologie et l’accord d’une direction de recherche. L’UQAR publie aussi le statut d’ouverture aux candidatures internationales. Si vous avez étudié hors Québec ou si vous étudiez au Canada avec un statut international, demandez au programme comment ses règles s’appliquent à votre situation. L’équivalence des cours et l’admissibilité selon le statut sont deux questions distinctes.
 
 [Conditions officielles du D.Psy. de l’UQAR](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Guide pour une demande de direction au D.Psy. auprès du professeur Thériault]({{< relref "candidatures-dpsy.md" >}})
+
+### Une expérience de recherche dans un domaine connexe peut-elle compter?
+
+Oui, une expérience en travail social, en sciences de la santé, en psychosociologie, en sociologie ou en éducation peut être pertinente. Le D.Psy. de l’UQAR évalue l’expérience en recherche dans le dossier de candidature. Pour faire valoir une expérience, expliquez la question étudiée, votre rôle et ce que vous avez appris à faire. Par exemple, dans un projet en travail social, vous avez peut-être mené des entretiens, codé des réponses ou contribué à l’analyse. Montrez comment ces compétences pourraient vous servir en recherche en psychologie.
+
+Le comité évalue chaque expérience selon les critères du programme. Les préalables en psychologie s’appliquent aussi.
+
+[Critères de sélection du D.Psy. de l’UQAR](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Accéder à une expérience de recherche]({{< relref "acces-experience-recherche.md" >}})
 
 ### À qui demander des lettres de recommandation, et quand?
 

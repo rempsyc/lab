@@ -126,11 +126,25 @@ Some Québec clinical doctorates, including UQAR’s PsyD in Rimouski, accept ap
 
 [UQAR psychology doctorate](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Degrees leading to licensure in Québec](https://www.ordrepsy.qc.ca/fr/permis-psychologue-diplome-quebecois) · [Becoming a psychologist in Canada](https://cpa.ca/students/career/becomingapsychologist/)
 
+### What does a doctorate in psychology involve?
+
+The structure varies by program. At UQAR, the **PsyD is designed as four years of full-time study**, including summer terms. The 120-credit program combines coursework, a supervised research project that leads to a doctoral essay, a practicum through the university psychology clinic, and two internships in practice settings in the third and fourth years. Students work on their doctoral essay throughout the program alongside coursework and supervised clinical training.
+
+[UQAR PsyD structure and course sequence (in French)](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/)
+
 ### What makes me eligible? What makes my application competitive?
 
 Eligibility means meeting the published minimum requirements. Selection compares eligible applications against the program’s criteria and available places. For each program, check required courses, minimum GPA, how to secure a research supervisor, what experiences count, reference requirements, and deadlines. UQAR’s PsyD requires, among other things, 42 credits of foundational psychology and acceptance by a research supervisor. UQAR also publishes whether the program is open to international applicants. If you studied outside Québec or are studying in Canada with international student status, ask the program how its rules apply to you. Course equivalency and eligibility based on applicant status are separate questions.
 
 [Official UQAR PsyD requirements](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Guide to requesting PsyD supervision with Professor Thériault]({{< relref "psyd-applicants.md" >}})
+
+### Can research experience in a related field count?
+
+Yes. Experience in social work, health sciences, psychosociology, sociology, or education can be relevant. UQAR’s PsyD considers research experience when reviewing applications. To explain what you bring, describe the research question, your role, and what you learned to do. For example, in a social work project you might have conducted interviews, coded responses, or helped analyze data. Explain how those skills could help you do research in psychology.
+
+The admissions committee evaluates each experience against the program’s criteria. The psychology prerequisites still apply.
+
+[UQAR PsyD selection criteria (in French)](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Accessing research experience]({{< relref "research-experience-access.md" >}})
 
 ### Who should I ask for recommendation letters, and when?
 
