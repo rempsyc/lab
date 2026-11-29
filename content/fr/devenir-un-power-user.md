@@ -9,20 +9,18 @@ reading_time: false
 share: false
 ---
 
-Être **power user**, c’est chercher à réduire les frictions. Je repère les petites étapes que je répète souvent, comme retaper ma signature, chercher un lien de réunion ou ouvrir un menu pour une commande que j’utilise tous les jours. En sciences comportementales, le terme **sludge** désigne les frictions inutiles ou excessives qui compliquent une démarche. L’idée ici est de remarquer où ces étapes s’accumulent et d’adapter ses outils pour pouvoir se consacrer à son travail. [En savoir plus sur le sludge dans le rapport de l’OCDE](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
+Être un **power user**, c’est chercher à réduire les frictions. Je repère les petites étapes que je répète souvent, comme retaper ma signature, chercher un lien de réunion ou ouvrir un menu pour une commande que j’utilise tous les jours. En sciences comportementales, le terme **sludge** désigne les frictions inutiles ou excessives qui compliquent une démarche. L’idée ici est de remarquer où ces étapes s’accumulent et d’adapter ses outils pour pouvoir se consacrer à son travail. [En savoir plus sur le sludge dans le rapport de l’OCDE](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
 
-## Signatures et modèles de réponse
-
-### Préparer des signatures pour différents contextes
+## Signatures de courriel
 
 Dans [Outlook](https://support.microsoft.com/fr-fr/outlook/mail/how-to-add-and-change-an-email-signature-in-outlook) ou [Gmail](https://support.google.com/mail/answer/8395?hl=fr), enregistrez quelques versions de votre signature pour insérer celle qui convient au message. Voici comment j’utilise les miennes.
 
 - **Signatures par défaut en anglais et en français.** J’ai une signature standard dans chaque langue.
-- **Signature courte.** Seulement mon nom, Rémi Thériault, pour un échange rapide.
+- **Signature courte.** Juste **R**, la première lettre de mon prénom, pour un échange rapide.
 - **Signature officielle.** Ma signature professionnelle complète, avec mon titre, mon affiliation et mes coordonnées.
 - **Prénom seulement.** On peut aussi enregistrer une version qui dit simplement « Rémi » pour les échanges plus familiers.
 
-### Enregistrer les réponses qu’on écrit souvent
+## Modèles de réponse par courriel
 
 Si vous répondez régulièrement à la même question, gardez un modèle contenant les renseignements qui reviennent. Comme professeur, je peux réutiliser une réponse aux questions fréquentes sur le labo ou les étapes pour poser sa candidature, puis l’adapter à la situation de la personne. Aux études, on a parfois moins de réponses répétitives à envoyer, mais on peut, par exemple, adapter un même courriel de prise de contact pour écrire à des personnes susceptibles de diriger son projet.
 
@@ -33,7 +31,7 @@ Si vous répondez régulièrement à la même question, gardez un modèle conten
 - **Inscrivez chaque événement au calendrier.** Ajoutez l’adresse, le numéro du local ou le lien de réunion dès la création de l’événement pour que tout soit au même endroit.
 - **Programmez des rappels pour les échéances.** Inscrivez la date limite et prévoyez un rappel assez tôt pour avoir le temps d’agir.
 - **Gardez une trace.** Ajustez l’heure de fin si l’activité dure plus longtemps que prévu et ajoutez une courte note dans la description au besoin. Vous pourrez ensuite retrouver ce que vous avez fait et le temps que ça a pris.
-- **Utilisez un code de couleurs et regardez deux semaines à l’avance.** Donnez une couleur aux activités qui reviennent, comme les cours, les réunions du labo et les échéances. Sur deux semaines, on repère plus facilement les journées chargées et on peut s’organiser en conséquence. Avec l’habitude, on voit plus vite ce qui s’en vient. [Utiliser les catégories et les rappels dans Outlook](https://support.microsoft.com/fr-fr/outlook/training/use-calendar-categories-and-reminders-in-outlook).
+- **Codez par couleur la semaine en cours et la suivante.** Dans Outlook, j’affiche la semaine en cours sur la première rangée et la suivante sur la deuxième, à raison de sept jours par rangée. J’attribue des couleurs différentes aux cours, aux réunions du labo et aux échéances pour voir d’un coup d’œil ce qui s’en vient et m’organiser en fonction des journées chargées. [Utiliser les catégories et les rappels dans Outlook](https://support.microsoft.com/fr-fr/outlook/training/use-calendar-categories-and-reminders-in-outlook).
 
 ## Utiliser la voix quand elle fait gagner du temps
 
@@ -41,7 +39,7 @@ En marchant, je peux demander à [Siri](https://support.apple.com/fr-ca/guide/ip
 
 ## Raccourcis clavier
 
-**Les raccourcis clavier sont un bon point de départ.** Quand on peut changer de fenêtre, retrouver un passage dans un article ou modifier une phrase sans prendre la souris ni ouvrir un menu, il est plus facile de garder le fil.
+**Les raccourcis clavier permettent de réduire le nombre de clics.** Quand on peut changer de fenêtre, retrouver un passage dans un article ou modifier une phrase sans prendre la souris ni ouvrir un menu, il est plus facile de garder le fil.
 
 J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recommande parce qu’ils me font gagner du temps. Je les ai regroupés selon le contexte où ils me servent. Pour commencer, choisissez-en deux que vous pourrez essayer cette semaine. **Maj** désigne la touche **Shift**.
 

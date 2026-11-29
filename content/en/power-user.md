@@ -11,18 +11,16 @@ share: false
 
 Being a **power user** is about reducing friction. I look for small steps I repeat often, such as typing the same sign-off, hunting for a meeting link, or opening a menu for a command I use every day. In behavioural science, **sludge** refers to unnecessary or excessive friction that makes it harder to get something done. Here, the idea is to notice where those extra steps add up and set up your tools so you can get on with the work. [Read more about sludge in the OECD’s guide](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
 
-## Email signatures and reply templates
-
-### Set up signatures for different situations
+## Email signatures
 
 In [Outlook](https://support.microsoft.com/en-us/outlook/mail/how-to-add-and-change-an-email-signature-in-outlook) or [Gmail](https://support.google.com/mail/answer/8395?hl=en), save a few versions of your signature so you can insert the one that fits the message. Here’s how I use mine.
 
 - **English and French defaults.** I have a standard signature in each language.
-- **Short.** Just my name, Rémi Thériault, for a quick exchange.
+- **Short.** Just **R**, the first letter of my first name, for a quick exchange.
 - **Formal.** My full professional signature, with my role, affiliation, and contact information.
 - **First name only.** You can also save a version that simply says “Rémi” for familiar exchanges.
 
-### Save replies you write often
+## Email reply templates
 
 If you regularly answer the same question, save a draft reply with the information you usually need to share. As a professor, I can reuse wording for recurring questions about the lab or the steps to apply, then adapt it to the person’s situation. Even if you’re a student and send fewer repeat replies, you might have a standard note you adapt when contacting potential supervisors.
 
@@ -33,7 +31,7 @@ If you regularly answer the same question, save a draft reply with the informati
 - **Put every event on the calendar.** Add the street address, room number, or meeting link when you create the entry so it’s there when you need it.
 - **Use reminders for deadlines.** Put the due date on the calendar and set a reminder early enough to leave yourself time to act.
 - **Keep a record.** Update the time if an event runs longer than expected and add a short note in its description when useful. Later, you can look back at what you did and how long it took.
-- **Use consistent colours and look two weeks ahead.** Give recurring types of events, such as teaching, lab meetings, and deadlines, their own colours. Looking across the next two weeks makes it easier to spot a busy stretch and plan around it. With practice, you get quicker at reading the week ahead. [Set categories and reminders in Outlook](https://support.microsoft.com/en-us/outlook/training/use-calendar-categories-and-reminders-in-outlook).
+- **Colour-code this week and next week.** In Outlook, I display the current week on the first row and the following week on the second, with seven days per row. I give classes, lab meetings, and deadlines different colours so I can see what’s coming at a glance and plan around busy days. [Set categories and reminders in Outlook](https://support.microsoft.com/en-us/outlook/training/use-calendar-categories-and-reminders-in-outlook).
 
 ## Use voice commands when they save a step
 
@@ -41,7 +39,7 @@ While I’m walking, I can ask [Siri](https://support.apple.com/en-ca/guide/ipho
 
 ## Keyboard shortcuts
 
-**Keyboard shortcuts are a good place to start.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing.
+**Use keyboard shortcuts to cut down on clicks.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing.
 
 These are shortcuts I use myself and recommend because they save me time. I’ve grouped them by when I reach for them, so you can go straight to the task you have in mind. Try two that fit your own work this week.
 
