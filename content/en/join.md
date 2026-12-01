@@ -23,9 +23,9 @@ Research inquiries are considered individually as supervision capacity and resou
 
 {{< join_section title="SAGE Community" >}}
 
-Looking for conversation, peer learning, and people with shared interests? Join the **[SAGE Community](../community/)**: weekly gatherings, book and paper discussions, workshops, peer feedback, and opportunity announcements. Members are welcome to propose and lead activities. These open lab meetings welcome everyone interested, primarily around UQAR Rimouski. **Meetings are now open: Fridays, 11:30 a.m.–12:30 p.m., in room U-1170 at UQAR in Rimouski.** See the **[official meeting schedule](https://docs.google.com/document/d/1J2JvREqPlUjYzLAIBxFV16S8GP3jlezXFQ67zFA2FQI/edit?usp=sharing)** for upcoming topics and activities. You can request mailing-list membership by email through the community page. Community participation carries no research responsibilities and is separate from applying for a research role.
+Looking for conversation, peer learning, and people with shared interests? Join the **[SAGE Community](../community/)**: weekly gatherings, book and paper discussions, workshops, peer feedback, and opportunity announcements. Members are welcome to propose and lead activities. These open lab meetings welcome everyone interested, primarily around UQAR Rimouski. **Meetings are now open: Fridays, 11:30 a.m.–12:30 p.m., in room U-1032 at UQAR in Rimouski.** See the **[official meeting schedule](https://docs.google.com/document/d/1J2JvREqPlUjYzLAIBxFV16S8GP3jlezXFQ67zFA2FQI/edit?usp=sharing)** for upcoming topics and activities. Community participation carries no research responsibilities and is separate from applying for a research role.
 
-To join the **SAGE Community announcement list**, email [labosage@uqar.ca](mailto:labosage@uqar.ca?subject=SAGE%20Community%20%E2%80%94%20Join%20the%20mailing%20list) and ask to be added. You will receive meeting topics, practical details, activities, and relevant funding and research opportunities. To unsubscribe, simply email the same address and ask to be removed.
+To receive email announcements, [join the SAGE Community on Google Groups](https://groups.google.com/g/communaute-sage/). Sign in to your Google Account, then join or request to join using the option shown.
 
 {{< /join_section >}}
 

@@ -9,7 +9,7 @@ reading_time: false
 share: false
 ---
 
-**The SAGE Lab’s open meetings are now open to everyone!** Join us **Fridays, 11:30 a.m.–12:30 p.m., in room U-1170 at UQAR in Rimouski**. Anyone interested in psychology, philosophy, science, and thoughtful conversation is welcome, including people beyond the UQAR student community.
+**The SAGE Lab’s open meetings are now open to everyone!** Join us **Fridays, 11:30 a.m.–12:30 p.m., in room U-1032 at UQAR in Rimouski**. Anyone interested in psychology, philosophy, science, and thoughtful conversation is welcome, including people beyond the UQAR student community.
 
 See the **[official meeting schedule](https://docs.google.com/document/d/1J2JvREqPlUjYzLAIBxFV16S8GP3jlezXFQ67zFA2FQI/edit?usp=sharing)** for upcoming topics and activities.
 
@@ -52,9 +52,9 @@ Prof. Thériault plans to participate and may offer occasional talks or advice. 
 
 ## Stay connected
 
-To join the **SAGE Community announcement list**, email [labosage@uqar.ca](mailto:labosage@uqar.ca?subject=SAGE%20Community%20%E2%80%94%20Join%20the%20mailing%20list) and ask to be added. You will receive meeting topics, practical details, activities, and relevant funding and research opportunities.
+To receive email announcements, [join the SAGE Community on Google Groups](https://groups.google.com/g/communaute-sage/). Sign in to your Google Account, then join or request to join using the option shown. The group shares meeting topics, practical details, and funding and research opportunities.
 
-To unsubscribe, simply email the same address and ask to be removed.
+You can change your email preferences or leave the group in Google Groups.
 
 ## Community and research participation
 

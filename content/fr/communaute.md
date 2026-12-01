@@ -9,7 +9,7 @@ reading_time: false
 share: false
 ---
 
-**Les rencontres ouvertes du Labo SAGE accueillent maintenant tout le monde!** Joignez-vous à nous **les vendredis, de 11 h 30 à 12 h 30, au local U-1170 de l’UQAR à Rimouski**. Toute personne intéressée par la psychologie, la philosophie, les sciences et les échanges d’idées est la bienvenue, y compris au-delà de la communauté étudiante de l’UQAR.
+**Les rencontres ouvertes du Labo SAGE accueillent maintenant tout le monde!** Joignez-vous à nous **les vendredis, de 11 h 30 à 12 h 30, au local U-1032 de l’UQAR à Rimouski**. Toute personne intéressée par la psychologie, la philosophie, les sciences et les échanges d’idées est la bienvenue, y compris au-delà de la communauté étudiante de l’UQAR.
 
 Consultez le **[calendrier officiel des rencontres](https://docs.google.com/document/d/1J2JvREqPlUjYzLAIBxFV16S8GP3jlezXFQ67zFA2FQI/edit?usp=sharing)** pour connaître les sujets et les activités à venir.
 
@@ -52,9 +52,9 @@ Le Prof. Thériault prévoit participer et pourrait proposer des conférences ou
 
 ## Garder le contact
 
-Pour rejoindre la **liste d’annonces de la Communauté SAGE**, écrivez à [labosage@uqar.ca](mailto:labosage@uqar.ca?subject=Communaut%C3%A9%20SAGE%20%E2%80%94%20Inscription%20%C3%A0%20la%20liste) en demandant à être ajouté à la liste. Vous recevrez les sujets des rencontres, les renseignements pratiques, les activités et les possibilités de financement et de recherche pertinentes.
+Pour recevoir les annonces par courriel, [rejoignez la Communauté SAGE sur Google Groups](https://groups.google.com/g/communaute-sage/). Connectez-vous à votre compte Google, puis choisissez de rejoindre le groupe ou de demander à le rejoindre, selon l’option affichée. Vous y trouverez les sujets des rencontres, les renseignements pratiques et les possibilités de financement et de recherche.
 
-Pour vous désinscrire, écrivez simplement à la même adresse en demandant votre retrait.
+Vous pouvez modifier vos préférences de courriel ou quitter le groupe dans Google Groups.
 
 ## Communauté et participation à la recherche
 
