@@ -1,6 +1,6 @@
 ---
 title: Become a Power User
-summary: Everyday shortcuts, built-in Windows tools, text editing, and a finger map for learning to touch-type.
+summary: Ways to reduce everyday friction with email, calendars, voice commands, keyboard shortcuts, and touch typing.
 translationKey: power-user
 type: page
 layout: compact
@@ -9,23 +9,62 @@ reading_time: false
 share: false
 ---
 
-A **power user** knows their tools well enough to work more efficiently. That might mean adjusting an app’s settings to fit the way you work, learning a feature that saves several steps, or automating a task you do often.
+Being a **power user** is about reducing friction. I look for small steps I repeat often, such as typing the same sign-off, hunting for a meeting link, or opening a menu for a command I use every day. In behavioural science, **sludge** refers to unnecessary or excessive friction that makes it harder to get something done. Here, the idea is to notice where those extra steps add up and set up your tools so you can get on with the work. [Read more about sludge in the OECD’s guide](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
 
-**Keyboard shortcuts are a good place to start.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing. Pick two shortcuts from Tier 1 that you can practise in your own work this week.
+## Email signatures
 
-## Tier 1 · Everyday shortcuts
+In [Outlook](https://support.microsoft.com/en-us/outlook/mail/how-to-add-and-change-an-email-signature-in-outlook) or [Gmail](https://support.google.com/mail/answer/8395?hl=en), save a few versions of your signature so you can insert the one that fits the message. Here’s how I use mine.
+
+- **English and French defaults.** I have a standard signature in each language.
+- **Short.** Just **R**, the first letter of my first name, for a quick exchange.
+- **Formal.** My full professional signature, with my role, affiliation, and contact information.
+- **First name only.** You can also save a version that simply says “Rémi” for familiar exchanges.
+
+## Email reply templates
+
+If you regularly answer the same question, save a draft reply with the information you usually need to share. As a professor, I can reuse wording for recurring questions about the lab or the steps to apply, then adapt it to the person’s situation. Even if you’re a student and send fewer repeat replies, you might have a standard note you adapt when contacting potential supervisors.
+
+[Gmail has reusable templates on desktop](https://support.google.com/mail/answer/14864208?hl=en), and [Outlook has message templates](https://support.microsoft.com/en-us/outlook/send-an-email-message-based-on-a-template). The Outlook workflow depends on your version. On Outlook desktop, I sometimes save the **whole reply as a signature**. I insert that signature into my reply, then personalize it before sending.
+
+## Use your calendar deliberately
+
+- **Put every event on the calendar.** Add the street address, room number, or meeting link when you create the entry so it’s there when you need it.
+- **Use reminders for deadlines.** Put the due date on the calendar and set a reminder early enough to leave yourself time to act.
+- **Keep a record.** Update the time if an event runs longer than expected and add a short note in its description when useful. Later, you can look back at what you did and how long it took.
+- **Colour-code this week and next week.** In Outlook, I display the current week on the first row and the following week on the second, with seven days per row. I give classes, lab meetings, and deadlines different colours so I can see what’s coming at a glance and plan around busy days. [Set categories and reminders in Outlook](https://support.microsoft.com/en-us/outlook/training/use-calendar-categories-and-reminders-in-outlook).
+
+## Use voice commands when they save a step
+
+While I’m walking, I can ask [Siri](https://support.apple.com/en-ca/guide/iphone/iph0193a9d54/ios) to start a timer, set a reminder, add a calendar event, or tell me the weather without typing. Try requests like “Set a timer for 10 minutes” or “Remind me at 4 p.m. to check the lab schedule.” You can make similar requests with other phone assistants. Dictation can also save time when you want to capture a quick note. And if you feel like listening to something, a walk or a workout can be a good time for a podcast.
+
+## Keyboard shortcuts
+
+**Use keyboard shortcuts to cut down on clicks.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing.
+
+These are shortcuts I use myself and recommend because they save me time. I’ve grouped them by when I reach for them, so you can go straight to the task you have in mind. Try two that fit your own work this week.
+
+### Everyday navigation
 
 | Shortcut | What it does |
 | --- | --- |
 | **Ctrl + F** | Find a word or phrase on a web page, in a PDF, or in a document. |
 | **Alt + Tab** | Switch between open Windows apps or windows, for example between an article and your notes. |
+| **Tab** / **Shift + Tab** | Move to the next or previous link, button, or form field within a window. Press **Enter** to activate a focused link or button. |
+| **Esc** | Dismiss a menu or dialog, or cancel the current action where supported. |
+| **F2** | Rename the selected file or folder in Windows File Explorer. |
+| **Ctrl + Shift + Esc** | Open Task Manager directly to check what is running or close an unresponsive app. |
+
+### Browser controls
+
+| Shortcut | What it does |
+| --- | --- |
 | **Ctrl + Tab** / **Ctrl + Shift + Tab** | Go to the next or previous browser tab. |
 | **Ctrl + T** / **Ctrl + W** | Open a new browser tab or close the current one. |
 | **Ctrl + Shift + T** | Reopen the most recently closed tab. Repeat to bring back earlier tabs. |
-| **F2** | Rename the selected file or folder in Windows File Explorer. |
 | **Alt + D** / **Ctrl + L** | Press **Alt + D** with one hand to jump to the browser’s address bar. If Google Docs intercepts it, try **Ctrl + L**. |
+| **F11** | Toggle full screen in Chrome and other browsers that support it. This hides the browser bars, leaving more room for a PDF or a screenshot. In Chrome, press **F11** again or hold **Esc** to exit full screen. |
 
-## Tier 2 · Windows tools
+### Windows tools
 
 | Shortcut | What it does |
 | --- | --- |
@@ -35,7 +74,7 @@ A **power user** knows their tools well enough to work more efficiently. That mi
 | **Win + .** | Open the emoji panel. Start typing to find an emoji. |
 | **Win + S** | Open Windows Search to find an app or file. |
 
-## Tier 3 · Navigate and edit text
+### Navigate and edit text
 
 | Shortcut | What it does |
 | --- | --- |
@@ -45,9 +84,22 @@ A **power user** knows their tools well enough to work more efficiently. That mi
 | **Ctrl + ←** / **Ctrl + →** | Move left or right one word at a time while editing text. |
 | **Ctrl + Home** / **Ctrl + End** | Jump to the beginning or end of a document. |
 | **Ctrl + ↑** / **Ctrl + ↓** | Move up or down by paragraph in editors that support it. |
-| **Ctrl + Shift + ←** / **Ctrl + Shift + →** | Extend the selection by a word. The same idea works with ↑ and ↓ in supported editors. |
+| **Ctrl + Shift + ←** / **Ctrl + Shift + →** / **Ctrl + Shift + ↑** / **Ctrl + Shift + ↓** | Extend the selection by words with **←** or **→**, or by paragraphs with **↑** or **↓** in supported editors. |
 
 See the [Chrome shortcut reference](https://support.google.com/chrome/answer/157179) and the [Windows shortcut reference](https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows). Microsoft also explains how to [copy text with Snipping Tool](https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots). [Snipping Tool’s text extraction shortcut](https://blogs.windows.com/windows-insider/2025/05/19/announcing-windows-11-insider-preview-build-26120-4151-beta-channel/).
+
+### YouTube shortcuts
+
+Use these on a YouTube video page when you’re outside a search box or comment field.
+
+| Shortcut | What it does |
+| --- | --- |
+| **K** | Pause or resume playback. The spacebar can activate the focused player button, so **K** is the better choice when you just want to pause. |
+| **J** / **L** | Jump back or forward 10 seconds. Handy for replaying a sentence in a lecture or skipping ahead in a tutorial. |
+| **←** / **→** | Jump back or forward 5 seconds when the playback bar has focus. |
+| **F** | Enter or exit full screen for the video. **Esc** also exits video full screen. |
+
+[See YouTube’s keyboard shortcut reference](https://support.google.com/youtube/answer/7631406?hl=en).
 
 ## Type without looking at the keyboard
 
