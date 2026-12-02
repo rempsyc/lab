@@ -11,6 +11,8 @@ share: false
 
 **Les rencontres ouvertes du Labo SAGE accueillent maintenant tout le monde!** Joignez-vous à nous **les vendredis, de 11 h 30 à 12 h 30, au local U-1032 de l’UQAR à Rimouski**. Le local est près du bureau U-1053. Consultez les [indications pour accéder au pavillon U](https://remi-theriault.com/fr/contact/). Toute personne intéressée par la psychologie, la philosophie, les sciences et les échanges d’idées est la bienvenue, y compris au-delà de la communauté étudiante de l’UQAR.
 
+Pour recevoir les annonces par courriel, **[rejoignez la Communauté SAGE sur Google Groups](https://groups.google.com/g/communaute-sage/)**. Connectez-vous à votre compte Google, puis choisissez de rejoindre le groupe ou de demander à le rejoindre, selon l’option affichée. Vous y trouverez les sujets des rencontres, les renseignements pratiques et les possibilités de financement et de recherche. Vous pouvez modifier vos préférences de courriel ou quitter le groupe dans Google Groups.
+
 Consultez le **[calendrier officiel des rencontres](https://docs.google.com/document/d/1J2JvREqPlUjYzLAIBxFV16S8GP3jlezXFQ67zFA2FQI/edit?usp=sharing)** pour connaître les sujets et les activités à venir.
 
 Vous aimeriez présenter vos travaux, donner une courte conférence ou animer une discussion? **[Proposez une présentation ou une activité](https://docs.google.com/forms/d/e/1FAIpQLScUpGfVS9eVw-0zl9aRcRC_oc5fnF1Ht_N5Ekfdcgq74q_CLw/viewform)** en français ou en anglais. Indiquez votre sujet et vos disponibilités. Nous vous écrirons si nous pouvons vous proposer un créneau.
@@ -49,12 +51,6 @@ Les membres peuvent proposer des articles ou des sujets et voter pour la lecture
 Les personnes responsables de la coordination peuvent aussi faire connaître les rencontres sur le campus pendant le semestre, au moyen d’affiches et d’annonces dans les réseaux étudiants et universitaires appropriés, afin que la communauté grandisse naturellement. Les annonces devraient présenter des renseignements confirmés et préciser que tout le monde est bienvenu; l’organisation et la promotion restent volontaires.
 
 Le Prof. Thériault prévoit participer et pourrait proposer des conférences ou des conseils ponctuels. Les membres organiseront les rencontres pour qu’elles puissent se poursuivre en son absence. Le groupe est un lieu d’échange plutôt qu’un rendez-vous régulier d’encadrement individuel.
-
-## Garder le contact
-
-Pour recevoir les annonces par courriel, [rejoignez la Communauté SAGE sur Google Groups](https://groups.google.com/g/communaute-sage/). Connectez-vous à votre compte Google, puis choisissez de rejoindre le groupe ou de demander à le rejoindre, selon l’option affichée. Vous y trouverez les sujets des rencontres, les renseignements pratiques et les possibilités de financement et de recherche.
-
-Vous pouvez modifier vos préférences de courriel ou quitter le groupe dans Google Groups.
 
 ## Communauté et participation à la recherche
 

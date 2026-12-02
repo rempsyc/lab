@@ -11,6 +11,8 @@ share: false
 
 **The SAGE Lab’s open meetings are now open to everyone!** Join us **Fridays, 11:30 a.m.–12:30 p.m., in room U-1032 at UQAR in Rimouski**. The room is near office U-1053. See the [directions to Pavilion U](https://remi-theriault.com/contact/). Anyone interested in psychology, philosophy, science, and thoughtful conversation is welcome, including people beyond the UQAR student community.
 
+To receive email announcements, **[join the SAGE Community on Google Groups](https://groups.google.com/g/communaute-sage/)**. Sign in to your Google Account, then join or request to join using the option shown. The group shares meeting topics, practical details, and funding and research opportunities. You can change your email preferences or leave the group in Google Groups.
+
 See the **[official meeting schedule](https://docs.google.com/document/d/1J2JvREqPlUjYzLAIBxFV16S8GP3jlezXFQ67zFA2FQI/edit?usp=sharing)** for upcoming topics and activities.
 
 Want to share your research, give a short talk, or lead a discussion? **[Propose a talk or activity](https://docs.google.com/forms/d/e/1FAIpQLScUpGfVS9eVw-0zl9aRcRC_oc5fnF1Ht_N5Ekfdcgq74q_CLw/viewform)** in French or English. Tell us what you’d like to present and when you’re available. We’ll email you if we can offer you a slot.
@@ -49,12 +51,6 @@ Participants can suggest articles or topics and vote on what to read or discuss 
 Coordinators can also help the community grow organically during the semester by preparing campus posters and sharing announcements through appropriate student and campus channels. Publicity should point to confirmed meeting details and make clear that everyone is welcome; organizing and promotion are voluntary contributions.
 
 Prof. Thériault plans to participate and may offer occasional talks or advice. Participants will organize the gatherings so they can continue when he is absent. The group is a place for exchange, rather than a standing individual supervision appointment.
-
-## Stay connected
-
-To receive email announcements, [join the SAGE Community on Google Groups](https://groups.google.com/g/communaute-sage/). Sign in to your Google Account, then join or request to join using the option shown. The group shares meeting topics, practical details, and funding and research opportunities.
-
-You can change your email preferences or leave the group in Google Groups.
 
 ## Community and research participation
 
