@@ -120,10 +120,26 @@ In Gmail on a computer, go to **Settings → See all settings → General**. Scr
 | **R** | Reply to the sender. |
 | **A** | Reply to all recipients. |
 | **#** (**Shift + 3** on a US keyboard) | Move the open or selected conversation to the Trash. Use the key combination that types **#** on your keyboard. |
+| **Z** | Undo the last action, such as moving or deleting a conversation. |
 
 **Print an email.** Open the conversation and click the **Print all** icon at the top right to get a print-friendly view of the whole thread. To print just one message, use that message’s **More → Print** menu. **Ctrl + P** on the Gmail page opens the browser’s print dialog for that page.
 
 [Gmail keyboard shortcuts](https://support.google.com/mail/answer/6594?hl=en) · [Print Gmail messages](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=en).
+
+### Outlook shortcuts
+
+These are for classic Outlook on Windows. **Ctrl + N** follows the view you’re in.
+
+| Shortcut | Where | What it does |
+| --- | --- | --- |
+| **Delete** | Mail | Move the selected message to Deleted Items. |
+| **Ctrl + N** | Mail or Calendar | Start a new email in Mail or a new appointment in Calendar. |
+| **Ctrl + Shift + A** | Mail | Start a blank appointment without switching to Calendar. |
+| **Ctrl + Shift + 1** | Mail, with a Quick Step configured | Create an appointment from the selected email and carry over its subject and message text. |
+
+**Turn an email into a calendar event.** I use this all the time when a conversation turns into something I need to schedule. I assigned **Ctrl + Shift + 1** to a [Quick Step](https://support.microsoft.com/en-us/outlook/mail/automate-common-or-repetitive-tasks-with-quick-steps-in-outlook) in **Home → Quick Steps** that creates an appointment with the text of the message. I select the email, run the shortcut, set the date and time, and add anyone I need to invite. The subject and context are already there.
+
+[Outlook keyboard shortcuts](https://support.microsoft.com/en-us/accessibility/outlook/keyboard-shortcuts-for-outlook).
 
 ### YouTube shortcuts
 

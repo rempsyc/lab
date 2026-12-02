@@ -120,10 +120,26 @@ Dans Gmail sur ordinateur, ouvrez **Paramètres → Voir tous les paramètres �
 | **R** | Répondre à la personne qui a envoyé le message. |
 | **A** | Répondre à tout le monde. |
 | **#** (**Maj + 3** sur un clavier américain) | Mettre à la corbeille la conversation ouverte ou sélectionnée. Utilisez la combinaison qui produit **#** sur votre clavier. |
+| **Z** | Annuler la dernière action, par exemple un déplacement ou une suppression. |
 
 **Imprimer un courriel.** Ouvrez la conversation et cliquez sur l’icône **Tout imprimer** en haut à droite pour afficher une version imprimable de l’ensemble des messages. Pour n’imprimer qu’un seul message, ouvrez le menu **Plus → Imprimer** de ce message. **Ctrl + P** sur la page Gmail ouvre la boîte de dialogue d’impression du navigateur pour cette page.
 
 [Raccourcis clavier de Gmail](https://support.google.com/mail/answer/6594?hl=fr) · [Imprimer des messages Gmail](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=fr).
+
+### Raccourcis Outlook
+
+Ces raccourcis s’appliquent à Outlook classique sous Windows. L’action de **Ctrl + N** dépend de la vue en cours.
+
+| Raccourci | Où | Action |
+| --- | --- | --- |
+| **Suppr** | Courrier | Déplacer le message sélectionné vers les Éléments supprimés. |
+| **Ctrl + N** | Courrier ou Calendrier | Créer un courriel dans la vue Courrier ou un rendez-vous dans la vue Calendrier. |
+| **Ctrl + Maj + A** | Courrier | Créer un rendez-vous vide sans passer à la vue Calendrier. |
+| **Ctrl + Maj + 1** | Courrier, avec une étape rapide configurée | Créer un rendez-vous à partir du courriel sélectionné en reprenant son objet et son texte. |
+
+**Transformer un courriel en événement.** Je m’en sers souvent quand un échange débouche sur quelque chose à planifier. Sous **Accueil → Étapes rapides**, j’ai associé **Ctrl + Maj + 1** à une [étape rapide](https://support.microsoft.com/fr-fr/outlook/mail/automate-common-or-repetitive-tasks-with-quick-steps-in-outlook) qui crée un rendez-vous à partir du texte du message. Je sélectionne le courriel, j’utilise le raccourci, je fixe la date et l’heure, puis j’ajoute les personnes à inviter au besoin. L’objet et le contexte sont déjà là.
+
+[Raccourcis clavier d’Outlook](https://support.microsoft.com/fr-fr/accessibility/outlook/keyboard-shortcuts-for-outlook).
 
 ### Raccourcis YouTube
 
