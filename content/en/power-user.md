@@ -88,6 +88,27 @@ These are shortcuts I use myself and recommend because they save me time. I’ve
 
 See the [Chrome shortcut reference](https://support.google.com/chrome/answer/157179) and the [Windows shortcut reference](https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows). Microsoft also explains how to [copy text with Snipping Tool](https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots). [Snipping Tool’s text extraction shortcut](https://blogs.windows.com/windows-insider/2025/05/19/announcing-windows-11-insider-preview-build-26120-4151-beta-channel/).
 
+### Format text in Word and OneNote
+
+These shortcuts are for the Windows desktop apps. Bold, italics, and underline also work in many other rich-text editors. Paragraph and heading shortcuts can differ between apps. If you use Word in French, see the [French version of this guide](https://labosage.com/fr/devenir-un-power-user/).
+
+| Shortcut | What it does |
+| --- | --- |
+| **Ctrl + B** | Toggle bold. |
+| **Ctrl + I** | Toggle italics. |
+| **Ctrl + U** | Toggle underline. |
+| **Ctrl + Alt + H** | Apply or remove highlighting on selected text. |
+| **Ctrl + L** / **Ctrl + E** / **Ctrl + R** | Align a paragraph left, centre it, or align it right in Word. |
+| **Ctrl + Alt + 1** / **Ctrl + Alt + 2** / **Ctrl + Alt + 3** | Apply the Heading 1, Heading 2, or Heading 3 style. |
+| **Tab** / **Shift + Tab** | Move a bullet one level deeper or back up a level. Place the cursor at the start of the list item. In Word, this depends on the AutoFormat setting for indents with tabs and backspaces. |
+
+**In OneNote**
+
+- **Ctrl + -** (hyphen) applies or removes strikethrough. In Word, use the **Strikethrough** button on the **Home** tab.
+- **Ctrl + 1** adds a To Do checkbox. Press it again to mark the item done or clear the tag. You can also click the box to check or uncheck it.
+
+[Word shortcuts](https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word) · [OneNote shortcuts](https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote) · [Highlighting in Word](https://office-watch.com/2022/fast-highlighting-two-shortcuts-word/).
+
 ### YouTube shortcuts
 
 Use these on a YouTube video page when you’re outside a search box or comment field.

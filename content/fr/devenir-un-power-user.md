@@ -88,6 +88,27 @@ J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recomma
 
 Consultez les [raccourcis de Chrome](https://support.google.com/chrome/answer/157179?hl=fr) et les [raccourcis de Windows](https://support.microsoft.com/fr-fr/accessibility/windows/keyboard-shortcuts-in-windows). Microsoft explique aussi comment [copier du texte avec l’Outil Capture d’écran](https://support.microsoft.com/en-gb/windows/apps/use-snipping-tool-to-capture-screenshots). [Le raccourci de l’extracteur de texte](https://blogs.windows.com/windows-insider/2025/05/19/announcing-windows-11-insider-preview-build-26120-4151-beta-channel/).
 
+### Mettre en forme le texte dans Word et OneNote
+
+Ces raccourcis concernent les applications de bureau sous Windows. Le gras, l’italique et le soulignement ont aussi des raccourcis dans bien d’autres éditeurs de texte enrichi. Les combinaisons peuvent varier selon l’application et la version. Si vous utilisez Word en anglais, consultez [la version anglaise de ce guide](https://labosage.com/power-user/#format-text-in-word-and-onenote).
+
+| Raccourci | Action |
+| --- | --- |
+| **Ctrl + G** | Mettre en gras ou retirer le gras dans Word en français. Selon la version ou la configuration, le raccourci peut être **Ctrl + Maj + G** ou **Ctrl + B**. |
+| **Ctrl + I** | Mettre en italique ou retirer l’italique. |
+| **Ctrl + U** | Souligner ou retirer le soulignement. |
+| **Ctrl + Alt + H** | Surligner le texte sélectionné ou retirer le surlignage. |
+| **Ctrl + Maj + G** / **Ctrl + E** / **Ctrl + Maj + D** | Dans Word, aligner le paragraphe à gauche, le centrer ou l’aligner à droite avec les raccourcis localisés correspondants. Certaines configurations utilisent **Ctrl + L** et **Ctrl + R** pour les alignements à gauche et à droite. |
+| **Ctrl + Alt + 1** / **Ctrl + Alt + 2** / **Ctrl + Alt + 3** | Appliquer le style Titre 1, Titre 2 ou Titre 3. |
+| **Tab** / **Maj + Tab** | Descendre ou remonter d’un niveau dans une liste à puces. Placez le curseur au début de l’élément. Dans Word, cela dépend de l’option de mise en forme automatique qui règle les retraits avec les touches de tabulation et de retour arrière. |
+
+**Dans OneNote**
+
+- **Ctrl + -** (trait d’union) permet de barrer le texte ou de retirer le barré. Dans Word, utilisez le bouton **Barré** sous l’onglet **Accueil**.
+- **Ctrl + 1** ajoute une case à cocher **À faire**. Répétez le raccourci pour marquer la tâche comme terminée ou retirer la case. Vous pouvez aussi cliquer sur la case pour la cocher ou la décocher.
+
+[Variantes localisées dans Word](https://feuille.org/fiches/informatique/raccourcis-word/) · [Vérifier les raccourcis dans votre installation de Word](https://support.microsoft.com/fr-fr/word/customize-keyboard-shortcuts) · [Raccourcis de OneNote](https://support.microsoft.com/fr-fr/accessibility/onenote/keyboard-shortcuts-in-onenote).
+
 ### Raccourcis YouTube
 
 Utilisez ces raccourcis sur la page d’une vidéo YouTube, avec le curseur hors du champ de recherche ou de commentaire.
