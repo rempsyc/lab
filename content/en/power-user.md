@@ -48,6 +48,7 @@ These are shortcuts I use myself and recommend because they save me time. I’ve
 | Shortcut | What it does |
 | --- | --- |
 | **Ctrl + F** | Find a word or phrase on a web page, in a PDF, or in a document. |
+| **Ctrl + P** | Open print options for the current document, PDF, or web page. To print an email, use [Gmail’s print command](#gmail-shortcuts). |
 | **Alt + Tab** | Switch between open Windows apps or windows, for example between an article and your notes. |
 | **Tab** / **Shift + Tab** | Move to the next or previous link, button, or form field within a window. Press **Enter** to activate a focused link or button. |
 | **Esc** | Dismiss a menu or dialog, or cancel the current action where supported. |
@@ -108,6 +109,21 @@ These shortcuts are for the Windows desktop apps. Bold, italics, and underline a
 - **Ctrl + 1** adds a To Do checkbox. Press it again to mark the item done or clear the tag. You can also click the box to check or uncheck it.
 
 [Word shortcuts](https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word) · [OneNote shortcuts](https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote) · [Highlighting in Word](https://office-watch.com/2022/fast-highlighting-two-shortcuts-word/).
+
+### Gmail shortcuts
+
+In Gmail on a computer, go to **Settings → See all settings → General**. Scroll to **Keyboard shortcuts**, select **Keyboard shortcuts on**, then click **Save Changes** at the bottom. Use the single-key shortcuts while reading a conversation or selecting messages, outside the message composer and search field.
+
+| Shortcut | What it does |
+| --- | --- |
+| **V** | Open **Move to** and choose a destination such as a label. |
+| **R** | Reply to the sender. |
+| **A** | Reply to all recipients. |
+| **#** (**Shift + 3** on a US keyboard) | Move the open or selected conversation to the Trash. Use the key combination that types **#** on your keyboard. |
+
+**Print an email.** Open the conversation and click the **Print all** icon at the top right to get a print-friendly view of the whole thread. To print just one message, use that message’s **More → Print** menu. **Ctrl + P** on the Gmail page opens the browser’s print dialog for that page.
+
+[Gmail keyboard shortcuts](https://support.google.com/mail/answer/6594?hl=en) · [Print Gmail messages](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=en).
 
 ### YouTube shortcuts
 

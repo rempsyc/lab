@@ -48,6 +48,7 @@ J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recomma
 | Raccourci | Action |
 | --- | --- |
 | **Ctrl + F** | Trouver un mot ou une expression sur une page Web, dans un PDF ou dans un document. |
+| **Ctrl + P** | Ouvrir les options d’impression du document, du PDF ou de la page Web. Pour imprimer un courriel, utilisez [la commande d’impression de Gmail](#raccourcis-gmail). |
 | **Alt + Tab** | Passer d’une application ou d’une fenêtre Windows à l’autre, par exemple entre un article et vos notes. |
 | **Tab** / **Maj + Tab** | Passer au lien, au bouton ou au champ suivant ou précédent dans une fenêtre. Appuyez sur **Entrée** pour activer un lien ou un bouton sélectionné. |
 | **Échap** (*Esc*) | Fermer un menu ou une boîte de dialogue, ou annuler l’action en cours selon l’application. |
@@ -108,6 +109,21 @@ Ces raccourcis concernent les applications de bureau sous Windows. Le gras, l’
 - **Ctrl + 1** ajoute une case à cocher **À faire**. Répétez le raccourci pour marquer la tâche comme terminée ou retirer la case. Vous pouvez aussi cliquer sur la case pour la cocher ou la décocher.
 
 [Variantes localisées dans Word](https://feuille.org/fiches/informatique/raccourcis-word/) · [Vérifier les raccourcis dans votre installation de Word](https://support.microsoft.com/fr-fr/word/customize-keyboard-shortcuts) · [Raccourcis de OneNote](https://support.microsoft.com/fr-fr/accessibility/onenote/keyboard-shortcuts-in-onenote).
+
+### Raccourcis Gmail
+
+Dans Gmail sur ordinateur, ouvrez **Paramètres → Voir tous les paramètres → Général**. Faites défiler jusqu’à **Raccourcis clavier**, sélectionnez **Activer les raccourcis clavier**, puis cliquez sur **Enregistrer les modifications** au bas de la page. Utilisez les raccourcis à une touche en lisant une conversation ou en sélectionnant des messages, hors des champs de rédaction et de recherche.
+
+| Raccourci | Action |
+| --- | --- |
+| **V** | Ouvrir **Déplacer vers** et choisir une destination, par exemple un libellé. |
+| **R** | Répondre à la personne qui a envoyé le message. |
+| **A** | Répondre à tout le monde. |
+| **#** (**Maj + 3** sur un clavier américain) | Mettre à la corbeille la conversation ouverte ou sélectionnée. Utilisez la combinaison qui produit **#** sur votre clavier. |
+
+**Imprimer un courriel.** Ouvrez la conversation et cliquez sur l’icône **Tout imprimer** en haut à droite pour afficher une version imprimable de l’ensemble des messages. Pour n’imprimer qu’un seul message, ouvrez le menu **Plus → Imprimer** de ce message. **Ctrl + P** sur la page Gmail ouvre la boîte de dialogue d’impression du navigateur pour cette page.
+
+[Raccourcis clavier de Gmail](https://support.google.com/mail/answer/6594?hl=fr) · [Imprimer des messages Gmail](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=fr).
 
 ### Raccourcis YouTube
 
