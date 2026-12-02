@@ -35,6 +35,10 @@ Pour découvrir d’autres façons de réduire les frictions au quotidien, dont 
 | **Ctrl + Maj + T** | Rouvrir le dernier onglet fermé. Répétez le raccourci pour retrouver les précédents. |
 | **Alt + D** / **Ctrl + L** | Utilisez **Alt + D** d’une seule main pour aller à la barre d’adresse du navigateur. Si Google Docs intercepte le raccourci, essayez **Ctrl + L**. |
 | **F11** | Activer ou quitter le plein écran dans Chrome et les autres navigateurs compatibles. Les barres du navigateur disparaissent, ce qui laisse plus de place pour afficher un PDF ou prendre une capture d’écran. Dans Chrome, appuyez de nouveau sur **F11** ou maintenez **Échap** pour quitter le plein écran. |
+| **Ctrl + Maj + N** | Ouvrir une fenêtre de navigation privée dans Chrome ou une fenêtre InPrivate dans Edge. |
+| **Ctrl + Maj + P** | Ouvrir une fenêtre de navigation privée dans Firefox. |
+
+**Tester un lien de partage sans être connecté.** C’est la raison pour laquelle j’utilise le plus souvent la navigation privée. Fermez les fenêtres privées déjà ouvertes, ouvrez-en une nouvelle, puis collez le lien Google Drive, Box ou Dropbox sans vous connecter. Si le fichier s’ouvre, vous avez vérifié que le lien fonctionne pour une personne non connectée. Si une connexion ou une demande d’accès est exigée, vérifiez les paramètres de partage avant d’envoyer le lien. La session privée est séparée de vos témoins et de vos connexions habituels. À la fermeture de toutes les fenêtres privées, le navigateur efface les témoins et l’historique de cette session. [Fonctionnement de la navigation privée dans Chrome](https://support.google.com/chrome/answer/95464?hl=fr).
 
 ## Les outils Windows
 

@@ -35,6 +35,10 @@ For more ways to reduce everyday friction, including touch typing, see [Become a
 | **Ctrl + Shift + T** | Reopen the most recently closed tab. Repeat to bring back earlier tabs. |
 | **Alt + D** / **Ctrl + L** | Press **Alt + D** with one hand to jump to the browser’s address bar. If Google Docs intercepts it, try **Ctrl + L**. |
 | **F11** | Toggle full screen in Chrome and other browsers that support it. This hides the browser bars, leaving more room for a PDF or a screenshot. In Chrome, press **F11** again or hold **Esc** to exit full screen. |
+| **Ctrl + Shift + N** | Open a private window in Chrome (Incognito) or Edge (InPrivate). |
+| **Ctrl + Shift + P** | Open a private window in Firefox. |
+
+**Test a shared link while signed out.** This is what I use private browsing for most often. Close any private windows you already have open, start a fresh one, and paste the Google Drive, Box, or Dropbox link without signing in. If the file opens, you’ve checked that the link works for a signed-out visitor. If a sign-in or access request appears, check the sharing settings before sending the link. The private session starts separately from your usual cookies and sign-ins. Once you close all private windows, the browser discards that session’s cookies and browsing history. [How Chrome Incognito works](https://support.google.com/chrome/answer/95464?hl=en).
 
 ## Windows tools
 
