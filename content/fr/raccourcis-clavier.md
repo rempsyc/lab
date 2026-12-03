@@ -1,6 +1,6 @@
 ---
 title: Raccourcis clavier
-summary: Les raccourcis clavier que j’utilise pour la navigation, le navigateur, Windows, l’édition de texte, Word, OneNote, Gmail, Outlook et YouTube.
+summary: Les raccourcis clavier que j’utilise pour la navigation, le navigateur, Windows, l’édition de texte, Word, OneNote, Google Docs, Gmail, Outlook et YouTube.
 translationKey: keyboard-shortcuts
 layout: compact
 toc: false
@@ -84,6 +84,18 @@ Ces raccourcis concernent les applications de bureau sous Windows. Le gras, l’
 - **Ctrl + 1** ajoute une case à cocher **À faire**. Répétez le raccourci pour marquer la tâche comme terminée ou retirer la case. Vous pouvez aussi cliquer sur la case pour la cocher ou la décocher.
 
 [Variantes localisées dans Word](https://feuille.org/fiches/informatique/raccourcis-word/) · [Vérifier les raccourcis dans votre installation de Word](https://support.microsoft.com/fr-fr/word/customize-keyboard-shortcuts) · [Raccourcis de OneNote](https://support.microsoft.com/fr-fr/accessibility/onenote/keyboard-shortcuts-in-onenote).
+
+## Raccourcis Google Docs
+
+| Raccourci | À quoi il sert |
+| --- | --- |
+| **Alt + /** | Ouvrir la recherche d’outils pour trouver une commande dans Google Docs. Sur Mac, appuyez sur **Option + /**. |
+
+Sélectionnez le texte à mettre en forme, puis appuyez sur **Alt + /** et tapez le nom d’une couleur ou d’une police. Par exemple, la recherche *Jaune* propose des commandes pour appliquer du jaune au texte ou au surlignage, ainsi que d’autres nuances. Utilisez la **flèche vers le bas** pour choisir la commande, puis appuyez sur **Entrée** pour l’appliquer.
+
+J’utilise ce raccourci depuis des années dans un projet d’écriture où certains personnages ont chacun leur propre police. Je sélectionne le passage, je tape le nom de la police dans la recherche d’outils et je l’applique à partir des résultats.
+
+[Guide de Google sur la recherche d’outils](https://support.google.com/docs/answer/13466905?hl=fr)
 
 ## Raccourcis Gmail
 
