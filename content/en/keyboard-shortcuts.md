@@ -8,7 +8,7 @@ reading_time: false
 share: false
 ---
 
-**Use keyboard shortcuts to cut down on clicks.** When you can switch windows, find a passage in an article, or edit a sentence without reaching for the mouse or opening a menu, it’s easier to stay focused on what you’re doing.
+**Don’t use the mouse.** When there’s a keyboard shortcut for something you do often, try it first. Switching windows, finding a passage in an article, or editing a sentence is often faster and easier when your hands can stay on the keyboard. You can keep your place and get straight to the next step. My wrist also tends to hurt when I use the mouse a lot, so I reach for it less.
 
 These are shortcuts I use myself and recommend because they save me time. I’ve grouped them by when I reach for them, so you can go straight to the task you have in mind. Try two that fit your own work this week.
 

@@ -8,7 +8,7 @@ reading_time: false
 share: false
 ---
 
-**Les raccourcis clavier permettent de réduire le nombre de clics.** Quand on peut changer de fenêtre, retrouver un passage dans un article ou modifier une phrase sans prendre la souris ni ouvrir un menu, il est plus facile de garder le fil.
+**N’utilisez pas la souris.** Quand il existe un raccourci clavier pour une tâche que vous faites souvent, essayez-le en premier. Passer d’une fenêtre à l’autre, retrouver un passage dans un article ou modifier une phrase est souvent plus rapide et plus pratique quand vos mains restent sur le clavier. Vous gardez le fil et passez directement à l’étape suivante. J’ai aussi tendance à avoir mal au poignet quand j’utilise beaucoup la souris, alors je m’en sers moins souvent.
 
 J’ai rassemblé ici les raccourcis que j’utilise moi-même et que je recommande parce qu’ils me font gagner du temps. Je les ai regroupés selon le contexte où ils me servent. Pour commencer, choisissez-en deux que vous pourrez essayer cette semaine. **Maj** désigne la touche **Shift**.
 
