@@ -93,8 +93,6 @@ These shortcuts are for the Windows desktop apps. Bold, italics, and underline a
 
 Select the text you want to format, then press **Alt + /** and type a color or font name. For example, typing *Yellow* brings up options such as **Text Color: Yellow** and **Highlight Color: Yellow**, along with other shades. Use the **Down Arrow** to choose the command and **Enter** to apply it.
 
-I've used this for years on a writing project where certain characters each have their own font. I select the passage, type the font name in the Tool finder, and apply it from the results.
-
 [Google’s guide to the Tool finder](https://support.google.com/docs/answer/13466905?hl=en)
 
 ## Gmail shortcuts
