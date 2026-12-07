@@ -65,7 +65,7 @@ Cette démarche concerne la recherche non clinique, principalement en ligne, sur
 
 {{< join_section title="Stages étudiants en recherche" >}}
 
-Vous cherchez un stage de recherche encadré dans le cadre de vos études? Consultez le [guide des stages de recherche]({{< relref "stages-de-recherche.md" >}}) pour préparer votre prise de contact et trouver les démarches officielles de l’UQAR.
+Vous cherchez un stage de recherche encadré dans le cadre de vos études? Consultez le [guide des stages de recherche]({{< relref "stages-de-recherche.md" >}}) pour vérifier votre admissibilité et prendre connaissance des démarches officielles de l’UQAR, puis remplissez le **[formulaire d’intérêt pour un stage de recherche](https://docs.google.com/forms/d/e/1FAIpQLScErtqswQ6CjhXNMPRIua9RBUnIjKG-sV9MVbpredOVDzL5fg/viewform)**.
 
 {{< /join_section >}}
 
