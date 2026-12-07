@@ -10,13 +10,13 @@ share: false
 
 The SAGE Lab considers student internship inquiries in nonclinical psychology research. Possible projects depend on the fit with our current research and the supervision available during your proposed dates. If your program requires a clinical placement, start with your program’s placement coordinator.
 
-## Before contacting us
+## Before applying
 
 1. Review the SAGE Lab’s research themes and projects. Identify a question or project you’d like to contribute to and what you hope to learn.
 2. Check what your home program requires. Include any fixed dates, required hours, an internship agreement, and forms your university expects the host to sign.
-3. Use the contact page to send a short inquiry with your program and institution, proposed start and end dates, project interests, and any funding you have or plan to apply for. Attach your CV. If available, include a link to your program’s internship requirements.
+3. Complete the **[Research Internship Interest Form](https://docs.google.com/forms/d/e/1FAIpQLScErtqswQ6CjhXNMPRIua9RBUnIjKG-sV9MVbpredOVDzL5fg/viewform)**. Have your proposed dates, program requirements, funding status, and a shareable CV link ready. French is the usual working language at UQAR. You can complete the form in French or English.
 
-[Research themes]({{< relref "research.md" >}}) · [Project portfolio](../projects/) · [Contact the SAGE Lab]({{< relref "contact.md" >}})
+[Research themes]({{< relref "research.md" >}}) · [Project portfolio](../projects/)
 
 ## Follow UQAR’s internship process
 

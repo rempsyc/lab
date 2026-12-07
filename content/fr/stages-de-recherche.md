@@ -10,13 +10,13 @@ share: false
 
 Le labo SAGE étudie les demandes de stage étudiant en recherche non clinique en psychologie. Les projets possibles dépendent du lien avec nos recherches en cours et de la capacité d’encadrement aux dates proposées. Si votre programme exige un stage clinique, adressez-vous d’abord à la personne responsable des stages de votre programme.
 
-## Avant de nous écrire
+## Avant de présenter votre demande
 
 1. Consultez les thèmes et les projets du labo SAGE. Repérez une question ou un projet auquel vous aimeriez contribuer et précisez ce que vous souhaitez apprendre.
 2. Vérifiez les exigences de votre programme d’origine. Indiquez les dates imposées, le nombre d’heures exigé, la convention de stage et les formulaires que votre université demande au milieu d’accueil de signer.
-3. Utilisez la page de contact pour nous écrire brièvement. Indiquez votre programme et votre établissement, les dates de début et de fin envisagées, les projets qui vous intéressent et le financement obtenu ou envisagé. Joignez votre CV et, si possible, un lien vers les exigences de stage de votre programme.
+3. Remplissez le **[formulaire d’intérêt pour un stage de recherche](https://docs.google.com/forms/d/e/1FAIpQLScErtqswQ6CjhXNMPRIua9RBUnIjKG-sV9MVbpredOVDzL5fg/viewform)**. Préparez vos dates envisagées, les exigences de votre programme, votre situation de financement et un lien accessible vers votre CV. Le français est la langue de travail habituelle à l’UQAR. Vous pouvez remplir le formulaire en français ou en anglais.
 
-[Thèmes de recherche]({{< relref "recherche.md" >}}) · [Portefeuille de projets](../projets/) · [Joindre le labo SAGE]({{< relref "contact.md" >}})
+[Thèmes de recherche]({{< relref "recherche.md" >}}) · [Portefeuille de projets](../projets/)
 
 ## Suivre les démarches de l’UQAR
 
