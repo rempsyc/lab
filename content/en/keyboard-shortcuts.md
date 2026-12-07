@@ -78,12 +78,24 @@ These shortcuts are for the Windows desktop apps. Bold, italics, and underline a
 | **Ctrl + Alt + 1** / **Ctrl + Alt + 2** / **Ctrl + Alt + 3** | Apply the Heading 1, Heading 2, or Heading 3 style. |
 | **Tab** / **Shift + Tab** | Move a bullet one level deeper or back up a level. Place the cursor at the start of the list item. In Word, this depends on the AutoFormat setting for indents with tabs and backspaces. |
 
-**In OneNote**
+[Word shortcuts](https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word)undefined · [Highlighting in Word](https://office-watch.com/2022/fast-highlighting-two-shortcuts-word/).
 
-- **Ctrl + -** (hyphen) applies or removes strikethrough. In Word, use the **Strikethrough** button on the **Home** tab.
-- **Ctrl + 1** adds a To Do checkbox. Press it again to mark the item done or clear the tag. You can also click the box to check or uncheck it.
+### OneNote shortcuts and calculations {#onenote}
 
-[Word shortcuts](https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word) · [OneNote shortcuts](https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote) · [Highlighting in Word](https://office-watch.com/2022/fast-highlighting-two-shortcuts-word/).
+| Shortcut or input | What it does |
+| --- | --- |
+| **Ctrl + -** (hyphen) | Apply or remove strikethrough. In Word, use **Strikethrough** on the **Home** tab. |
+| **Ctrl + 1** | Add a To Do checkbox. Repeat the shortcut to mark the item done or clear the tag. You can also click the box to check or uncheck it. |
+| **Expression + `=`, then Space** | Calculate directly in your notes in OneNote for Windows. Type the expression and equals sign with no spaces, then press **Space** to insert the answer. |
+
+**How I track my time.** I jot down start and end times as decimal hours. For example, 10.5 is 10:30. I subtract each end time from its start time, so the negative result shows time spent and `-5` means five hours. I also keep a separate subtotal for entries I label PQO.
+
+| Date | Daily total | PQO subtotal |
+| --- | --- | --- |
+| 2026-12-04 | Type `10-10.5+11-15.5=` → `-5` | Type `10-10.5=` → `-0.5` |
+| 2026-12-03 | Type `9.5-12.5+14.5-17+20-22=` → `-7.5` | Type `9.5-10+19.5-22=` → `-3` |
+
+[OneNote shortcuts](https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote) · [Calculate in OneNote](https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/insert-and-calculate-simple-math-equations-in-onenote).
 
 ## Google Docs shortcuts
 

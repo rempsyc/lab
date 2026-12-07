@@ -33,6 +33,8 @@ If you regularly answer the same question, save a draft reply with the informati
 - **Keep a record.** Update the time if an event runs longer than expected and add a short note in its description when useful. Later, you can look back at what you did and how long it took.
 - **Colour-code this week and next week.** In Outlook, I display the current week on the first row and the following week on the second, with seven days per row. I give classes, lab meetings, and deadlines different colours so I can see what’s coming at a glance and plan around busy days. [Set categories and reminders in Outlook](https://support.microsoft.com/en-us/outlook/training/use-calendar-categories-and-reminders-in-outlook).
 
+I also keep a daily log of how I actually spend my time. In OneNote, I jot down the start and end of each work block and calculate the total right in my notes. See [how I track my time in OneNote](../keyboard-shortcuts/#onenote) and read more about why I do it in [*Time Management: The Importance of Self-Monitoring*](https://cppastudents.medium.com/time-management-the-importance-of-self-monitoring-c9dfff241af1).
+
 ## Use voice commands when they save a step
 
 While I’m walking, I can ask [Siri](https://support.apple.com/en-ca/guide/iphone/iph0193a9d54/ios) to start a timer, set a reminder, add a calendar event, or tell me the weather without typing. Try requests like “Set a timer for 10 minutes” or “Remind me at 4 p.m. to check the lab schedule.” You can make similar requests with other phone assistants. Dictation can also save time when you want to capture a quick note. And if you feel like listening to something, a walk or a workout can be a good time for a podcast.

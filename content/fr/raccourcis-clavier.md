@@ -78,12 +78,24 @@ Ces raccourcis concernent les applications de bureau sous Windows. Le gras, l’
 | **Ctrl + Alt + 1** / **Ctrl + Alt + 2** / **Ctrl + Alt + 3** | Appliquer le style Titre 1, Titre 2 ou Titre 3. |
 | **Tab** / **Maj + Tab** | Descendre ou remonter d’un niveau dans une liste à puces. Placez le curseur au début de l’élément. Dans Word, cela dépend de l’option de mise en forme automatique qui règle les retraits avec les touches de tabulation et de retour arrière. |
 
-**Dans OneNote**
+[Variantes localisées dans Word](https://feuille.org/fiches/informatique/raccourcis-word/) · [Vérifier les raccourcis dans votre installation de Word](https://support.microsoft.com/fr-fr/word/customize-keyboard-shortcuts)undefined.
 
-- **Ctrl + -** (trait d’union) permet de barrer le texte ou de retirer le barré. Dans Word, utilisez le bouton **Barré** sous l’onglet **Accueil**.
-- **Ctrl + 1** ajoute une case à cocher **À faire**. Répétez le raccourci pour marquer la tâche comme terminée ou retirer la case. Vous pouvez aussi cliquer sur la case pour la cocher ou la décocher.
+### Raccourcis et calculs dans OneNote {#onenote}
 
-[Variantes localisées dans Word](https://feuille.org/fiches/informatique/raccourcis-word/) · [Vérifier les raccourcis dans votre installation de Word](https://support.microsoft.com/fr-fr/word/customize-keyboard-shortcuts) · [Raccourcis de OneNote](https://support.microsoft.com/fr-fr/accessibility/onenote/keyboard-shortcuts-in-onenote).
+| Raccourci ou saisie | Action |
+| --- | --- |
+| **Ctrl + -** (trait d’union) | Barrer le texte ou retirer le barré. Dans Word, utilisez le bouton **Barré** sous l’onglet **Accueil**. |
+| **Ctrl + 1** | Ajouter une case à cocher **À faire**. Répétez le raccourci pour marquer la tâche comme terminée ou retirer la case. Vous pouvez aussi cliquer sur la case pour la cocher ou la décocher. |
+| **Expression suivie de `=`, puis Espace** | Calculer directement dans vos notes dans OneNote pour Windows. Tapez l’expression et le signe égal sans espaces, puis appuyez sur **Espace** pour insérer le résultat. |
+
+**Comment je fais le suivi de mon temps.** Je note les heures de début et de fin en heures décimales. Par exemple, `10.5` correspond à 10 h 30. Je soustrais l’heure de fin de l’heure de début de chaque bloc. Le résultat est négatif. Ainsi, `-5` correspond à cinq heures consacrées à ces activités. Je calcule aussi un sous-total pour les blocs que je classe sous PQO.
+
+| Date | Total de la journée | Sous-total PQO |
+| --- | --- | --- |
+| 2026-12-04 | Tapez `10-10.5+11-15.5=` → `-5` | Tapez `10-10.5=` → `-0.5` |
+| 2026-12-03 | Tapez `9.5-12.5+14.5-17+20-22=` → `-7.5` | Tapez `9.5-10+19.5-22=` → `-3` |
+
+[Raccourcis de OneNote](https://support.microsoft.com/fr-fr/accessibility/onenote/keyboard-shortcuts-in-onenote) · [Faire des calculs dans OneNote](https://support.microsoft.com/fr-fr/onenote/onenote-help-and-learning/insert-and-calculate-simple-math-equations-in-onenote).
 
 ## Raccourcis Google Docs
 
