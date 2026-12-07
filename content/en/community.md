@@ -9,7 +9,7 @@ reading_time: false
 share: false
 ---
 
-**The SAGE Lab’s open meetings are now open to everyone!** Join us **Fridays, 11:30 a.m.–12:30 p.m., in room U-1032 at UQAR in Rimouski**. The room is near office U-1053. See the [directions to Pavilion U](https://remi-theriault.com/contact/). Anyone interested in psychology, philosophy, science, and thoughtful conversation is welcome, including people beyond the UQAR student community.
+**The SAGE Lab’s open meetings are now open to everyone!** Join us **Fridays, 11:30 a.m.–12:30 p.m., in room U-1040 at UQAR in Rimouski**. The room is near office U-1053. See the [directions to Pavilion U](https://remi-theriault.com/contact/). Anyone interested in psychology, philosophy, science, and thoughtful conversation is welcome, including people beyond the UQAR student community.
 
 To receive email announcements, **[join the SAGE Community on Google Groups](https://groups.google.com/g/communaute-sage/)**. Sign in to your Google Account, then join or request to join using the option shown. The group shares meeting topics, practical details, and funding and research opportunities. You can change your email preferences or leave the group in Google Groups.
 

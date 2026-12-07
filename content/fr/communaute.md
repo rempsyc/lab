@@ -9,7 +9,7 @@ reading_time: false
 share: false
 ---
 
-**Les rencontres ouvertes du Labo SAGE accueillent maintenant tout le monde!** Joignez-vous à nous **les vendredis, de 11 h 30 à 12 h 30, au local U-1032 de l’UQAR à Rimouski**. Le local est près du bureau U-1053. Consultez les [indications pour accéder au pavillon U](https://remi-theriault.com/fr/contact/). Toute personne intéressée par la psychologie, la philosophie, les sciences et les échanges d’idées est la bienvenue, y compris au-delà de la communauté étudiante de l’UQAR.
+**Les rencontres ouvertes du Labo SAGE accueillent maintenant tout le monde!** Joignez-vous à nous **les vendredis, de 11 h 30 à 12 h 30, au local U-1040 de l’UQAR à Rimouski**. Le local est près du bureau U-1053. Consultez les [indications pour accéder au pavillon U](https://remi-theriault.com/fr/contact/). Toute personne intéressée par la psychologie, la philosophie, les sciences et les échanges d’idées est la bienvenue, y compris au-delà de la communauté étudiante de l’UQAR.
 
 Pour recevoir les annonces par courriel, **[rejoignez la Communauté SAGE sur Google Groups](https://groups.google.com/g/communaute-sage/)**. Connectez-vous à votre compte Google, puis choisissez de rejoindre le groupe ou de demander à le rejoindre, selon l’option affichée. Vous y trouverez les sujets des rencontres, les renseignements pratiques et les possibilités de financement et de recherche. Vous pouvez modifier vos préférences de courriel ou quitter le groupe dans Google Groups.
 
