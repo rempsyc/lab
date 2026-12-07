@@ -65,7 +65,7 @@ This pathway concerns nonclinical research, mainly online, using existing data o
 
 {{< join_section title="Student research internships" >}}
 
-Looking for a supervised research internship as part of your studies? Read our [research internship guide]({{< relref "research-internships.md" >}}) for what to include in your inquiry and the official UQAR procedures.
+Looking for a supervised research internship as part of your studies? Read our [research internship guide]({{< relref "research-internships.md" >}}) for eligibility and the official UQAR procedures, then complete the **[Research Internship Interest Form](https://docs.google.com/forms/d/e/1FAIpQLScErtqswQ6CjhXNMPRIua9RBUnIjKG-sV9MVbpredOVDzL5fg/viewform)**.
 
 {{< /join_section >}}
 
