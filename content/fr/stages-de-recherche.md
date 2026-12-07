@@ -10,6 +10,12 @@ share: false
 
 Le labo SAGE étudie les demandes de stage étudiant en recherche non clinique en psychologie. Les projets possibles dépendent du lien avec nos recherches en cours et de la capacité d’encadrement aux dates proposées. Si votre programme exige un stage clinique, adressez-vous d’abord à la personne responsable des stages de votre programme.
 
+## Suivre les démarches de l’UQAR
+
+[Démarches de l’UQAR pour les stages pratiques ou de recherche](https://www.uqar.ca/recherche/releve-scientifique-recherchee/stages-pratiques-ou-de-recherche/) · [Offres de maîtrises, de doctorats et de stages à l’UQAR](https://www.uqar.ca/recherche/releve-scientifique-recherchee/)
+
+À l’UQAR, la première étape consiste à trouver une professeure ou un professeur qui peut encadrer le stage. Si cette personne accepte de vous accueillir, suivez les consignes de l’UQAR pour la convention de stage et la demande d’admission comme stagiaire en recherche. Pour les candidatures internationales, l’UQAR explique le rôle du Bureau des relations internationales et recommande d’entreprendre les démarches environ six mois avant le début du stage.
+
 ## Avant de présenter votre demande
 
 1. Consultez les thèmes et les projets du labo SAGE. Repérez une question ou un projet auquel vous aimeriez contribuer et précisez ce que vous souhaitez apprendre.
@@ -17,12 +23,6 @@ Le labo SAGE étudie les demandes de stage étudiant en recherche non clinique e
 3. Remplissez le **[formulaire d’intérêt pour un stage de recherche](https://docs.google.com/forms/d/e/1FAIpQLScErtqswQ6CjhXNMPRIua9RBUnIjKG-sV9MVbpredOVDzL5fg/viewform)**. Préparez vos dates envisagées, les exigences de votre programme, votre situation de financement et un lien accessible vers votre CV. Le français est la langue de travail habituelle à l’UQAR. Vous pouvez remplir le formulaire en français ou en anglais.
 
 [Thèmes de recherche]({{< relref "recherche.md" >}}) · [Portefeuille de projets](../projets/)
-
-## Suivre les démarches de l’UQAR
-
-À l’UQAR, la première étape consiste à trouver une professeure ou un professeur qui peut encadrer le stage. Si cette personne accepte de vous accueillir, suivez les consignes de l’UQAR pour la convention de stage et la demande d’admission comme stagiaire en recherche. Pour les candidatures internationales, l’UQAR explique le rôle du Bureau des relations internationales et recommande d’entreprendre les démarches environ six mois avant le début du stage.
-
-[Démarches de l’UQAR pour les stages pratiques ou de recherche](https://www.uqar.ca/recherche/releve-scientifique-recherchee/stages-pratiques-ou-de-recherche/) · [Offres de maîtrises, de doctorats et de stages à l’UQAR](https://www.uqar.ca/recherche/releve-scientifique-recherchee/)
 
 Si vous étudiez déjà à l’UQAR et souhaitez vous initier à la recherche, consultez notre guide sur les possibilités d’y participer. Pour un stage postdoctoral, consultez le guide consacré au postdoctorat.
 
