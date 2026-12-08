@@ -17,7 +17,7 @@ Rimouski, QC G5L 2A4
 418 723-1986, poste 1110  
 **contact@labosage.com**
 
-[![Plan du pavillon U montrant le trajet depuis l’entrée Notre-Dame jusqu’au bureau U-1053](https://remi-theriault.com/fr/contact/office-map.svg)](https://remi-theriault.com/fr/contact/office-map.svg)
+[![Plan du pavillon U pour les visiteurs de l’UQAR](https://remi-theriault.com/fr/contact/pavilion-u-visitor-map.svg)](https://remi-theriault.com/fr/contact/pavilion-u-visitor-map.svg)
 
 {{< research_image src="media/lab.jpeg" alt="Le pavillon abritant le labo SAGE à l’Université du Québec à Rimouski" >}}
 
