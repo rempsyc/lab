@@ -34,6 +34,8 @@ Pour découvrir d’autres façons de réduire les frictions au quotidien, dont 
 | **Ctrl + T** / **Ctrl + W** | Ouvrir un nouvel onglet ou fermer l’onglet actif. |
 | **Ctrl + Maj + T** | Rouvrir le dernier onglet fermé. Répétez le raccourci pour retrouver les précédents. |
 | **Alt + D** / **Ctrl + L** | Utilisez **Alt + D** d’une seule main pour aller à la barre d’adresse du navigateur. Si Google Docs intercepte le raccourci, essayez **Ctrl + L**. |
+| **Ctrl + H** | Ouvrir l’historique de navigation de Chrome dans un nouvel onglet. |
+| **Ctrl + J** | Ouvrir la page des téléchargements de Chrome dans un nouvel onglet. |
 | **F11** | Activer ou quitter le plein écran dans Chrome et les autres navigateurs compatibles. Les barres du navigateur disparaissent, ce qui laisse plus de place pour afficher un PDF ou prendre une capture d’écran. Dans Chrome, appuyez de nouveau sur **F11** ou maintenez **Échap** pour quitter le plein écran. |
 | **Ctrl + Maj + N** | Ouvrir une fenêtre de navigation privée dans Chrome ou une fenêtre InPrivate dans Edge. |
 | **Ctrl + Maj + P** | Ouvrir une fenêtre de navigation privée dans Firefox. |

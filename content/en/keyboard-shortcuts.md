@@ -34,6 +34,8 @@ For more ways to reduce everyday friction, including touch typing, see [Become a
 | **Ctrl + T** / **Ctrl + W** | Open a new browser tab or close the current one. |
 | **Ctrl + Shift + T** | Reopen the most recently closed tab. Repeat to bring back earlier tabs. |
 | **Alt + D** / **Ctrl + L** | Press **Alt + D** with one hand to jump to the browser’s address bar. If Google Docs intercepts it, try **Ctrl + L**. |
+| **Ctrl + H** | Open Chrome’s browsing history in a new tab. |
+| **Ctrl + J** | Open Chrome’s downloads page in a new tab. |
 | **F11** | Toggle full screen in Chrome and other browsers that support it. This hides the browser bars, leaving more room for a PDF or a screenshot. In Chrome, press **F11** again or hold **Esc** to exit full screen. |
 | **Ctrl + Shift + N** | Open a private window in Chrome (Incognito) or Edge (InPrivate). |
 | **Ctrl + Shift + P** | Open a private window in Firefox. |
