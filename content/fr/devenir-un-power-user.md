@@ -35,6 +35,10 @@ Si vous répondez régulièrement à la même question, gardez un modèle conten
 
 Je note aussi comment j’occupe mes journées. Dans OneNote, j’inscris les heures de début et de fin de chaque bloc de travail et je fais le total directement dans mes notes. Voyez [comment je fais le suivi de mon temps dans OneNote](../raccourcis-clavier/#onenote). J’explique pourquoi cette habitude m’est utile dans mon billet [*Time Management: The Importance of Self-Monitoring*](https://cppastudents.medium.com/time-management-the-importance-of-self-monitoring-c9dfff241af1) (en anglais). Vous pouvez aussi consulter [mes diapositives sur l’auto-observation (PDF)](https://remi-theriault.com/slides/self-monitoring_2025-02-14.pdf).
 
+## Notez vos idées dès qu’elles vous viennent
+
+**Notez l’idée tout de suite.** On pense souvent qu’on s’en souviendra plus tard, puis on l’oublie dès qu’on passe à autre chose. Quelques mots suffisent pour vous remettre l’idée en tête quand vous relirez vos notes. J’utilise à la fois OneNote et Notes d’Apple. Un carnet papier ou tout autre système qui vous convient fait aussi l’affaire si vous pouvez y noter l’idée pendant qu’elle est encore fraîche.
+
 ## Utiliser la voix quand elle fait gagner du temps
 
 En marchant, je peux demander à [Siri](https://support.apple.com/fr-ca/guide/iphone/iph0193a9d54/ios) de lancer un minuteur, d’ajouter un rappel ou un événement au calendrier, ou de me donner la météo, sans rien taper. Essayez « Lance un minuteur de 10 minutes » ou « Rappelle-moi à 16 h de vérifier l’horaire du labo ». Les autres assistants vocaux peuvent répondre à des demandes semblables. La dictée peut aussi faire gagner du temps pour prendre une note rapide. Et si vous avez envie d’écouter quelque chose, une marche ou une séance au gym peut être un bon moment pour un balado.
