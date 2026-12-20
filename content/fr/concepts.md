@@ -16,13 +16,14 @@ Ces fiches présentent des concepts utilisés dans les recherches du Labo SAGE. 
 
 ## Un parcours de lecture
 
-1. [La science du comportement prosocial](/fr/concepts/comportement-prosocial/) présente les questions, les concepts, les prédicteurs et les principales théories.
-2. [Mesurer le comportement prosocial](/fr/concepts/mesurer-comportement-prosocial/) compare les tâches et les déclarations, ainsi que leurs limites.
-3. [Personnes et situations](/fr/concepts/personnes-et-situations/) examine qui aide qui, dans quelles conditions.
-4. [Empathie et compassion](/fr/concepts/empathie-et-compassion/) distingue la compréhension, le partage émotionnel, la sollicitude et la détresse.
-5. [Altruisme](/fr/concepts/altruisme/) examine la motivation orientée vers autrui et les explications concurrentes.
-6. [De l’intention prosociale à l’action](/fr/concepts/intention-et-action/) relie la sollicitude et les buts aux comportements et aux résultats pour autrui.
-7. [Prosocialité robuste](/fr/concepts/prosocialite-robuste/) présente le cadre proposé du laboratoire pour une aide fiable et adaptative.
+1. [Bien-être et prosocialité](/fr/concepts/bien-etre-et-prosocialite/) présente la relation réciproque qui relie deux axes de recherche du Labo SAGE.
+2. [La science du comportement prosocial](/fr/concepts/comportement-prosocial/) présente les questions, les concepts, les prédicteurs et les principales théories.
+3. [Mesurer le comportement prosocial](/fr/concepts/mesurer-comportement-prosocial/) compare les tâches et les déclarations, ainsi que leurs limites.
+4. [Personnes et situations](/fr/concepts/personnes-et-situations/) examine qui aide qui, dans quelles conditions.
+5. [Empathie et compassion](/fr/concepts/empathie-et-compassion/) distingue la compréhension, le partage émotionnel, la sollicitude et la détresse.
+6. [Altruisme](/fr/concepts/altruisme/) examine la motivation orientée vers autrui et les explications concurrentes.
+7. [De l’intention prosociale à l’action](/fr/concepts/intention-et-action/) relie la sollicitude et les buts aux comportements et aux résultats pour autrui.
+8. [Prosocialité robuste](/fr/concepts/prosocialite-robuste/) présente le cadre proposé du laboratoire pour une aide fiable et adaptative.
 
 Suivre l’ordre pour un aperçu du domaine, ou commencer par la question pertinente à une étude. Les fiches méthodologiques et théoriques sont reliées entre elles.
 

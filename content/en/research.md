@@ -57,3 +57,5 @@ The boundaries are intentionally permeable: many of our most promising questions
 ## Important concepts
 
 Our [concept primers](/concepts/) introduce the definitions, determinants, theories, and measures behind our research, including [altruism](/concepts/altruism/). We also introduce our [proposed robust prosociality framework](/concepts/robust-prosociality/), whose explanatory model remains under development.
+
+Our [primer on well-being and prosociality](/concepts/well-being-and-prosociality/) brings two of these research axes together by asking when feeling better encourages helping and when helping supports well-being.

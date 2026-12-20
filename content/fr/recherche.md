@@ -57,3 +57,5 @@ Les frontières entre ces programmes sont volontairement perméables : plusieurs
 ## Concepts importants
 
 Nos [fiches conceptuelles](/fr/concepts/) présentent les définitions, les déterminants, les théories et les mesures qui éclairent nos recherches, notamment [l’altruisme](/fr/concepts/altruisme/). Nous présentons également notre [cadre proposé de prosocialité robuste](/fr/concepts/prosocialite-robuste/), dont le modèle explicatif reste en développement.
+
+Notre [fiche sur le bien-être et la prosocialité](/fr/concepts/bien-etre-et-prosocialite/) relie deux de ces axes en examinant quand le bien-être encourage l’aide et quand le fait d’aider soutient le bien-être.
