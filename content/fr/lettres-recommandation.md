@@ -29,3 +29,7 @@ Si possible, faites votre demande plusieurs semaines avant la première échéan
 > Je souhaite présenter ma candidature à [programme], et la lettre est attendue le [date]. J’ai suivi votre cours [nom du cours] à la session [session] et réalisé [bref rappel du travail]. Vous sentiriez-vous en mesure de rédiger une lettre solide à l’appui de ma candidature? Je peux vous transmettre mon CV, les critères du programme et des exemples de mon travail. Je comprends si votre emploi du temps ou votre connaissance de mon travail rendent la demande difficile. Merci d’y réfléchir.
 
 Après avoir obtenu son accord, regroupez les échéances et les consignes de transmission dans un seul message. Ajoutez votre CV, votre relevé de notes ou une ébauche de lettre de motivation si ces documents peuvent l’aider. Rappelez brièvement les travaux qu’elle a pu observer et les points que le comité lui demande d’aborder. Si la lettre apparaît toujours en attente dans le portail, envoyez un bref rappel quelques jours avant l’échéance. Remerciez ensuite la personne et informez-la du résultat.
+
+## Demander une lettre pour votre travail au labo SAGE
+
+Lorsque vous demandez une lettre au Pr Thériault, joignez le [journal d’activités commencé à votre arrivée]({{< relref "accueil-auxiliaires.md" >}}). Mettez en évidence deux ou trois contributions pertinentes pour votre candidature. Pour chacune, expliquez brièvement ce que vous avez fait et à quoi ce travail a abouti. Envoyez votre CV, la première échéance et les consignes de transmission dans le même message.

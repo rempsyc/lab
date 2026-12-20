@@ -15,6 +15,12 @@ Ce guide s’adresse aux personnes qui commencent un rôle de recherche convenu.
 
 Les lectures communes concernent les auxiliaires, les personnes aux cycles supérieurs, les postdoctorants et les autres membres en recherche. Convenez avec votre direction des lectures complémentaires utiles à votre rôle.
 
+## Tenez un journal d’activités dès le premier jour
+
+**Notez toutes vos heures, vos tâches et vos réalisations au labo dès le début.** Après chaque séance de travail, notez la date, le temps consacré, le projet, ce que vous avez fait et ce que vous avez terminé. Incluez la formation, les réunions et les tâches courantes. Si vous faites déjà un suivi de vos habitudes, ajoutez un rappel pour mettre votre journal à jour à la fin de chaque séance.
+
+Un tableur ou une simple note suffit. Voici à quoi peut ressembler une entrée. `8 oct. | 1,5 h | Revue de la littérature | Examiné 24 résumés et relevé 3 cas à discuter.` Tenez votre journal à jour. Quand vous [demanderez une lettre de recommandation]({{< relref "lettres-recommandation.md" >}}), le Pr Thériault y trouvera des exemples concrets de vos contributions.
+
 ## Vos premières lectures
 
 Suivez cet ordre et cochez chaque case après la lecture. Ces cases servent à votre suivi personnel; elles ne transmettent aucun formulaire au laboratoire et se réinitialisent lorsque vous rechargez la page. Notez vos questions pour votre première rencontre de projet.

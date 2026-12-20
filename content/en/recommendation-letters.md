@@ -29,3 +29,7 @@ Ask several weeks before the first deadline when possible. Say what you’re app
 > I’m applying to [program], and the letter is due [date]. I took [course] with you in [term] and wrote [brief reminder of the work]. Would you feel comfortable writing a strong letter in support of my application? I’d be happy to send my CV, the program criteria, and examples of my work. I understand if your schedule or familiarity with my work makes this difficult. Thank you for considering it.
 
 Once they agree, send the deadlines and submission instructions in one place. Include your CV, transcript or draft statement if helpful, and a short reminder of work they actually saw. Mention any prompts the committee asks referees to address. If the portal shows the letter as pending, send a brief reminder a few days before the deadline. Thank your referee afterward and let them know the outcome.
+
+## Requesting a letter for your work at the SAGE Lab
+
+When you ask Prof. Thériault for a letter, include the [activity log you started during onboarding]({{< relref "ra-onboarding.md" >}}). Highlight two or three contributions that fit the application. For each, briefly explain what you did and what came of it. Send your CV, the first deadline, and the submission instructions in the same message.

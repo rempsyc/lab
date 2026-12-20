@@ -15,6 +15,12 @@ This guide is for people starting an agreed research role. If you are exploring 
 
 The core readings apply to research assistants, graduate students, postdocs, and other research members. Agree with your supervisor on any additional readings for your role.
 
+## Start an activity log on day one
+
+**Log all your lab hours, tasks, and accomplishments from the start.** After each work session, record the date, time spent, project, what you did, and what you completed. Include training, meetings, and routine work. If you already track habits, add a reminder to update the log when you finish working.
+
+A spreadsheet or a simple note works. A typical entry might read `Oct. 8 | 1.5 h | Literature review | Screened 24 abstracts and flagged 3 cases for discussion.` Keep the log up to date. When you [ask for a recommendation letter]({{< relref "recommendation-letters.md" >}}), it gives Prof. Thériault concrete examples of your contributions.
+
 ## Your first readings
 
 Follow this order and tick each box after reading. These boxes are a personal aid, not a form sent to the lab; they reset when you reload the page. Note questions for your first project meeting.
