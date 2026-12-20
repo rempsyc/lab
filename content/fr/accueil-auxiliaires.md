@@ -61,6 +61,18 @@ Utilisez l’arbre de décision pour relier vos objectifs aux données, au finan
 Une archive d’idées à reprendre ou à combiner. Si vous avez une idée semblable, nous pouvons regarder ce qui existe déjà dans la banque et nous en inspirer. Une entrée ne signifie pas qu’un projet est actif, financé ou prêt à démarrer. Vous pouvez commencer votre rôle convenu sans lire l’archive.
 {{< /reading_step >}}
 
+## Outils pour le travail au quotidien
+
+Consultez ces guides au besoin. Choisissez une astuce à essayer dans une application que vous utilisez déjà.
+
+{{< reading_step id="power-user" label="Configurez vos outils de travail" page="devenir-un-power-user.md" title="Devenir un Power User" >}}
+Trouvez des façons de gagner du temps avec le courriel, le calendrier, les commandes vocales et la frappe.
+{{< /reading_step >}}
+
+{{< reading_step id="keyboard-shortcuts" label="Essayez quelques raccourcis clavier" page="raccourcis-clavier.md" title="Raccourcis clavier" >}}
+Choisissez des raccourcis pour les tâches que vous répétez souvent et exercez-vous à les utiliser au quotidien.
+{{< /reading_step >}}
+
 ## Lectures propres à votre rôle
 
 - **D.Psy. :** relisez les [attentes d’encadrement]({{< relref "candidatures-dpsy.md" >}}) et précisez leur application à votre projet convenu.

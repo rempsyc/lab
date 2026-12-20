@@ -61,6 +61,18 @@ Use the decision tree to connect your goals with available data, funding and sup
 An archive of ideas to revisit or combine. If you have a similar idea, we can check what is already in the bank and build on it. An entry does not mean a project is active, funded or ready to launch. You can start your agreed role without reading the archive.
 {{< /reading_step >}}
 
+## Tools for everyday work
+
+Use these guides as needed. Pick one change to try in an app you already use.
+
+{{< reading_step id="power-user" label="Set up your everyday tools" page="power-user.md" title="Become a Power User" >}}
+Find small ways to save time with email, calendars, voice commands, and typing.
+{{< /reading_step >}}
+
+{{< reading_step id="keyboard-shortcuts" label="Try a few keyboard shortcuts" page="keyboard-shortcuts.md" title="Keyboard Shortcuts" >}}
+Choose shortcuts for tasks you repeat often and practise them during your regular work.
+{{< /reading_step >}}
+
 ## Readings for your role
 
 - **PsyD students:** revisit the [supervision expectations]({{< relref "psyd-applicants.md" >}}) and confirm how they apply to your agreed project.
