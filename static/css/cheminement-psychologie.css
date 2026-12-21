@@ -267,6 +267,56 @@
 .psy-plan .psy-source { font-size: .9rem; }
 .psy-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
+.dpsy-plan .psy-terms {
+  grid-template-columns: repeat(3, clamp(12rem, 60vw, 14rem));
+}
+
+.dpsy-profile > summary {
+  border-bottom: 1px solid var(--psy-line);
+  margin: 0 0 .75rem;
+  padding: .75rem .15rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dpsy-profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem .75rem;
+}
+
+.dpsy-profiles a {
+  display: inline-block;
+  border: 1px solid var(--psy-line);
+  border-radius: .4rem;
+  padding: .45rem .65rem;
+  background: var(--psy-panel);
+  color: var(--psy-accent);
+  font-size: .9rem;
+}
+
+.dpsy-plan .psy-course-optional {
+  border-left: 3px solid var(--psy-option-line);
+}
+
+.dpsy-plan .psy-courses > .dpsy-continuation { border-style: dashed; }
+.dpsy-continuation a {
+  display: block;
+  padding: .65rem .7rem;
+  color: var(--psy-muted);
+  font-size: .82rem;
+  line-height: 1.4;
+}
+.dpsy-options,
+.dpsy-profile { scroll-margin-top: calc(var(--navbar-height, 5rem) + 1rem); }
+
+.dpsy-note {
+  border-left: 3px solid var(--psy-transition-line);
+  padding: .75rem 1rem;
+  background: var(--psy-transition);
+}
+.dpsy-note ul { margin-bottom: 0; }
+
 @media (prefers-reduced-motion: reduce) {
   .psy-plan .psy-course { transition: none; }
 }

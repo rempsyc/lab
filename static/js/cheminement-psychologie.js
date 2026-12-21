@@ -1,6 +1,4 @@
-const plan = document.querySelector("[data-psy-plan]");
-
-if (plan) {
+function initializePsychologyPlan(plan) {
   const grid = plan.querySelector(".psy-grid");
   const navigation = plan.querySelector("[data-psy-navigation]");
   const [previous, next] = navigation.querySelectorAll("button");
@@ -147,9 +145,19 @@ if (plan) {
     });
   }
 
-  const target = courses.get(location.hash.slice(5));
-  if (location.hash.startsWith("#psy-") && target) {
+  const target = [...courses.values()].find(card => location.hash === "#" + card.id);
+  if (target) {
     reveal(target);
     target.scrollIntoView();
   }
+}
+
+document.querySelectorAll("[data-psy-plan]").forEach(initializePsychologyPlan);
+
+for (const link of document.querySelectorAll("[data-psy-profile-link]")) {
+  const profile = document.getElementById(link.hash.slice(1));
+  if (location.hash === link.hash) profile.open = true;
+  link.addEventListener("click", event => {
+    if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) profile.open = true;
+  });
 }

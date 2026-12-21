@@ -1,0 +1,508 @@
+{
+  "courses": {
+    "PSY6073": {
+      "code": "PSY6073",
+      "title": "Psychopathologie clinique",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/psychopathologie-clinique/"
+    },
+    "PSY6103": {
+      "code": "PSY6103",
+      "title": "Évaluation et mesures psychologiques de l’adulte 1",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/evaluation-et-mesures-psychologiques-de-ladulte-1/"
+    },
+    "PSY6153": {
+      "code": "PSY6153",
+      "title": "Méthodes d’intervention auprès de l’adulte 1",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/methodes-dintervention-aupres-de-ladulte-1/"
+    },
+    "PSY6263": {
+      "code": "PSY6263",
+      "title": "Séminaire de méthodes de recherche liées à l’essai",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/seminaire-de-methodes-de-recherche-liees-a-lessai/"
+    },
+    "PSY9001": {
+      "code": "PSY9001",
+      "title": "Compétences interpersonnelles et techniques de l’entrevue 1 : L’alliance de travail et la première collecte d’informations",
+      "credits": 1,
+      "url": "https://www.uqar.ca/cours/competences-interpersonnelles-et-techniques-de-lentrevue-1-lalliance-de-travail-et-la-premiere-collecte-dinformations/"
+    },
+    "PSY6123": {
+      "code": "PSY6123",
+      "title": "Évaluation et mesures psychologiques de l’adulte 2",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/evaluation-et-mesures-psychologiques-de-ladulte-2/"
+    },
+    "PSY6163": {
+      "code": "PSY6163",
+      "title": "Méthodes d’intervention auprès de l’adulte 2",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/methodes-dintervention-aupres-de-ladulte-2/"
+    },
+    "PSY9011": {
+      "code": "PSY9011",
+      "title": "Compétences interpersonnelles et techniques de l’entrevue 2 : Les interactions problématiques",
+      "credits": 1,
+      "url": "https://www.uqar.ca/cours/competences-interpersonnelles-et-techniques-de-lentrevue-2-les-interactions-problematiques/",
+      "prerequisites": "PSY9001"
+    },
+    "PSY9021": {
+      "code": "PSY9021",
+      "title": "Compétences interpersonnelles et techniques de l’entrevue 3 : Les relations professionnelles",
+      "credits": 1,
+      "url": "https://www.uqar.ca/cours/competences-interpersonnelles-et-techniques-de-lentrevue-3-les-relations-professionnelles/",
+      "prerequisites": "PSY9011"
+    },
+    "PSY9143": {
+      "code": "PSY9143",
+      "title": "Éthique et déontologie",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/ethique-et-deontologie/"
+    },
+    "PSY9233": {
+      "code": "PSY9233",
+      "title": "Méthodes d’intervention en gestion de crise et en intervention post-traumatique",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/methodes-dintervention-en-gestion-de-crise-et-en-intervention-post-traumatique/"
+    },
+    "PSY9002": {
+      "code": "PSY9002",
+      "title": "Activités de recherche liées à l’essai 1",
+      "credits": 2,
+      "url": "https://www.uqar.ca/cours/activites-de-recherche-liees-a-lessai-1/",
+      "prerequisites": "PSY6263",
+      "rule": "Inscription au troisième trimestre (été 1)."
+    },
+    "PSY9031": {
+      "code": "PSY9031",
+      "title": "Projet d’essai doctoral : partie écrite",
+      "credits": 1,
+      "url": "https://www.uqar.ca/cours/projet-dessai-doctoral-partie-ecrite/"
+    },
+    "PSY5024": {
+      "code": "PSY5024",
+      "title": "Stage d’évaluation de l’adulte",
+      "credits": 4,
+      "url": "https://www.uqar.ca/cours/stage-devaluation-de-ladulte/",
+      "prerequisites": "PSY6073 et PSY6103 et PSY6123 et PSY9021 et PSY9143",
+      "rule": "Stage sur deux trimestres."
+    },
+    "PSY6031": {
+      "code": "PSY6031",
+      "title": "Enjeux et réalités des peuples autochtones en psychologie",
+      "credits": 1,
+      "url": "https://www.uqar.ca/cours/enjeux-et-realites-des-peuples-autochtones-en-psychologie/"
+    },
+    "PSY9041": {
+      "code": "PSY9041",
+      "title": "Projet d’essai doctoral : partie orale",
+      "credits": 1,
+      "url": "https://www.uqar.ca/cours/projet-dessai-doctoral-partie-orale/",
+      "prerequisites": "PSY9031",
+      "rule": "Inscription au trimestre suivant PSY9031."
+    },
+    "PSY9163": {
+      "code": "PSY9163",
+      "title": "Techniques d’analyses quantitatives multivariées",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/techniques-danalyses-quantitatives-multivariees/"
+    },
+    "PSY6021": {
+      "code": "PSY6021",
+      "title": "Enjeux et diversités individuelles, sociales et culturelles en psychologie",
+      "credits": 1,
+      "url": "https://www.uqar.ca/cours/enjeux-et-diversites-individuelles-sociales-et-culturelles-en-psychologie/"
+    },
+    "PSY9153": {
+      "code": "PSY9153",
+      "title": "Consultation et supervision",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/consultation-et-supervision/",
+      "prerequisites": "PSY9021"
+    },
+    "PSY9533": {
+      "code": "PSY9533",
+      "title": "Activités de recherche liées à l’essai 2",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/activites-de-recherche-liees-a-lessai-2/",
+      "prerequisites": "PSY9002"
+    },
+    "PSY5114": {
+      "code": "PSY5114",
+      "title": "Stage d’intervention auprès de l’adulte",
+      "credits": 14,
+      "url": "https://www.uqar.ca/cours/stage-dintervention-aupres-de-ladulte/",
+      "prerequisites": "PSY5024 et PSY6153 et PSY6163 et PSY9153",
+      "rule": "Stage sur deux trimestres."
+    },
+    "PSY9543": {
+      "code": "PSY9543",
+      "title": "Activités de recherche liées à l’essai 3",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/activites-de-recherche-liees-a-lessai-3/",
+      "prerequisites": "PSY9533",
+      "rule": "Inscription au neuvième trimestre (été 3)."
+    },
+    "PSY5018": {
+      "code": "PSY5018",
+      "title": "Internat I",
+      "credits": 18,
+      "url": "https://www.uqar.ca/cours/internat-i-2/",
+      "prerequisites": "PSY5014 ou PSY5114"
+    },
+    "PSY5118": {
+      "code": "PSY5118",
+      "title": "Internat II",
+      "credits": 18,
+      "url": "https://www.uqar.ca/cours/internat-ii-2/",
+      "prerequisites": "PSY5014 ou PSY5114"
+    },
+    "PSY9115": {
+      "code": "PSY9115",
+      "title": "Essai : dépôt final",
+      "credits": 15,
+      "url": "https://www.uqar.ca/cours/essai-depot-final/",
+      "prerequisites": "PSY9543"
+    },
+    "PSY9243": {
+      "code": "PSY9243",
+      "title": "Méthodes d’intervention et psychothérapie auprès des groupes",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/methodes-dintervention-et-psychotherapie-aupres-des-groupes/"
+    },
+    "PSY9423": {
+      "code": "PSY9423",
+      "title": "Méthodes d’intervention auprès de la famille",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/methodes-dintervention-aupres-de-la-famille/"
+    },
+    "PSY9453": {
+      "code": "PSY9453",
+      "title": "Méthodes d’intervention auprès des couples",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/methodes-dintervention-aupres-des-couples/"
+    },
+    "PSY9503": {
+      "code": "PSY9503",
+      "title": "Psychopharmacologie clinique",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/psychopharmacologie-clinique/"
+    },
+    "PSY6063": {
+      "code": "PSY6063",
+      "title": "Neuroanatomie et neurophysiologie du comportement humain",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/neuroanatomie-et-neurophysiologie-du-comportement-humain/"
+    },
+    "PSY6093": {
+      "code": "PSY6093",
+      "title": "Évaluation et mesures neuropsychologiques 1",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/evaluation-et-mesures-neuropsychologiques-1/"
+    },
+    "PSY9483": {
+      "code": "PSY9483",
+      "title": "Neuropsychopathologie 1",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/neuropsychopathologie-1/"
+    },
+    "PSY6193": {
+      "code": "PSY6193",
+      "title": "Évaluation et mesures neuropsychologiques 2",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/evaluation-et-mesures-neuropsychologiques-2/",
+      "prerequisites": "PSY6093"
+    },
+    "PSY9493": {
+      "code": "PSY9493",
+      "title": "Neuropsychopathologie 2",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/neuropsychopathologie-2/",
+      "prerequisites": "PSY9483"
+    },
+    "PSY5004": {
+      "code": "PSY5004",
+      "title": "Stage en neuropsychologie clinique 1",
+      "credits": 4,
+      "url": "https://www.uqar.ca/cours/stage-en-neuropsychologie-clinique-1/",
+      "prerequisites": "PSY6093 et PSY6183 et PSY6193 et PSY9021 et PSY9143 et PSY9493",
+      "rule": "Stage sur deux trimestres."
+    },
+    "PSY6183": {
+      "code": "PSY6183",
+      "title": "Remédiation cognitive et interventions systémiques en neuropsychologie",
+      "credits": 3,
+      "url": "https://www.uqar.ca/cours/remediation-cognitive-et-interventions-systemiques-en-neuropsychologie/"
+    },
+    "PSY5014": {
+      "code": "PSY5014",
+      "title": "Stage en neuropsychologie clinique 2",
+      "credits": 14,
+      "url": "https://www.uqar.ca/cours/stage-en-neuropsychologie-clinique-2/",
+      "prerequisites": "PSY5004 et PSY9153",
+      "rule": "Stage sur deux trimestres."
+    }
+  },
+  "profiles": [
+    {
+      "id": "adulte",
+      "title": "Psychologie clinique adulte",
+      "choices": [
+        "PSY9243",
+        "PSY9423",
+        "PSY9453",
+        "PSY9503",
+        "PSY6063"
+      ],
+      "terms": [
+        [
+          {
+            "course": "PSY6073"
+          },
+          {
+            "course": "PSY6103"
+          },
+          {
+            "course": "PSY6153"
+          },
+          {
+            "course": "PSY6263"
+          },
+          {
+            "course": "PSY9001"
+          }
+        ],
+        [
+          {
+            "course": "PSY6123"
+          },
+          {
+            "course": "PSY6163"
+          },
+          {
+            "course": "PSY9011"
+          },
+          {
+            "course": "PSY9021"
+          },
+          {
+            "course": "PSY9143"
+          },
+          {
+            "course": "PSY9233"
+          }
+        ],
+        [
+          {
+            "course": "PSY9002"
+          },
+          {
+            "course": "PSY9031"
+          }
+        ],
+        [
+          {
+            "course": "PSY5024"
+          },
+          {
+            "course": "PSY6031"
+          },
+          {
+            "course": "PSY9041"
+          },
+          {
+            "course": "PSY9163"
+          },
+          {
+            "choice": "Un cours optionnel"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5024"
+          },
+          {
+            "course": "PSY6021"
+          },
+          {
+            "course": "PSY9153"
+          },
+          {
+            "choice": "Un cours en méthodes d’intervention"
+          }
+        ],
+        [
+          {
+            "course": "PSY9533"
+          }
+        ],
+        [
+          {
+            "course": "PSY5114"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5114"
+          }
+        ],
+        [
+          {
+            "course": "PSY9543"
+          }
+        ],
+        [
+          {
+            "course": "PSY5018"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5018"
+          },
+          {
+            "course": "PSY5118"
+          },
+          {
+            "course": "PSY9115"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5118"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "neuro",
+      "title": "Neuropsychologie clinique",
+      "optional": [
+        "PSY6183",
+        "PSY9503"
+      ],
+      "terms": [
+        [
+          {
+            "course": "PSY6063"
+          },
+          {
+            "course": "PSY6093"
+          },
+          {
+            "course": "PSY6263"
+          },
+          {
+            "course": "PSY9001"
+          },
+          {
+            "course": "PSY9483"
+          }
+        ],
+        [
+          {
+            "course": "PSY6193"
+          },
+          {
+            "course": "PSY9011"
+          },
+          {
+            "course": "PSY9021"
+          },
+          {
+            "course": "PSY9143"
+          },
+          {
+            "course": "PSY9233"
+          },
+          {
+            "course": "PSY9493"
+          }
+        ],
+        [
+          {
+            "course": "PSY9002"
+          },
+          {
+            "course": "PSY9031"
+          }
+        ],
+        [
+          {
+            "course": "PSY5004"
+          },
+          {
+            "course": "PSY6031"
+          },
+          {
+            "course": "PSY6183"
+          },
+          {
+            "course": "PSY9041"
+          },
+          {
+            "course": "PSY9163"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5004"
+          },
+          {
+            "course": "PSY6021"
+          },
+          {
+            "course": "PSY9153"
+          },
+          {
+            "course": "PSY9503"
+          }
+        ],
+        [
+          {
+            "course": "PSY9533"
+          }
+        ],
+        [
+          {
+            "course": "PSY5014"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5014"
+          }
+        ],
+        [
+          {
+            "course": "PSY9543"
+          }
+        ],
+        [
+          {
+            "course": "PSY5018"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5018"
+          },
+          {
+            "course": "PSY5118"
+          },
+          {
+            "course": "PSY9115"
+          }
+        ],
+        [
+          {
+            "continuation": "PSY5118"
+          }
+        ]
+      ]
+    }
+  ]
+}
