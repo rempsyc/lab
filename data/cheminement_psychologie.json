@@ -20,7 +20,8 @@
           "code": "PSY1703",
           "title": "Psychologie sociale",
           "credits": 3,
-          "url": "https://www.uqar.ca/cours/psychologie-sociale-2/"
+          "url": "https://www.uqar.ca/cours/psychologie-sociale-2/",
+          "plannedOffers": "Automnes 2026, 2027 et 2028"
         },
         {
           "code": "PSY2633",
@@ -56,7 +57,8 @@
           "code": "PSY1663",
           "title": "Psychologie de la motivation et des émotions",
           "credits": 3,
-          "url": "https://www.uqar.ca/cours/psychologie-de-la-motivation-et-des-emotions/"
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-motivation-et-des-emotions/",
+          "plannedOffers": "Hivers 2027, 2028 et 2029"
         },
         {
           "code": "PSY1673",
@@ -80,7 +82,8 @@
           "code": "PSY1583",
           "title": "Analyse quantitative en psychologie",
           "credits": 3,
-          "url": "https://www.uqar.ca/cours/analyse-quantitative-en-psychologie/"
+          "url": "https://www.uqar.ca/cours/analyse-quantitative-en-psychologie/",
+          "plannedOffers": "Automnes 2026, 2027 et 2028"
         },
         {
           "code": "PSY1773",
@@ -160,6 +163,60 @@
       ]
     }
   ],
+  "transition": {
+    "scheduleDate": "mai 2026",
+    "courses": [
+      {
+        "code": "PSY2423",
+        "title": "Techniques avancées d’analyses quantitatives de données",
+        "credits": 3,
+        "url": "https://www.uqar.ca/cours/techniques-avancees-danalyses-quantitatives-de-donnees/",
+        "plannedOffers": "Hiver 2027",
+        "lastOffer": "Hiver 2028",
+        "prerequisites": "PSY1583",
+        "note": "Ce cours prépare aux activités de recherche PSY2603 et PSY2623."
+      },
+      {
+        "code": "PSY2623",
+        "title": "Activité de recherche en psychologie II",
+        "credits": 3,
+        "url": "https://www.uqar.ca/cours/activite-de-recherche-en-psychologie-ii/",
+        "plannedOffers": "Hiver 2027",
+        "lastOffer": "Hiver 2028",
+        "prerequisites": "PSY2603"
+      },
+      {
+        "code": "PSY2443",
+        "title": "Introduction à l’évaluation et l’intervention en psychologie clinique",
+        "credits": 3,
+        "url": "https://www.uqar.ca/cours/introduction-a-levaluation-et-lintervention-en-psychologie-clinique/",
+        "plannedOffers": "Automne 2026",
+        "lastOffer": "Automne 2027"
+      },
+      {
+        "code": "PSY2603",
+        "title": "Activité de recherche en psychologie I",
+        "credits": 3,
+        "url": "https://www.uqar.ca/cours/activite-de-recherche-en-psychologie-i/",
+        "plannedOffers": "Automne 2026",
+        "lastOffer": "Automne 2027"
+      },
+      {
+        "code": "PSY2393",
+        "title": "Psychologie comportementale et cognitive",
+        "credits": 3,
+        "url": "https://www.uqar.ca/cours/psychologie-comportementale-et-cognitive/",
+        "lastOffer": "Automne 2026"
+      },
+      {
+        "code": "PSY2403",
+        "title": "Psychologie du vieillissement",
+        "credits": 3,
+        "url": "https://www.uqar.ca/cours/psychologie-du-vieillissement/",
+        "lastOffer": "Automne 2026"
+      }
+    ]
+  },
   "blocks": [
     {
       "id": "A",

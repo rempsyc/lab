@@ -6,9 +6,12 @@
     <span class="psy-course-meta"><strong>{{ $course.code }}</strong><span>{{ $course.credits }} cr. <span aria-hidden="true">↗</span></span></span>
     <span class="psy-course-title">{{ $course.title }}</span>
   </a>
+  {{ with $course.plannedOffers }}<p><strong>Offre prévue</strong> {{ . }}</p>{{ end }}
+  {{ with $course.lastOffer }}<p class="psy-last-offer"><strong>Dernière offre prévue</strong> {{ . }}</p>{{ end }}
   {{ with $course.prerequisites }}<p><strong>Préalable{{ if gt (len (findRE "[A-Z]{3}[0-9]{4}" .)) 1 }}s{{ end }}</strong> {{ . }}</p>{{ end }}
   {{ with $course.corequisite }}<p><strong>À suivre en même temps</strong> {{ . }}</p>{{ end }}
   {{ with $course.rule }}<p>{{ . }}</p>{{ end }}
+  {{ with $course.note }}<p>{{ . }}</p>{{ end }}
   {{ if or (len $links) (in .related $course.code) }}
     <button type="button" class="psy-relation" data-psy-relation hidden aria-pressed="false"
       aria-label="Afficher les liens de préalables et de concomitance de {{ $course.code }}">Cours liés</button>

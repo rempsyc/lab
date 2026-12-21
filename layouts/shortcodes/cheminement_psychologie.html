@@ -2,6 +2,7 @@
 {{- $courses := slice -}}
 {{- range $plan.terms }}{{ $courses = $courses | append .courses }}{{ end -}}
 {{- range $plan.blocks }}{{ $courses = $courses | append .courses }}{{ end -}}
+{{- $courses = $courses | append $plan.transition.courses -}}
 {{- $related := slice -}}
 {{- range $courses -}}
   {{- with findRE "[A-Z]{3}[0-9]{4}" (printf "%s %s" (default "" .prerequisites) (default "" .corequisite)) -}}
@@ -13,7 +14,7 @@
 <div class="psy-plan" data-psy-plan>
   <p class="psy-intro">Cheminement type à temps complet à partir de l’automne 2026, au campus de Rimouski.</p>
   <p class="psy-summary"><strong>90 crédits</strong><span>60 obligatoires · 30 optionnels</span></p>
-  <p>Si vous avez commencé le programme avant l’automne 2026, l’offre de certains cours change pendant la transition. Communiquez avec le <a href="mailto:psy-mod@uqar.ca">Module de la psychologie</a> pour confirmer les cours à suivre selon votre dossier.</p>
+  <p>Si vous avez commencé le programme avant l’automne 2026, consultez les <a href="#psy-transition">cours de l’ancien programme en transition</a>. Le <a href="mailto:psy-mod@uqar.ca">Module de la psychologie</a> peut confirmer les cours à suivre selon votre dossier.</p>
 
   <section aria-labelledby="psy-grid-title">
     <h2 id="psy-grid-title">Les six trimestres</h2>
@@ -48,6 +49,16 @@
         </section>
       {{ end }}
     </div>
+  </section>
+
+  <section class="psy-transition" aria-labelledby="psy-transition">
+    <h2 id="psy-transition">Cours de l’ancien programme en transition</h2>
+    <p>Les cartes jaunes indiquent les cours dont le retrait est prévu. Les dates d’offre sur cette page proviennent du calendrier prévisionnel de {{ $plan.transition.scheduleDate }}. Pour confirmer une offre, consultez <a href="https://etudes.uqar.ca/horaire?CdPrgAdm=7751">l’horaire de l’UQAR</a> ou le <a href="mailto:psy-mod@uqar.ca">Module de la psychologie</a>.</p>
+    <ul class="psy-courses" role="list">
+      {{ range $plan.transition.courses }}
+        {{ partial "cheminement_cours.html" (dict "course" . "related" $related "kind" "Ancien programme") }}
+      {{ end }}
+    </ul>
   </section>
 
   <section class="psy-options" aria-labelledby="psy-options">
