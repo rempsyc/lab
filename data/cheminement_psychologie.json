@@ -1,0 +1,345 @@
+{
+  "terms": [
+    {
+      "season": "Automne",
+      "options": 0,
+      "courses": [
+        {
+          "code": "PSM1003",
+          "title": "Sensibilisation aux pratiques de la psychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/sensibilisation-aux-pratiques-de-la-psychologie/"
+        },
+        {
+          "code": "PSY1563",
+          "title": "Histoire de la psychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/histoire-de-la-psychologie-2/"
+        },
+        {
+          "code": "PSY1703",
+          "title": "Psychologie sociale",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-sociale-2/"
+        },
+        {
+          "code": "PSY2633",
+          "title": "Biopsychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/biopsychologie/"
+        },
+        {
+          "code": "PSY3083",
+          "title": "Psychologie du développement : enfance et adolescence",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-du-developpement-enfance-et-adolescence/"
+        }
+      ]
+    },
+    {
+      "season": "Hiver",
+      "options": 0,
+      "courses": [
+        {
+          "code": "PSY1573",
+          "title": "Méthodologies de la recherche en psychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/methodologies-de-la-recherche-en-psychologie/"
+        },
+        {
+          "code": "PSY1653",
+          "title": "Processus cognitifs",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/processus-cognitifs/"
+        },
+        {
+          "code": "PSY1663",
+          "title": "Psychologie de la motivation et des émotions",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-motivation-et-des-emotions/"
+        },
+        {
+          "code": "PSY1673",
+          "title": "Psychologie de la personnalité",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-personnalite-2/"
+        },
+        {
+          "code": "PSY3093",
+          "title": "Psychologie de développement : du jeune adulte à l’adulte âgé",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-developpement-du-jeune-adulte-a-ladulte-age/"
+        }
+      ]
+    },
+    {
+      "season": "Automne",
+      "options": 2,
+      "courses": [
+        {
+          "code": "PSY1583",
+          "title": "Analyse quantitative en psychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/analyse-quantitative-en-psychologie/"
+        },
+        {
+          "code": "PSY1773",
+          "title": "Psychologie humaniste",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-humaniste/"
+        },
+        {
+          "code": "PSY2343",
+          "title": "Théories et technique de l’entrevue",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/theories-et-technique-de-lentrevue/"
+        }
+      ]
+    },
+    {
+      "season": "Hiver",
+      "options": 2,
+      "courses": [
+        {
+          "code": "PSY1593",
+          "title": "Introduction à la psychométrie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/introduction-a-la-psychometrie/",
+          "prerequisites": "PSY1583"
+        },
+        {
+          "code": "PSY2383",
+          "title": "Introduction à la neuropsychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/introduction-a-la-neuropsychologie/",
+          "prerequisites": "PSY2633"
+        },
+        {
+          "code": "PSY3073",
+          "title": "Psychologie cognitive comportementale",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-cognitive-comportementale/"
+        }
+      ]
+    },
+    {
+      "season": "Automne",
+      "options": 3,
+      "courses": [
+        {
+          "code": "PSY1693",
+          "title": "Psychopathologie descriptive",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychopathologie-descriptive/"
+        },
+        {
+          "code": "PSY1753",
+          "title": "Psychologie dynamique",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-dynamique/"
+        }
+      ]
+    },
+    {
+      "season": "Hiver",
+      "options": 3,
+      "courses": [
+        {
+          "code": "PSY1633",
+          "title": "Psychologie de la perception",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-perception/"
+        },
+        {
+          "code": "PSY1743",
+          "title": "Psychologie, cultures et ethnicité",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-cultures-et-ethnicite/",
+          "prerequisites": "PSY1703"
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "A",
+      "title": "Santé mentale",
+      "courses": [
+        {
+          "code": "PSY2453",
+          "title": "Cyberpsychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/cyberpsychologie/"
+        },
+        {
+          "code": "PSY2683",
+          "title": "Psychologie de la dépendance",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-dependance/"
+        },
+        {
+          "code": "PSY3063",
+          "title": "Stress et adaptation",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/stress-et-adaptation/"
+        },
+        {
+          "code": "PSY3103",
+          "title": "Thèmes avancés en psychologie clinique",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/themes-avances-en-psychologie-clinique/",
+          "prerequisites": "PSY1753 et (PSY1773 ou PSY3073)"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Neuropsychologie et neurosciences",
+      "courses": [
+        {
+          "code": "PSY2493",
+          "title": "Thèmes avancés en neuropsychologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/themes-avances-en-neuropsychologie/",
+          "prerequisites": "PSY2383"
+        },
+        {
+          "code": "PSY2733",
+          "title": "Neuropsychologie et neurosciences sociales",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/neuropsychologie-et-neurosciences-sociales-2/"
+        },
+        {
+          "code": "PSY3123",
+          "title": "Sommeil et chronobiologie",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/sommeil-et-chronobiologie/"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Santé et sexualité",
+      "courses": [
+        {
+          "code": "PSY2573",
+          "title": "Psychologie de la santé",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-sante/"
+        },
+        {
+          "code": "PSY2593",
+          "title": "Psychologie de la sexualité",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-sexualite/"
+        },
+        {
+          "code": "PSY2673",
+          "title": "Victimes de violence sexuelle",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/victimes-de-violence-sexuelle/"
+        },
+        {
+          "code": "PSY2723",
+          "title": "Auteurs de violence sexuelle",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/auteurs-de-violence-sexuelle/"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Développement humain et social",
+      "courses": [
+        {
+          "code": "PLS1263",
+          "title": "Leadership, influence et pouvoir",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/leadership-influence-et-pouvoir/"
+        },
+        {
+          "code": "PSY1803",
+          "title": "Psychologie de la famille",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-de-la-famille/"
+        },
+        {
+          "code": "PSY2203",
+          "title": "Psychologie des relations interpersonnelles",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/psychologie-des-relations-interpersonnelles/"
+        },
+        {
+          "code": "PSY2473",
+          "title": "Thèmes avancés en psychologie du développement",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/themes-avances-en-psychologie-du-developpement/",
+          "prerequisites": "PSY3083 ou PSY3093"
+        },
+        {
+          "code": "PSY2503",
+          "title": "Thèmes avancés en psychologie sociale et de la personnalité",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/themes-avances-en-psychologie-sociale-et-de-la-personnalite/",
+          "prerequisites": "PSY1703"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Recherche – statistiques et expérience pratique",
+      "courses": [
+        {
+          "code": "PSY2433",
+          "title": "Techniques avancées d’analyses qualitatives de données",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/techniques-avancees-danalyses-qualitatives-de-donnees/",
+          "prerequisites": "PSY9623"
+        },
+        {
+          "code": "PSY9593",
+          "title": "Laboratoire de recherche",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/laboratoire-de-recherche-2/",
+          "rule": "Avoir réussi 45 crédits du programme."
+        },
+        {
+          "code": "PSY9603",
+          "title": "Thèmes avancés en recherche expérimentale",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/themes-avances-en-recherche-experimentale-2/",
+          "prerequisites": "PSY1573"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Thèse de spécialisation",
+      "courses": [
+        {
+          "code": "PSY9163",
+          "title": "Techniques d’analyses quantitatives multivariées",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/techniques-danalyses-quantitatives-multivariees/",
+          "rule": "Avoir réussi 60 crédits du programme."
+        },
+        {
+          "code": "PSY9623",
+          "title": "Activité de recherche en psychologie (thèse de spécialisation) 1",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/activite-de-recherche-en-psychologie-these-de-specialisation-1-2/",
+          "rule": "Avoir réussi 60 crédits du programme et avoir une moyenne cumulative d’au moins 3,5 sur 4,3."
+        },
+        {
+          "code": "PSY9633",
+          "title": "Activité de recherche en psychologie (thèse de spécialisation) 2",
+          "credits": 3,
+          "url": "https://www.uqar.ca/cours/activite-de-recherche-en-psychologie-these-de-specialisation-2-2/",
+          "prerequisites": "PSY9623",
+          "rule": "Avoir réussi 60 crédits du programme et avoir une moyenne cumulative d’au moins 3,5 sur 4,3.",
+          "corequisite": "PSY9163"
+        }
+      ]
+    }
+  ]
+}

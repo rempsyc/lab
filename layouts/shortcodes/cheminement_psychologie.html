@@ -1,0 +1,73 @@
+{{- $plan := hugo.Data.cheminement_psychologie -}}
+{{- $courses := slice -}}
+{{- range $plan.terms }}{{ $courses = $courses | append .courses }}{{ end -}}
+{{- range $plan.blocks }}{{ $courses = $courses | append .courses }}{{ end -}}
+{{- $related := slice -}}
+{{- range $courses -}}
+  {{- with findRE "[A-Z]{3}[0-9]{4}" (printf "%s %s" (default "" .prerequisites) (default "" .corequisite)) -}}
+    {{- $related = $related | append . -}}
+  {{- end -}}
+{{- end -}}
+<link rel="stylesheet" href="{{ "css/cheminement-psychologie.css" | relURL }}">
+<script src="{{ "js/cheminement-psychologie.js" | relURL }}" defer></script>
+<div class="psy-plan" data-psy-plan>
+  <p class="psy-intro">Cheminement type à temps complet à partir de l’automne 2026, au campus de Rimouski.</p>
+  <p class="psy-summary"><strong>90 crédits</strong><span>60 obligatoires · 30 optionnels</span></p>
+  <p>Si vous avez commencé le programme avant l’automne 2026, l’offre de certains cours change pendant la transition. Communiquez avec le <a href="mailto:psy-mod@uqar.ca">Module de la psychologie</a> pour confirmer les cours à suivre selon votre dossier.</p>
+
+  <section aria-labelledby="psy-grid-title">
+    <h2 id="psy-grid-title">Les six trimestres</h2>
+    <div class="psy-toolbar">
+      <p id="psy-grid-help">Faites défiler la grille horizontalement. Les fiches de cours s’ouvrent dans un nouvel onglet.</p>
+      <div class="psy-navigation" data-psy-navigation hidden>
+        <button type="button" data-psy-direction="-1" aria-controls="psy-grid" aria-label="Trimestre précédent">←</button>
+        <button type="button" data-psy-direction="1" aria-controls="psy-grid" aria-label="Trimestre suivant">→</button>
+      </div>
+    </div>
+    <div class="psy-grid" id="psy-grid" tabindex="0" role="region" aria-labelledby="psy-grid-title" aria-describedby="psy-grid-help">
+      {{ range $year := seq 3 }}
+        <section class="psy-year" aria-labelledby="psy-year-{{ $year }}">
+          <h3 id="psy-year-{{ $year }}">{{ if eq $year 1 }}1re{{ else }}{{ $year }}e{{ end }} année</h3>
+          <div class="psy-terms">
+            {{ range $offset := seq 0 1 }}
+              {{ $index := add (mul (sub $year 1) 2) $offset }}
+              {{ $term := index $plan.terms $index }}
+              <section class="psy-term" aria-labelledby="psy-term-{{ add $index 1 }}">
+                <h4 id="psy-term-{{ add $index 1 }}">{{ $term.season }} <span>Trimestre {{ add $index 1 }}</span></h4>
+                <ul class="psy-courses" role="list">
+                  {{ range $term.courses }}
+                    {{ partial "cheminement_cours.html" (dict "course" . "related" $related "kind" "Obligatoire") }}
+                  {{ end }}
+                  {{ with $term.options }}
+                    <li class="psy-slot"><a href="#psy-options">{{ . }} cours optionnels <strong>{{ mul . 3 }} cr.</strong></a></li>
+                  {{ end }}
+                </ul>
+              </section>
+            {{ end }}
+          </div>
+        </section>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="psy-options" aria-labelledby="psy-options">
+    <h2 id="psy-options">Cours optionnels</h2>
+    <ul>
+      <li>Choisir 10 cours (30 crédits) dans les blocs A à E.</li>
+      <li>Avec la thèse de spécialisation, suivre les 3 cours du bloc F (9 crédits) et choisir 7 cours dans les blocs A à E (21 crédits).</li>
+    </ul>
+    <p>Avec l’accord du Module, jusqu’à 6 crédits optionnels peuvent être choisis hors de cette liste. Consultez <a href="https://etudes.uqar.ca/horaire?CdPrgAdm=7751">l’horaire de l’UQAR</a> pour vérifier l’offre par trimestre.</p>
+    {{ range $plan.blocks }}
+      <details class="psy-block">
+        <summary><span class="psy-block-id">{{ .id }}</span><span>{{ .title }}</span></summary>
+        <ul class="psy-courses" role="list">
+          {{ range .courses }}
+            {{ partial "cheminement_cours.html" (dict "course" . "related" $related "kind" "Optionnel") }}
+          {{ end }}
+        </ul>
+      </details>
+    {{ end }}
+  </section>
+  <p class="psy-source"><a href="https://www.uqar.ca/programmes-domaines-detudes/baccalaureat-en-psychologie/">Plan de formation officiel de l’UQAR (7751)</a></p>
+  <div class="psy-status" role="status"></div>
+</div>
