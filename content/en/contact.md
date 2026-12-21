@@ -19,6 +19,8 @@ Rimouski, QC G5L 2A4
 
 [![Pavilion U visitor map at UQAR](https://remi-theriault.com/contact/pavilion-u-visitor-map.svg)](https://remi-theriault.com/contact/pavilion-u-visitor-map.svg)
 
+[Walking from the cafeteria? View the campus route.](https://remi-theriault.com/contact/pavilion-u-campus-route.svg)
+
 {{< research_image src="media/lab.jpeg" alt="The building housing the SAGE Lab at the Université du Québec à Rimouski" >}}
 
 {{< google_map lang="en" >}}
