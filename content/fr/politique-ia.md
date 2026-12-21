@@ -30,6 +30,8 @@ Au labo SAGE, je veux qu’on **fasse un travail plus rigoureux à effort consta
 
 L’IA peut aider à explorer des idées, à écrire et corriger du code, à réviser un texte ou à critiquer une étude ou un manuscrit. Choisissez l’outil selon la tâche. Discutez des usages importants avec votre direction ou vos collègues et convenez de l’accès et des coûts avant que quelqu’un paie un abonnement.
 
+Quand vous me soumettez un travail pour obtenir des commentaires, il m’arrive de m’appuyer sur l’IA pour l’examiner. Je peux lui demander de repérer un passage où le raisonnement manque de clarté, de proposer des vérifications pour une analyse ou de soulever des questions à approfondir. Cela m’aide à vous répondre plus vite et à consacrer plus de temps aux points qui méritent un examen attentif. Je vérifie ses suggestions et j’assume la responsabilité des commentaires que je vous transmets. Si vous préférez que j’examine votre travail sans l’aide de l’IA, dites-le-moi au moment de me l’envoyer.
+
 ## Apprendre assez pour vérifier le travail
 
 Servez-vous de l’IA pour aborder des méthodes statistiques ou des devis de recherche qui vous semblaient hors de portée ou trop longs à maîtriser. Demandez des exemples détaillés, d’autres explications, des exercices ou des commentaires sur votre raisonnement. C’est le **cercle vertueux** que je souhaite voir. Mieux comprendre vous aide à repérer plus d’erreurs, et chercher à les expliquer approfondit votre compréhension.

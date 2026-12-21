@@ -30,6 +30,8 @@ At the SAGE Lab, I want us to **do more rigorous work with the same effort**. Pu
 
 AI can help you explore ideas, write and debug code, revise prose, and critique a study or manuscript. Choose a tool that fits the task. Discuss substantial uses with your supervisor or collaborators and agree on access and costs before anyone pays for a subscription.
 
+When you send me work for feedback, I may use AI to help review it. For example, I might ask it to flag unclear reasoning, suggest checks for an analysis, or identify questions worth pursuing. That helps me get feedback to you sooner and spend more time on what needs a closer look. I check its suggestions and take responsibility for the feedback I give you. If you’d prefer that I review something without AI, please tell me when you send it.
+
 ## Learn enough to check the work
 
 Use AI to tackle statistics and research design that would otherwise take too long to learn or feel out of reach. Ask it for worked examples, alternative explanations, practice problems, or feedback on your reasoning. The **virtuous cycle** I want to see is simple. You learn more, so you can catch more mistakes, and investigating those mistakes deepens your understanding.
