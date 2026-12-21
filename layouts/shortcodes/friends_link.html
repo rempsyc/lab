@@ -1,0 +1,3 @@
+{{ with site.GetPage (cond (eq site.Language.Lang "fr") "/amis" "/friends") }}
+<p>{{ if eq site.Language.Lang "fr" }}Découvrez aussi <a href="{{ .RelPermalink }}">les amis du labo</a> et leurs travaux.{{ else }}Explore the research of our <a href="{{ .RelPermalink }}">Friends of the Lab</a>.{{ end }}</p>
+{{ end }}

@@ -49,4 +49,7 @@
       </div>
     </section>
   {{ end }}
+  {{ with site.GetPage (cond (eq site.Language.Lang "fr") "/amis" "/friends") }}
+    <p class="mt-16 text-center"><a class="underline underline-offset-4" href="{{ .RelPermalink }}">{{ if eq site.Language.Lang "fr" }}Découvrez les amis du labo{{ else }}Meet the Friends of the Lab{{ end }}</a></p>
+  {{ end }}
 </div>

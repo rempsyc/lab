@@ -85,6 +85,8 @@ Pour proposer un stage postdoctoral avec le Prof. Thériault, remplissez le **[f
 
 {{< join_section title="Collaborations de recherche et partenariats avec le milieu" >}}
 
+{{< friends_link >}}
+
 Le labo SAGE est ouvert aux collaborations avec des équipes de recherche, des organismes et des partenaires du milieu qui apportent des questions, des méthodes, des populations ou des savoirs pratiques complémentaires.
 
 Les partenaires sont encouragés à apporter ou à chercher un financement indépendant, un soutien par une subvention commune ou d’autres ressources pour le travail proposé. L’obtention d’un financement améliorerait considérablement les chances d’établir une collaboration avec mon laboratoire à quelque niveau que ce soit, particulièrement lorsque le projet exige de rémunérer des personnes participantes, du personnel de recherche ou un encadrement important.

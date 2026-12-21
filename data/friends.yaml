@@ -1,0 +1,67 @@
+- name: Jay Van Bavel
+  photo: vanbavel
+  lab: https://www.centerconflictcooperation.com/
+  url: https://www.jayvanbavel.com/
+  university: New York University
+  en: Group identity, conflict and cooperation
+  fr: Identité de groupe, conflit et coopération
+- name: Jay Olson
+  photo: olson
+  url: https://www.jayolson.org/
+  university: University of Toronto Mississauga
+  en: Creativity and placebo effects
+  fr: Créativité et effets placebo
+- name: Steve Rathje
+  photo: rathje
+  lab: https://stevenrathje.com/#:~:text=Psychology%20of%20Technology%20Lab
+  crop: 1284x1280 Top
+  square: 770x770 Center
+  url: https://stevenrathje.com/
+  university: Carnegie Mellon University
+  en: How social media and AI shape our beliefs
+  fr: L’effet des médias sociaux et de l’IA sur nos croyances
+- name: Bruna Mota
+  photo: mota
+  original: friends/mota.png
+  lab: https://inctsani.org/global-cooperation
+  url: https://www.centerconflictcooperation.com/people#:~:text=BRUNA%20MOTA
+  university: Mackenzie Presbyterian University
+  en: Cooperation across political divides
+  fr: La coopération au-delà des clivages politiques
+- name: Dominique Makowski
+  photo: makowski
+  url: https://dominiquemakowski.github.io/
+  lab: https://realitybendinglab.com/
+  university: University of Sussex
+  en: Perception of reality and open research tools
+  fr: Perception de la réalité et outils de recherche libres
+- name: Daniel Low
+  photo: low
+  url: https://danielmlow.github.io/
+  lab: https://childmind.org/science/advancing-methods/dair/arc-lab/
+  university: Child Mind Institute
+  en: AI, meditation and mental health
+  fr: IA, méditation et santé mentale
+- name: Yikai Xu
+  photo: xu
+  crop: 507x212 Top
+  square: 212x212 Center
+  url: https://steinhardt.nyu.edu/programs/clinical-counseling-psychology/student-experience/yikai-xu
+  lab: https://steinhardt.nyu.edu/culture-emotion-and-health-lab
+  university: New York University
+  en: Culture, emotion regulation and contemplative practices
+  fr: Culture, régulation émotionnelle et pratiques contemplatives
+- name: Nadine Knab
+  photo: knab
+  lab: https://affective-polarization.hu-berlin.de/civil-society-interventions-lab/
+  url: https://www.nadine-knab.com/
+  university: Charité – Universitätsmedizin Berlin
+  en: Peace psychology and forced migration
+  fr: Psychologie de la paix et migration forcée
+- name: Gregory J. Depow
+  photo: depow
+  url: https://gregdepow.com/?page_id=239
+  lab: https://gregdepow.com/
+  university: Lakehead University
+  en: Empathy and the effort we put into helping
+  fr: L’empathie et les efforts qu’on fait pour aider

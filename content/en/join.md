@@ -85,6 +85,8 @@ To propose a postdoctoral appointment with Prof. Thériault, complete the **[pos
 
 {{< join_section title="Research collaborators and community partners" >}}
 
+{{< friends_link >}}
+
 The SAGE Lab is open to collaborations with researchers, organizations, and community partners who bring complementary questions, methods, populations, or practical knowledge.
 
 Collaborators are encouraged to bring or pursue independent funding, shared grant support, or other resources for the proposed work. Successful funding would substantially improve the chances of establishing a collaboration with my lab at any level, especially when the project requires participant compensation, research assistance, or substantial supervision.
