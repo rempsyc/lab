@@ -1,0 +1,20 @@
+{{- $course := .course -}}
+{{- $links := findRE "[A-Z]{3}[0-9]{4}" (printf "%s %s" (default "" $course.prerequisites) (default "" $course.corequisite)) | uniq -}}
+<li id="{{ default "psy-" .prefix }}{{ $course.code }}" class="psy-course{{ if eq .kind "Optionnel" }} psy-course-optional{{ end }}" data-psy-code="{{ $course.code }}" data-psy-links="{{ delimit $links " " }}">
+  <a class="psy-course-link" href="{{ $course.url }}" target="_blank" rel="noopener"
+    aria-label="{{ $course.code }} — {{ $course.title }}, {{ $course.credits }} crédits, {{ .kind | lower }} (nouvel onglet)">
+    <span class="psy-course-meta"><strong>{{ $course.code }}</strong><span>{{ $course.credits }} cr. <span aria-hidden="true">↗</span></span></span>
+    <span class="psy-course-title">{{ $course.title }}</span>
+  </a>
+  {{ if .showKind }}<p><strong>{{ .kind }}</strong></p>{{ end }}
+  {{ with $course.plannedOffers }}<p><strong>Offre prévue</strong> {{ . }}</p>{{ end }}
+  {{ with $course.lastOffer }}<p class="psy-last-offer"><strong>Dernière offre prévue</strong> {{ . }}</p>{{ end }}
+  {{ with $course.prerequisites }}<p><strong>Préalable{{ if gt (len (findRE "[A-Z]{3}[0-9]{4}" .)) 1 }}s{{ end }}</strong> {{ . }}</p>{{ end }}
+  {{ with $course.corequisite }}<p><strong>À suivre en même temps</strong> {{ . }}</p>{{ end }}
+  {{ with $course.rule }}<p>{{ . }}</p>{{ end }}
+  {{ with $course.note }}<p>{{ . }}</p>{{ end }}
+  {{ if or (len $links) (in .related $course.code) }}
+    <button type="button" class="psy-relation" data-psy-relation hidden aria-pressed="false"
+      aria-label="Afficher les liens de préalables et de concomitance de {{ $course.code }}">Cours liés</button>
+  {{ end }}
+</li>

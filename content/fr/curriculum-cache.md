@@ -13,6 +13,8 @@ Une FAQ du Labo SAGE pour les personnes qui étudient à l’UQAR ou qui envisag
 
 ## S’orienter à l’UQAR
 
+Consultez le [cheminement au baccalauréat en psychologie – UQAR]({{< relref "cheminement-psychologie.md" >}}) pour voir les cours de chaque trimestre, les options et les préalables.
+
 ### Que veulent dire « cégep », « bac », « maîtrise » et « doctorat »?
 
 Au Québec, le parcours préuniversitaire passe souvent par un DEC au cégep. Le baccalauréat est un diplôme universitaire de premier cycle, la maîtrise relève du deuxième cycle et le doctorat, du troisième. Les diplômes portant des noms semblables ailleurs peuvent correspondre à des niveaux différents. Si vous avez étudié dans un autre système, demandez à l’UQAR comment vos études seront évaluées et quels documents fournir. Les plans de cours détaillés peuvent servir à l’évaluation des équivalences.
