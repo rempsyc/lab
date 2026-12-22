@@ -50,6 +50,17 @@
     </section>
   {{ end }}
   {{ with site.GetPage (cond (eq site.Language.Lang "fr") "/amis" "/friends") }}
-    <p class="mt-16 text-center"><a class="underline underline-offset-4" href="{{ .RelPermalink }}">{{ if eq site.Language.Lang "fr" }}Découvrez les amis du labo{{ else }}Meet the Friends of the Lab{{ end }}</a></p>
+    <section class="mt-16 text-center" aria-labelledby="friends-heading">
+      <h2 id="friends-heading" class="mb-8 border-b border-gray-200 pb-3 text-center text-2xl font-semibold text-gray-900">{{ .Title }}</h2>
+      <div class="flex justify-center" aria-hidden="true">
+        {{ range $i, $friend := first 6 hugo.Data.friends }}
+          {{ $img := (partial "friend-portrait.html" $friend).Resize "160x q88" }}
+          <img src="{{ $img.RelPermalink }}" alt="" width="80" height="80" loading="lazy"
+               class="rounded-full object-cover" style="width:min(16%,5rem);height:auto;aspect-ratio:1;border:3px solid white;{{ if $i }}margin-left:max(-4%,-1rem);{{ end }}">
+        {{ end }}
+      </div>
+      <p class="mx-auto mt-5 max-w-2xl leading-relaxed text-gray-600">{{ $content.friends_text }}</p>
+      <a class="mt-5 inline-block text-lg font-semibold underline underline-offset-4" href="{{ .RelPermalink }}">{{ $content.friends_link }} <span aria-hidden="true">→</span></a>
+    </section>
   {{ end }}
 </div>

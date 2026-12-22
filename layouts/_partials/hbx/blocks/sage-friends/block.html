@@ -7,11 +7,7 @@
   </header>
   <div class="flex flex-wrap justify-center gap-x-8 gap-y-12" style="max-width:54rem;margin:auto">
     {{ range hugo.Data.friends }}
-      {{ $portrait := resources.Get (default (printf "friends/%s.jpg" .photo) .original) }}
-      {{ with .crop }}{{ $portrait = $portrait.Crop . }}{{ end }}
-      {{ with .square }}{{ $portrait = $portrait.Crop . }}{{ end }}
-      {{ $img := $portrait }}
-      {{ if not .original }}{{ $img = $portrait.Fill (default "400x400 Smart q90" .fill) }}{{ end }}
+      {{ $img := partial "friend-portrait.html" . }}
       <article style="width:16rem;max-width:100%">
         <a href="{{ .url }}" class="block">
           <img src="{{ $img.RelPermalink }}" alt="" width="{{ $img.Width }}" height="{{ $img.Height }}" class="mx-auto h-44 w-44 rounded-full object-cover">

@@ -11,6 +11,8 @@ sections:
     content:
       title: Équipe
       text: SAGE rassemble des personnes étudiantes et chercheuses qui s’intéressent au soi, à l’altruisme, aux groupes et à l’empathie.
+      friends_text: Certaines de nos plus belles conversations scientifiques ont lieu avec des amis d’autres laboratoires. Découvrez les personnes qui nous inspirent, bousculent nos idées et partagent notre curiosité.
+      friends_link: Découvrez les amis du labo
       groups:
         - name: Direction du laboratoire
           members:

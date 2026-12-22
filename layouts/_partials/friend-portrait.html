@@ -1,0 +1,5 @@
+{{- $portrait := resources.Get (default (printf "friends/%s.jpg" .photo) .original) -}}
+{{- with .crop }}{{ $portrait = $portrait.Crop . }}{{ end -}}
+{{- with .square }}{{ $portrait = $portrait.Crop . }}{{ end -}}
+{{- if not .original }}{{ $portrait = $portrait.Fill (default "400x400 Smart q90" .fill) }}{{ end -}}
+{{- return $portrait -}}
