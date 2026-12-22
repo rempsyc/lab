@@ -13,7 +13,6 @@
   fr: Créativité et effets placebo
 - name: Steve Rathje
   photo: rathje
-  lab: https://stevenrathje.com/#:~:text=Psychology%20of%20Technology%20Lab
   crop: 1284x1280 Top
   square: 770x770 Center
   url: https://stevenrathje.com/
@@ -60,7 +59,6 @@
 - name: Gregory J. Depow
   photo: depow
   url: https://gregdepow.com/?page_id=239
-  lab: https://gregdepow.com/
   university: Lakehead University
   en: Empathy and the effort we put into helping
   fr: L’empathie et les efforts qu’on fait pour aider
@@ -72,3 +70,11 @@
   university: Université du Québec en Outaouais
   en: Parental well-being and positive psychology
   fr: Bien-être des parents et psychologie positive
+- name: Lara B. Aknin
+  photo: aknin
+  fill: 400x400 Center q90
+  url: https://www.sfu.ca/psychology/about/people/current-faculty/laknin.html
+  lab: https://www.sfu.ca/psychology/research/hhl.html
+  university: Simon Fraser University
+  en: Prosocial behaviour and happiness
+  fr: Comportements prosociaux et bonheur
