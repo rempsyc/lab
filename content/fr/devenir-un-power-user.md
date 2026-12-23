@@ -47,6 +47,12 @@ En marchant, je peux demander à [Siri](https://support.apple.com/fr-ca/guide/ip
 
 Les raccourcis clavier réduisent le nombre de clics quand on change de fenêtre, modifie un document ou répond à un courriel. Le [guide des raccourcis clavier](../raccourcis-clavier/) rassemble ceux que j’utilise le plus, par tâche et par application.
 
+## Lire rapidement pour saisir l’essentiel
+
+Commencez par le titre, les intertitres et les premières lignes. Ensuite, repérez les mots qui portent les idées principales. Vous pouvez sauter d’une section à l’autre et passer par-dessus des déterminants comme « le » ou « un » à cette première lecture. Par exemple, « sommeil », « étudiants » et « résultats aux examens » donnent vite une idée du sujet. Des concepts associés peuvent s’activer les uns les autres, comme l’illustrent les travaux sur l’amorçage sémantique.
+
+Une fois le passage pertinent repéré, ralentissez pour vérifier ce que l’auteur affirme. Un mot comme « pas » ou « seulement » peut changer le sens. [Synthèse sur la lecture rapide et le survol](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) · [Recherche sur l’amorçage sémantique](https://doi.org/10.1111/cogs.12007)
+
 ## Taper sans regarder le clavier
 
 Cette technique s’appelle la **frappe à dix doigts**. Sur un clavier QWERTY, posez les doigts de la main gauche sur **A S D F**, de l’auriculaire à l’index, et ceux de la main droite sur **J K L ;**, de l’index à l’auriculaire. Les petits reliefs sur **F** et **J** permettent de retrouver votre position sans regarder. Utilisez l’un ou l’autre pouce pour la barre d’espacement.

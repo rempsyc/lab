@@ -47,6 +47,12 @@ While I’m walking, I can ask [Siri](https://support.apple.com/en-ca/guide/ipho
 
 Keyboard shortcuts can cut down on clicks when you switch windows, edit a document, or reply to an email. The [Keyboard Shortcuts guide](../keyboard-shortcuts/) gathers the ones I use most, organized by task and app.
 
+## Speed reading for the gist
+
+Start with the title, headings, and opening lines. Then scan for the words that carry the main ideas. You can jump between sections and skip words such as “the” or “a” on this first pass. For example, “sleep,” “students,” and “exam scores” quickly bring the topic to mind. Related concepts can cue one another, an idea from research on semantic priming.
+
+Once you’ve found the passage you need, slow down to check what the author actually claims. A word like “not” or “only” can change the meaning. [Research review on speed reading and skimming](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) · [Research on semantic priming](https://doi.org/10.1111/cogs.12007)
+
 ## Type without looking at the keyboard
 
 This technique is called **touch typing**. On a QWERTY keyboard, rest your left fingers on **A S D F** and your right fingers on **J K L ;**, from the little finger to the index finger on the left and from the index finger to the little finger on the right. Feel for the raised marks on **F** and **J** to find your position without looking. Use either thumb for the space bar.
