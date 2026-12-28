@@ -6,7 +6,8 @@
   "description": "Bilingual website for the SAGE Lab at UQAR",
   "scripts": {
     "dev": "hugo server --bind 0.0.0.0 --poll 700ms --disableFastRender --noTimes",
-    "build": "hugo --minify --noTimes && pnpm run manual:pdf && pnpm run pagefind",
+    "build": "hugo --minify --noTimes && pnpm run manual:build && pnpm run pagefind",
+    "manual:build": "python manual-poc/build.py --publish",
     "manual:pdf": "node scripts/build-manual-pdfs.mjs",
     "pagefind": "pagefind --site public"
   },

@@ -1,18 +1,22 @@
 # Manual PDF maintenance
 
+The [Quarto build](../manual-poc/README.md) now produces both books, individual PDFs
+and both legacy download paths. Run `pnpm run build` for the combined site.
+
+## Optional legacy Hugo export
+
 The printable English and French manuals are generated from Hugo's rendered pages,
 including shortcodes and images. The order and membership come from
 `layouts/_partials/lab_manual_tree.html`, shared with the live manual and site index.
 Add new manual sections there; do not maintain a separate PDF chapter list.
 
 One-time setup: `pnpm install` and `pnpm exec playwright install chromium`.
-Run `pnpm run build` to rebuild the site and both PDFs. After a standalone Hugo
+After a fresh standalone Hugo
 build, `pnpm run manual:pdf` regenerates only the PDFs. Outputs are
 `public/downloads/sage-lab-manual-en.pdf` and `sage-lab-manual-fr.pdf`.
 Generated PDFs are deployment artifacts, not source files to commit.
 
-The GitHub build generates both PDFs on every deployment and pull-request build.
-It fails if a chapter or image is missing. No manual reminder is required.
+Run this export before the Quarto adapter replaces the generated Hugo indexes.
 Check pagination after changing print styles, adding a new shortcode, or adding
 unusually wide tables. Local preview alone does not regenerate PDFs; run the build
 before reviewing PDF downloads. Keep the original page URLs stable: online links
