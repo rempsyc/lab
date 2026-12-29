@@ -14,6 +14,13 @@ async function check() {
     for (const [route, query] of [['/manual/', 'workload'], ['/fr/manuel/', 'charge']]) {
       if (integrated) {
         const fr = route.startsWith('/fr/');
+        await page.goto(origin + (fr ? '/fr/' : '/'));
+        const menu = page.locator('a.nav-link').filter({hasText: fr ? 'Guide du labo' : 'Lab Manual'}).first();
+        const [book] = await Promise.all([page.waitForEvent('popup'), menu.click()]);
+        await book.waitForURL(origin + route);
+        await book.close();
+        assert.ok(await page.locator('a[href="https://github.com/rempsyc/lab"]').first()
+          .evaluate(a => a.target === '_blank' && a.relList.contains('noopener')));
         await page.goto(origin + (fr ? '/fr/guide-labo/' : '/lab-manual/'));
         await page.waitForURL(origin + route);
         const archived = await page.request.get(origin + '/downloads/sage-lab-manual-' + (fr ? 'fr' : 'en') + '.pdf');
@@ -31,6 +38,9 @@ async function check() {
           i.src === 'https://www.computerhope.com/issues/pictures/fingers.jpg' || i.naturalWidth > 0)), url);
         if (await page.locator('main h2').count()) assert.ok(await page.locator('#TOC a').count(), url);
         if (/lab-philosophy|philosophie-labo/.test(url)) {
+          assert.ok(await page.locator('main p a[href^="https://"]:not([href*="labosage.com"])').first()
+            .evaluate(a => a.target === '_blank' && a.relList.contains('noopener')));
+          assert.notEqual(await page.locator('.actions [hreflang]').getAttribute('target'), '_blank');
           const gap = await page.locator('main ul > li + li').first().evaluate(item =>
             item.getBoundingClientRect().top - item.previousElementSibling.getBoundingClientRect().bottom);
           assert.ok(gap >= 10, 'Body list items should have visible spacing');
@@ -47,7 +57,9 @@ async function check() {
           await boxes.first().check();
           assert.ok(await boxes.first().isChecked());
         }
-        for (const href of await page.locator('.actions [download]').evaluateAll(as => as.map(a => a.href))) {
+        const downloads = await page.locator('.actions [download]').evaluateAll(as => as.map(a => a.href));
+        assert.deepEqual(downloads, [origin + route + (route === '/manual/' ? 'sage-en.pdf' : 'sage-fr.pdf')]);
+        for (const href of downloads) {
           if (pdfs.has(href)) continue;
           const response = await page.request.get(href);
           assert.equal((await response.body()).subarray(0, 5).toString(), '%PDF-');
@@ -79,7 +91,7 @@ async function check() {
       await page.locator('.aa-Item').first().waitFor();
       console.log(route, 'passed');
     }
-    assert.equal(pdfs.size, 56);
+    assert.equal(pdfs.size, 2);
   } finally {
     await browser.close();
   }
