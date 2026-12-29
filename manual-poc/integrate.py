@@ -47,8 +47,8 @@ def check_books(site, pages, routes):
             if (folder / doc.switch).resolve() != site / routes[other] / (peer + ".html"):
                 raise ValueError(f"Incorrect language switch on {path}")
             expected = [f"sage-{lang}.pdf"]
-            if name != "index":
-                expected.insert(0, name + ".pdf")
+            if (folder / (name + ".pdf")).exists():
+                raise ValueError(f"Unexpected chapter PDF for {path}")
             if doc.downloads != expected:
                 raise ValueError(f"Missing downloads on {path}")
             for pdf in expected:
@@ -93,6 +93,8 @@ def install(site, public, pages, routes, canonical):
                           f'<meta http-equiv="refresh" content="0;url={relative}">'
                           f'<a href="{relative}">{title}</a></html>')
             else:
+                # Retire generated files left by an earlier incremental build.
+                (target / (slug + ".pdf")).unlink(missing_ok=True)
                 relative = Path(os.path.relpath(target / (slug + ".html"), old.parent)).as_posix()
                 label = "Lire dans le guide du labo" if lang == "fr" else "Read in the Lab Manual"
                 result, count = re.subn(r'(<main\b[^>]*>)',

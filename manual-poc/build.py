@@ -79,20 +79,19 @@ def prepare(lang):
     chapters = pages[lang]
     _, title, intro, _ = chapters["lab-manual"]
     book = WORK / ("full-" + lang)
-    single = WORK / ("full-" + lang + "-single")
     output = SITE / route
-    for folder in (book, single, output):
+    for folder in (book, output):
         folder.mkdir(parents=True, exist_ok=True)
         if not PUBLISH:
             shutil.copy(image, folder)
     shutil.copy(ROOT / "static/logo.svg", book)
+    shutil.copy(ROOT / "static/reading-links.js", book)
     shutil.copy(HERE / "sage.css", book)
     diagram = f"student-project-decision-tree-{lang}"
-    for folder in (book, single):
-        shutil.copy(HERE / "spacing.typ", folder)
-        shutil.copy(ROOT / f"static/downloads/{diagram}.svg", folder)
-        with Image.open(ROOT / "assets/media/psychological-safety.webp") as img:
-            img.save(folder / "safety.png")
+    shutil.copy(HERE / "spacing.typ", book)
+    shutil.copy(ROOT / f"static/downloads/{diagram}.svg", book)
+    with Image.open(ROOT / "assets/media/psychological-safety.webp") as img:
+        img.save(book / "safety.png")
     shutil.copy(ROOT / f"static/downloads/{diagram}.pdf", output)
     parts = ""
     index = f"# {title} {{.unnumbered}}\n\n{intro}\n\n"
@@ -118,6 +117,7 @@ logo:
     include-before-body: spacing.typ"""
     (book / "_quarto.yml").write_text(f"""project:
   type: book
+  resources: [reading-links.js]
 lang: {lang}
 book:
   title: {title}
@@ -133,6 +133,8 @@ book:
 number-sections: false
 format:
   html:
+    include-in-header:
+      text: '<script defer src="reading-links.js"></script>'
     grid:
       body-width: 880px
     theme:
@@ -146,30 +148,25 @@ format:
 {style}
 """, encoding="utf8")
 
-    def actions(slug, counterpart):
+    def actions(counterpart):
         switch = "English" if fr else "Français"
         full = "Guide complet (PDF)" if fr else "Complete manual (PDF)"
-        label = "Ce chapitre (PDF)" if fr else "This chapter (PDF)"
         prefix = "../../manual/" if fr else "../fr/manuel/"
         links = [f'<a href="{home}">← {lab}</a>',
                  f'<a hreflang="{other}" href="{prefix}{counterpart}.html">{switch}</a>']
-        if slug != "index":
-            links.append(f'<a download href="{slug}.pdf">{label}</a>')
         links.append(f'<a download href="sage-{lang}.pdf">{full}</a>')
         return '\n\n~~~{=html}\n<nav class="actions">' + "".join(links) + '</nav>\n~~~\n\n'
 
     selected = {chapters[k][0] for k in KEYS}
     targets = {canonical[lang][name]: name for name in selected}
 
-    def expand(text, standalone):
+    def expand(text):
         # Keep the external keyboard illustration at its source on the public
         # site. Print the descriptive link like the original Hugo PDF.
         if PUBLISH and IMAGE in text:
             def keyboard(match):
                 alt = match[1]
                 link = f"[{alt}]({IMAGE})"
-                if standalone:
-                    return link
                 return (f'::: {{.content-visible when-format="html"}}\n\n{match[0]}\n\n:::\n\n'
                         f'::: {{.content-visible when-format="typst"}}\n\n{link}\n\n:::')
             text = re.sub(r'\[!\[([^\]]+)\]\(' + re.escape(IMAGE) + r'\)\]\(' +
@@ -182,7 +179,7 @@ format:
                 label = a["label"]
                 checkbox = f'<label><input type="checkbox"> {label}</label>'
                 printed = f"☐ **{label}**"
-                lead = printed if standalone else (
+                lead = (
                     f'::: {{.content-visible when-format="html"}}\n\n{checkbox}\n\n:::\n\n'
                     f'::: {{.content-visible when-format="typst"}}\n\n{printed}\n\n:::')
                 return f"{lead}\n\n[{a['title']}]({href})\n\n{inner.strip()}"
@@ -202,42 +199,32 @@ format:
         def link(m):
             url = urljoin(home + slug + "/", m[1])
             path, _, anchor = url.removeprefix("https://labosage.com").partition("#")
-            if not standalone and path in targets:
+            if path in targets:
                 return "](#" + (anchor or "sec-" + targets[path]) + ")"
-            if not standalone and path == canonical[lang][chapters["lab-manual"][0]]:
+            if path == canonical[lang][chapters["lab-manual"][0]]:
                 return "](#sec-manual)"
             return "](" + url + ")"
         return re.sub(r'\]\(((?:\.\./|/|https://labosage\.com/)[^)]*)\)', link, text)
 
     slug, _, _, landing = chapters["lab-manual"]
-    index = index.replace(intro, expand(landing.split("{{< lab_manual")[0].strip(), False))
+    index = index.replace(intro, expand(landing.split("{{< lab_manual")[0].strip()))
     index = index.replace("{.unnumbered}", "{#sec-manual .unnumbered}")
-    (book / "index.qmd").write_text(index.replace("\n\n", actions("index", "index"), 1), encoding="utf8")
+    (book / "index.qmd").write_text(index.replace("\n\n", actions("index"), 1), encoding="utf8")
     for key in KEYS:
         slug, heading, _, body = chapters[key]
         if not PUBLISH:
             body = body.replace("](" + IMAGE + ")]", "](fingers.jpg)]")
 
-        (book / f"{slug}.qmd").write_text("# " + heading + " {#sec-" + slug + "}" + actions(slug, pages[other][key][0])
-                                          + expand(body, False), encoding="utf8")
-        (single / f"{slug}.qmd").write_text(f"""---
-title: {json.dumps(heading, ensure_ascii=False)}
-lang: {lang}
-format:
-  typst:
-{style}
----
+        (book / f"{slug}.qmd").write_text("# " + heading + " {#sec-" + slug + "}" + actions(pages[other][key][0])
+                                          + expand(body), encoding="utf8")
+        # Clear old chapter exports in an existing local preview.
+        (output / (slug + ".pdf")).unlink(missing_ok=True)
 
-[{lab}](https://labosage.com{canonical[lang][slug]})
-
-{expand(body, True)}
-""", encoding="utf8")
-
-    return book, single, output, selected
+    return book, output
 
 
 def build(lang):
-    book, single, output, selected = prepare(lang)
+    book, output = prepare(lang)
     print("Rendering", lang, flush=True)
     render(book, "typst")
     shutil.copy(book / f"_book/sage-{lang}.pdf", output)
@@ -248,12 +235,6 @@ def build(lang):
     render(book, "html")
     shutil.copytree(book / "_book", output, dirs_exist_ok=True,
                     ignore=shutil.ignore_patterns("*.pdf"))
-    print("HTML ready", lang, flush=True)
-    (single / "_quarto.yml").write_text("project:\n  type: default\n  render:\n" +
-        "".join(f"    - {slug}.qmd\n" for slug in sorted(selected)), encoding="utf8")
-    render(single, "typst")
-    for slug in sorted(selected):
-        shutil.copy(single / f"{slug}.pdf", output)
     print("Done", lang, flush=True)
 
 

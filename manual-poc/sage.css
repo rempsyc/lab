@@ -17,6 +17,7 @@ body.quarto-dark { background: #0a0a0a; color: #e5e5e5; }
 @media(max-width: 600px) {
   main table { overflow-wrap: anywhere; font-size: .8em; }
   .actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .actions [download] { grid-column: 1 / -1; }
 }
 
 /* The landing page already has a visible heading in the book outline. */
