@@ -1,4 +1,4 @@
-"""Build the bilingual manual with an optional separate primer preview."""
+"""Publish separate bilingual books and retain a combined preview for comparison."""
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin
@@ -15,13 +15,11 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 WORK = ROOT / ".tools/manual-poc"
-SPLIT = "--split-preview" in sys.argv
+PUBLISH = "--publish" in sys.argv
+SPLIT = PUBLISH or "--split-preview" in sys.argv
 if SPLIT:
     WORK = WORK / "split"
-    if "--publish" in sys.argv:
-        raise SystemExit("The split edition is for local preview only.")
 SITE = WORK / "site"
-PUBLISH = "--publish" in sys.argv
 QUARTO = shutil.which("quarto") or str(Path(os.getenv("LOCALAPPDATA", "")) /
     "Programs/RStudio/resources/app/bin/quarto/bin/quarto.exe")
 
@@ -272,6 +270,12 @@ if __name__ == "__main__":
             WORK = Path(temp)
             SITE = WORK / "site"
             render_books()
-            install(SITE, ROOT / "public", pages, ROUTES, canonical)
+            for primer, routes in [(False, ROUTES), (True, PRIMER_ROUTES)]:
+                section = {
+                    lang: {k: v for k, v in chapters.items() if (k in PRIMER_KEYS) == primer}
+                    for lang, chapters in pages.items()
+                }
+                install(SITE, ROOT / "public", section, routes, canonical,
+                        previous_routes=ROUTES if primer else None)
     else:
         render_books()

@@ -155,7 +155,7 @@ jobs:
     - name: Test the combined Pages site in Chromium
       run: |
         pnpm exec playwright install --with-deps chromium
-        python -m http.server 8765 --bind 127.0.0.1 --directory public &
+        python manual-poc/serve.py public 8765 &
         server=$!
         trap 'kill "$server"' EXIT
         curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8765/ -o /dev/null

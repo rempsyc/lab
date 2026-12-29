@@ -20,11 +20,11 @@ node manual-poc/smoke.cjs
 
 The launcher uses the existing Codex Python runtime or python on PATH. The build uses Python 3.10+, Pillow (for converting the safety diagram), curl, Quarto on PATH or the per-user RStudio bundle, and its Typst engine. Tested with Python 3.12, Quarto 1.11.9 and Typst 0.15.1. No admin rights, TeX, R packages or installs were needed. On another machine use a comparable Quarto version and Python. The smoke test alone requires Node, Playwright and installed Chrome. On a fresh machine allow network access for Typst packages and the Computer Hope keyboard diagram. The latter is cached locally for HTML and print. The combined build leaves the keyboard image at its original URL and uses a descriptive link in print.
 
-## Compare a separate primer locally
+## Preview the published book structure
 
-Run `./manual-poc/preview.ps1 -SplitPreview -Rebuild` in a second terminal. Port 8769 serves the shorter [English manual](http://127.0.0.1:8769/manual/) and [French manual](http://127.0.0.1:8769/fr/manuel/), plus [Why We Help](http://127.0.0.1:8769/primer/) and [Pourquoi aidons-nous?](http://127.0.0.1:8769/fr/precis/). Run `node manual-poc/smoke.cjs --split-preview` to check these four editions.
+Run `./manual-poc/preview.ps1 -SplitPreview -Rebuild` to preview the published structure. Port 8769 serves the shorter [English manual](http://127.0.0.1:8769/manual/) and [French manual](http://127.0.0.1:8769/fr/manuel/), plus [Why We Help](http://127.0.0.1:8769/primer/) and [Pourquoi aidons-nous?](http://127.0.0.1:8769/fr/precis/). Run `node manual-poc/smoke.cjs --split-preview` to check these four editions.
 
-The split preview reuses the eight concept chapters. Their existing overview stays in the combined edition. The separate book opens with primer-en.md or primer-fr.md and has its own sidebar, search and PDF. The preview cannot be published with --publish. Before releasing a split, decide where to link to the primer from Hugo and redirect the corresponding combined-book chapter URLs.
+The production build separates the 18 practical chapters from the eight primer chapters. The primer opens with primer-en.md or primer-fr.md and has its own sidebar, search and PDF. The original guided reading path remains at /concepts/ and /fr/concepts/. The default local preview on port 8765 retains the earlier combined structure for comparison.
 
 ## Editing the manual
 
@@ -34,7 +34,7 @@ Edit only content/en and content/fr for page text. The generator reads title, su
 
 ## Publishing with Hugo
 
-Pages builds Hugo, installs the Quarto books, runs the combined browser test and indexes the site with Pagefind before uploading one artifact. The menus lead to /manual/ and /fr/manuel/. The adapter replaces the generated /lab-manual/ and /fr/guide-labo/ indexes with redirects. The individual Hugo pages retain bookmarks and gain links to their corresponding chapters. Both old PDF paths serve the new books. The Hugo-only preview falls back to the original indexes.
+Pages builds Hugo, installs the Quarto books, runs the combined browser test and indexes the site with Pagefind before uploading one artifact. The menus lead to /manual/ and /fr/manuel/ for the manual and /primer/ and /fr/precis/ for the primer. Former Quarto primer URLs under the manual redirect to the primer with the original fragments. The adapter replaces the generated /lab-manual/ and /fr/guide-labo/ indexes with redirects. The individual Hugo pages retain bookmarks and gain links to their corresponding chapters. Both old manual PDF paths serve the shorter manuals. The Hugo-only preview falls back to the original indexes.
 
 To reproduce the release locally use Go, Hugo Extended, Node, pnpm, Quarto and Python with Pillow as pinned in package.json and .github/workflows/build.yml. Start with a clean checkout.
 
@@ -43,7 +43,7 @@ pnpm install --frozen-lockfile
 hugo --minify --baseURL https://labosage.com/
 python manual-poc/build.py --publish
 pnpm run pagefind
-python -m http.server 8765 --bind 127.0.0.1 --directory public
+python manual-poc/serve.py public 8765
 ~~~
 
 In another terminal run node manual-poc/smoke.cjs --integrated with Chrome installed. Set MANUAL_ORIGIN if using another port. Rerun Hugo before each integrated build. The standalone book preview is faster for chapter edits.

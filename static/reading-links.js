@@ -1,7 +1,7 @@
 // Keep the lab site open when entering a book. Once inside, navigate normally.
 (() => {
-  const book = /\/(?:manual|fr\/manuel|lab-manual|fr\/guide-labo)(?:\/|$)/;
-  const inBook = /\/(?:manual|fr\/manuel)(?:\/|$)/.test(location.pathname);
+  const book = /\/(?:manual|fr\/manuel|primer|fr\/precis|lab-manual|fr\/guide-labo)(?:\/|$)/;
+  const inBook = /\/(?:manual|fr\/manuel|primer|fr\/precis)(?:\/|$)/.test(location.pathname);
   for (const link of document.querySelectorAll('a[href]:not([download])')) {
     if (!(link instanceof HTMLAnchorElement)) continue;
     if (!['http:', 'https:'].includes(link.protocol)) continue;

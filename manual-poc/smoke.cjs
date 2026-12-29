@@ -2,9 +2,9 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 
 async function check() {
-  const split = process.argv.includes('--split-preview');
-  const origin = process.env.MANUAL_ORIGIN || 'http://127.0.0.1:' + (split ? 8769 : 8765);
   const integrated = process.argv.includes('--integrated');
+  const split = integrated || process.argv.includes('--split-preview');
+  const origin = process.env.MANUAL_ORIGIN || 'http://127.0.0.1:' + (split && !integrated ? 8769 : 8765);
   const browser = await chromium.launch(process.env.CI ? {} : {channel: 'chrome'});
   try {
     const page = await browser.newPage();
@@ -19,16 +19,24 @@ async function check() {
       if (integrated) {
         const fr = route.startsWith('/fr/');
         await page.goto(origin + (fr ? '/fr/' : '/'));
-        const menu = page.locator('a.nav-link').filter({hasText: fr ? 'Guide du labo' : 'Lab Manual'}).first();
+        const menu = page.locator('a.nav-link[href="' + route + '"]').first();
         const [book] = await Promise.all([page.waitForEvent('popup'), menu.click()]);
         await book.waitForURL(origin + route);
         await book.close();
         assert.ok(await page.locator('a[href="https://github.com/rempsyc/lab"]').first()
           .evaluate(a => a.target === '_blank' && a.relList.contains('noopener')));
-        await page.goto(origin + (fr ? '/fr/guide-labo/' : '/lab-manual/'));
+        const former = fr ? '/fr/manuel/' : '/manual/';
+        await page.goto(origin + (primer ? former + 'concepts.html' : fr ? '/fr/guide-labo/' : '/lab-manual/'));
         await page.waitForURL(origin + route);
-        const archived = await page.request.get(origin + '/downloads/sage-lab-manual-' + (fr ? 'fr' : 'en') + '.pdf');
-        assert.equal((await archived.body()).subarray(0, 5).toString(), '%PDF-');
+        if (primer) {
+          const bookmark = (fr ? 'altruisme' : 'altruism') + '.html#quarto-document-content';
+          await page.goto(origin + former + bookmark);
+          await page.waitForURL(origin + route + bookmark);
+          await page.goto(origin + route);
+        } else {
+          const archived = await page.request.get(origin + '/downloads/sage-lab-manual-' + (fr ? 'fr' : 'en') + '.pdf');
+          assert.equal((await archived.body()).subarray(0, 5).toString(), '%PDF-');
+        }
       } else {
         await page.goto(origin + route);
       }

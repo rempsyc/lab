@@ -20,3 +20,6 @@ main:
   - name: Guide du labo
     url: manuel/
     weight: 65
+  - name: Pourquoi aidons-nous?
+    url: precis/
+    weight: 66
