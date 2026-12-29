@@ -20,6 +20,3 @@ main:
   - name: Lab Manual
     url: manual/
     weight: 65
-  - name: Why We Help
-    url: primer/
-    weight: 66

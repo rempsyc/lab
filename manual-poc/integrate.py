@@ -75,6 +75,8 @@ def install(site, public, pages, routes, canonical, previous_routes=None):
     (public / "downloads").mkdir(exist_ok=True)
     for lang, route in routes.items():
         home = public / ("fr" if lang == "fr" else "")
+        if primer:
+            home = home / ("recherche" if lang == "fr" else "research")
         html = (home / "index.html").read_text(encoding="utf8")
         if not re.search(r'href=["\x27]?[^ >"\x27]*/' + route + r'/["\x27 >]', html):
             raise ValueError(f"Hugo navigation is missing /{route}/")

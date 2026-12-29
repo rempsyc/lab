@@ -34,7 +34,7 @@ Edit only content/en and content/fr for page text. The generator reads title, su
 
 ## Publishing with Hugo
 
-Pages builds Hugo, installs the Quarto books, runs the combined browser test and indexes the site with Pagefind before uploading one artifact. The menus lead to /manual/ and /fr/manuel/ for the manual and /primer/ and /fr/precis/ for the primer. Former Quarto primer URLs under the manual redirect to the primer with the original fragments. The adapter replaces the generated /lab-manual/ and /fr/guide-labo/ indexes with redirects. The individual Hugo pages retain bookmarks and gain links to their corresponding chapters. Both old manual PDF paths serve the shorter manuals. The Hugo-only preview falls back to the original indexes.
+Pages builds Hugo, installs the Quarto books, runs the combined browser test and indexes the site with Pagefind before uploading one artifact. The menus lead to /manual/ and /fr/manuel/. The manual welcome pages and Research pages link to /primer/ and /fr/precis/. Former Quarto primer URLs under the manual redirect to the primer with the original fragments. The adapter replaces the generated /lab-manual/ and /fr/guide-labo/ indexes with redirects. The individual Hugo pages retain bookmarks and gain links to their corresponding chapters. Both old manual PDF paths serve the shorter manuals. The Hugo-only preview falls back to the original indexes.
 
 To reproduce the release locally use Go, Hugo Extended, Node, pnpm, Quarto and Python with Pillow as pinned in package.json and .github/workflows/build.yml. Start with a clean checkout.
 

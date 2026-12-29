@@ -224,6 +224,12 @@ format:
 
     slug = chapters[entry][0]
     index = f"# {title} {{#sec-manual .unnumbered}}\n\n{expand(landing)}" + actions("index")
+    if SPLIT and not primer:
+        note = ("Pour découvrir les idées au cœur de nos recherches, lisez notre précis [*Pourquoi aidons-nous?*]"
+                if fr else "To explore the ideas behind our research, read our primer [*Why We Help*]")
+        relative = posixpath.relpath(PRIMER_ROUTES[lang], route)
+        index += (f'::: {{.content-visible when-format="html"}}\n\n{note}({relative}/){{target="_blank" rel="noopener"}}.\n\n:::\n\n'
+                  f'::: {{.content-visible when-format="typst"}}\n\n{note}(https://labosage.com/{PRIMER_ROUTES[lang]}/).\n\n:::\n')
     (book / "index.qmd").write_text(index, encoding="utf8")
     for key in keys:
         slug, heading, _, body = chapters[key]

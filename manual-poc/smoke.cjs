@@ -19,8 +19,12 @@ async function check() {
       if (integrated) {
         const fr = route.startsWith('/fr/');
         await page.goto(origin + (fr ? '/fr/' : '/'));
-        const menu = page.locator('a.nav-link[href="' + route + '"]').first();
-        const [book] = await Promise.all([page.waitForEvent('popup'), menu.click()]);
+        if (primer) {
+          assert.equal(await page.locator('a.nav-link[href="' + route + '"]').count(), 0);
+          await page.goto(origin + (fr ? '/fr/recherche/' : '/research/'));
+        }
+        const entry = page.locator((primer ? 'main a' : 'a.nav-link') + '[href="' + route + '"]').first();
+        const [book] = await Promise.all([page.waitForEvent('popup'), entry.click()]);
         await book.waitForURL(origin + route);
         await book.close();
         assert.ok(await page.locator('a[href="https://github.com/rempsyc/lab"]').first()
@@ -40,7 +44,13 @@ async function check() {
       } else {
         await page.goto(origin + route);
       }
-      assert.equal(await page.locator('main section.level2, main p a').count(), 0);
+      assert.equal(await page.locator('main section.level2').count(), 0);
+      const reading = page.locator('main p a');
+      assert.equal(await reading.count(), split && !primer ? 1 : 0);
+      if (split && !primer) {
+        assert.equal(await reading.evaluate(a => a.href), origin + (route.startsWith('/fr/') ? '/fr/precis/' : '/primer/'));
+        assert.equal(await reading.getAttribute('target'), '_blank');
+      }
       assert.ok(await page.locator('#sec-manual > p').count() >= 3);
       const chapters = await page.locator('a.sidebar-link:has(.chapter-title)').evaluateAll(as => as.map(a => a.href));
       assert.equal(chapters.length, primer ? 8 : split ? 18 : 27);

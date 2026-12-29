@@ -34,20 +34,6 @@
   max-height: none;
 }
 
-/* Fit both book titles alongside the lab name and language switcher. */
-@media (min-width: 64rem) and (max-width: 96rem) {
-  #nav-menu > .nav-item { margin-inline: 0; }
-  #nav-menu {
-    margin-left: auto;
-    column-gap: clamp(0px, 10vw - 130px, 2rem);
-  }
-  #nav-menu .nav-link {
-    font-size: clamp(.8rem, 1.19vw, 1rem);
-    padding-inline: clamp(.25rem, 2vw - 17px, .5rem);
-  }
-  .navbar .navbar-brand { font-size: clamp(1rem, 1.56vw, 1.25rem); }
-}
-
 .sage-heading-link {
   color: inherit;
   font-weight: inherit;
