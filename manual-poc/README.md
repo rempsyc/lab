@@ -20,7 +20,15 @@ node manual-poc/smoke.cjs
 
 The launcher uses the existing Codex Python runtime or python on PATH. The build uses Python 3.10+, Pillow (for converting the safety diagram), curl, Quarto on PATH or the per-user RStudio bundle, and its Typst engine. Tested with Python 3.12, Quarto 1.11.9 and Typst 0.15.1. No admin rights, TeX, R packages or installs were needed. On another machine use a comparable Quarto version and Python. The smoke test alone requires Node, Playwright and installed Chrome. On a fresh machine allow network access for Typst packages and the Computer Hope keyboard diagram. The latter is cached locally for HTML and print. The combined build leaves the keyboard image at its original URL and uses a descriptive link in print.
 
+## Compare a separate primer locally
+
+Run `./manual-poc/preview.ps1 -SplitPreview -Rebuild` in a second terminal. Port 8769 serves the shorter [English manual](http://127.0.0.1:8769/manual/) and [French manual](http://127.0.0.1:8769/fr/manuel/), plus [Why We Help](http://127.0.0.1:8769/primer/) and [Pourquoi aidons-nous?](http://127.0.0.1:8769/fr/precis/). Run `node manual-poc/smoke.cjs --split-preview` to check these four editions.
+
+The split preview reuses the eight concept chapters. Their existing overview stays in the combined edition. The separate book opens with primer-en.md or primer-fr.md and has its own sidebar, search and PDF. The preview cannot be published with --publish. Before releasing a split, decide where to link to the primer from Hugo and redirect the corresponding combined-book chapter URLs.
+
 ## Editing the manual
+
+The welcome pages use the introductory paragraphs in content/en/lab-manual.md and content/fr/guide-labo.md. The Hugo fallback still renders its index below those paragraphs. Quarto provides chapter navigation in the sidebar.
 
 Edit only content/en and content/fr for page text. The generator reads title, summary, URL and body, resolves all 26 chapter pairs and both primer overviews, then generates disposable projects and outputs under .tools/manual-poc. The generator reads the seven groups directly from the Hugo partial. Keep its dictionary syntax and one group per line. Related links do not create extra chapters. Add both translations before adding a key. Update the expected chapter count in smoke.cjs and review both builds. Quarto receives one project per locale, sharing one template, brand and stylesheet. The switcher uses the counterpart slug and returns to the same chapter, without retaining scroll position. Included links use section IDs. Other links go to the corresponding live Hugo pages. The adapter handles the current single-line front matter, relative links, relref, reading_step, psychological_safety and student_project_tree. Unknown shortcode syntax fails the build. Use a YAML parser before adding multiline metadata. The checkboxes reset on reload as on the source page.
 

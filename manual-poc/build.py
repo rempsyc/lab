@@ -1,10 +1,11 @@
-"""Build two isolated Quarto books from the existing Hugo pages."""
+"""Build the bilingual manual with an optional separate primer preview."""
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin
 from PIL import Image
 import json
 import os
+import posixpath
 import re
 import shutil
 import subprocess
@@ -14,6 +15,11 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 WORK = ROOT / ".tools/manual-poc"
+SPLIT = "--split-preview" in sys.argv
+if SPLIT:
+    WORK = WORK / "split"
+    if "--publish" in sys.argv:
+        raise SystemExit("The split edition is for local preview only.")
 SITE = WORK / "site"
 PUBLISH = "--publish" in sys.argv
 QUARTO = shutil.which("quarto") or str(Path(os.getenv("LOCALAPPDATA", "")) /
@@ -32,6 +38,8 @@ for line in tree.splitlines():
     PARTS.append((labels["en"], labels["fr"], keys))
 KEYS = [key for _, _, keys in PARTS for key in keys]
 ROUTES = {"en": "manual", "fr": "fr/manuel"}
+PRIMER_ROUTES = {"en": "primer", "fr": "fr/precis"}
+PRIMER_KEYS = next(group for _, _, group in PARTS if "concept-primers" in group)
 IMAGE = "https://www.computerhope.com/issues/pictures/fingers.jpg"
 
 
@@ -59,7 +67,7 @@ def read_pages(lang):
 
 pages = {lang: read_pages(lang) for lang in ROUTES}
 WORK.mkdir(parents=True, exist_ok=True)
-image = WORK / "fingers.jpg"
+image = ROOT / ".tools/manual-poc/fingers.jpg"
 if not PUBLISH and not image.exists():
     subprocess.run(["curl.exe" if os.name == "nt" else "curl", "-fsSL",
                     "--max-time", "30", IMAGE, "-o", str(image)], check=True)
@@ -70,41 +78,49 @@ def render(folder, fmt, file="."):
                    cwd=folder, check=True)
 
 
-def prepare(lang):
-    route = ROUTES[lang]
+def prepare(lang, primer):
+    routes = PRIMER_ROUTES if primer else ROUTES
+    route = routes[lang]
     fr = lang == "fr"
     other = "en" if fr else "fr"
     home = "https://labosage.com/" + ("fr/" if fr else "")
     lab = "Labo SAGE" if fr else "SAGE Lab"
     chapters = pages[lang]
-    _, title, intro, _ = chapters["lab-manual"]
-    book = WORK / ("full-" + lang)
+    entry = "concept-primers" if primer else "lab-manual"
+    _, title, _, landing = chapters[entry]
+    if primer:
+        title = "Pourquoi aidons-nous?" if fr else "Why We Help"
+        landing = (HERE / f"primer-{lang}.md").read_text(encoding="utf8").strip()
+        outline = [(None, None, [key for key in PRIMER_KEYS if key != entry])]
+    else:
+        landing = landing.split("{{< lab_manual")[0].strip()
+        outline = [part for part in PARTS if not SPLIT or "concept-primers" not in part[2]]
+    keys = [key for _, _, group in outline for key in group]
+    stem = ("primer-" if primer else "sage-") + lang
+    book = WORK / (("primer-" if primer else "full-") + lang)
     output = SITE / route
     for folder in (book, output):
         folder.mkdir(parents=True, exist_ok=True)
-        if not PUBLISH:
+        if not PUBLISH and not primer:
             shutil.copy(image, folder)
     shutil.copy(ROOT / "static/logo.svg", book)
     shutil.copy(ROOT / "static/reading-links.js", book)
     shutil.copy(HERE / "sage.css", book)
     diagram = f"student-project-decision-tree-{lang}"
     shutil.copy(HERE / "spacing.typ", book)
-    shutil.copy(ROOT / f"static/downloads/{diagram}.svg", book)
-    with Image.open(ROOT / "assets/media/psychological-safety.webp") as img:
-        img.save(book / "safety.png")
-    shutil.copy(ROOT / f"static/downloads/{diagram}.pdf", output)
+    if not primer:
+        shutil.copy(ROOT / f"static/downloads/{diagram}.svg", book)
+        with Image.open(ROOT / "assets/media/psychological-safety.webp") as img:
+            img.save(book / "safety.png")
+        shutil.copy(ROOT / f"static/downloads/{diagram}.pdf", output)
     parts = ""
-    index = f"# {title} {{.unnumbered}}\n\n{intro}\n\n"
-    for en_name, fr_name, keys in PARTS:
+    for en_name, fr_name, group in outline:
         name = fr_name if fr else en_name
-        parts += f"    - part: {name}\n      chapters:\n"
-        index += f"## {name}\n\n"
-        for key in keys:
-            slug, heading, summary, _ = chapters[key]
-            parts += f"        - {slug}.qmd\n"
-            index += f"**[{heading}](#sec-{slug})**\n\n"
-            if summary.casefold() != heading.casefold():
-                index += summary + "\n\n"
+        if name:
+            parts += f"    - part: {name}\n      chapters:\n"
+        indent = "        " if name else "    "
+        for key in group:
+            parts += f"{indent}- {chapters[key][0]}.qmd\n"
 
     (book / "_brand.yml").write_text("""color:
   primary: "#303030"
@@ -122,7 +138,7 @@ lang: {lang}
 book:
   title: {title}
   author: {lab}
-  output-file: sage-{lang}
+  output-file: {stem}
   search: true
   sidebar:
     logo: logo.svg
@@ -151,13 +167,15 @@ format:
     def actions(counterpart):
         switch = "English" if fr else "Français"
         full = "Guide complet (PDF)" if fr else "Complete manual (PDF)"
-        prefix = "../../manual/" if fr else "../fr/manuel/"
+        if primer:
+            full = "Précis complet (PDF)" if fr else "Complete primer (PDF)"
+        prefix = posixpath.relpath(routes[other], route) + "/"
         links = [f'<a href="{home}">← {lab}</a>',
                  f'<a hreflang="{other}" href="{prefix}{counterpart}.html">{switch}</a>']
-        links.append(f'<a download href="sage-{lang}.pdf">{full}</a>')
+        links.append(f'<a download href="{stem}.pdf">{full}</a>')
         return '\n\n~~~{=html}\n<nav class="actions">' + "".join(links) + '</nav>\n~~~\n\n'
 
-    selected = {chapters[k][0] for k in KEYS}
+    selected = {chapters[k][0] for k in keys}
     targets = {canonical[lang][name]: name for name in selected}
 
     def expand(text):
@@ -201,16 +219,15 @@ format:
             path, _, anchor = url.removeprefix("https://labosage.com").partition("#")
             if path in targets:
                 return "](#" + (anchor or "sec-" + targets[path]) + ")"
-            if path == canonical[lang][chapters["lab-manual"][0]]:
+            if path == canonical[lang][chapters[entry][0]]:
                 return "](#sec-manual)"
             return "](" + url + ")"
         return re.sub(r'\]\(((?:\.\./|/|https://labosage\.com/)[^)]*)\)', link, text)
 
-    slug, _, _, landing = chapters["lab-manual"]
-    index = index.replace(intro, expand(landing.split("{{< lab_manual")[0].strip()))
-    index = index.replace("{.unnumbered}", "{#sec-manual .unnumbered}")
-    (book / "index.qmd").write_text(index.replace("\n\n", actions("index"), 1), encoding="utf8")
-    for key in KEYS:
+    slug = chapters[entry][0]
+    index = f"# {title} {{#sec-manual .unnumbered}}\n\n{expand(landing)}" + actions("index")
+    (book / "index.qmd").write_text(index, encoding="utf8")
+    for key in keys:
         slug, heading, _, body = chapters[key]
         if not PUBLISH:
             body = body.replace("](" + IMAGE + ")]", "](fingers.jpg)]")
@@ -220,18 +237,19 @@ format:
         # Clear old chapter exports in an existing local preview.
         (output / (slug + ".pdf")).unlink(missing_ok=True)
 
-    return book, output
+    return book, output, stem
 
 
-def build(lang):
-    book, output = prepare(lang)
+def build(lang, primer=False):
+    book, output, stem = prepare(lang, primer)
     print("Rendering", lang, flush=True)
     render(book, "typst")
-    shutil.copy(book / f"_book/sage-{lang}.pdf", output)
-    # Printed diagram links must work away from the preview server.
-    project = book / (pages[lang]["choosing-student-project"][0] + ".qmd")
-    project.write_text(project.read_text(encoding="utf8").replace(
-        "https://labosage.com/downloads/student-project-", "student-project-"), encoding="utf8")
+    shutil.copy(book / f"_book/{stem}.pdf", output)
+    if not primer:
+        # Printed diagram links must work away from the preview server.
+        project = book / (pages[lang]["choosing-student-project"][0] + ".qmd")
+        project.write_text(project.read_text(encoding="utf8").replace(
+            "https://labosage.com/downloads/student-project-", "student-project-"), encoding="utf8")
     render(book, "html")
     shutil.copytree(book / "_book", output, dirs_exist_ok=True,
                     ignore=shutil.ignore_patterns("*.pdf"))
@@ -240,6 +258,8 @@ def build(lang):
 
 def render_books():
     with ThreadPoolExecutor(max_workers=2) as pool:
+        if SPLIT:
+            list(pool.map(lambda lang: build(lang, primer=True), ROUTES))
         list(pool.map(build, ROUTES))
     (SITE / "full-build.txt").write_text("\n".join(KEYS), encoding="utf8")
 
