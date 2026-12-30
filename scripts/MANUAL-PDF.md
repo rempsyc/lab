@@ -1,7 +1,6 @@
 # Manual PDF maintenance
 
-The [Quarto build](../manual-poc/README.md) produces one complete PDF per language,
-including the primers. Both legacy download paths remain available. Run
+The [Quarto build](../manual-poc/README.md) produces separate manual and primer PDFs in both languages. Both legacy download paths remain available. Run
 `pnpm run build` for the combined site.
 
 ## Optional legacy Hugo export

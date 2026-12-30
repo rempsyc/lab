@@ -8,9 +8,13 @@ reading_time: false
 share: false
 ---
 
-Guidance for prospective and current members of the SAGE Lab. For opportunities and application forms, see [Join the Lab](../join/).
+Welcome to the SAGE Lab! Whether you’re curious about research or already working on your first study, we’re glad you’re here.
 
-Already joined? Start with [Lab Member Onboarding]({{< relref "ra-onboarding.md" >}}) for your first readings and project meeting.
+How do you know when an idea is ready to share? What should you bring to a meeting with your supervisor? Much of what it takes to feel at home in a research lab goes unwritten. We wrote this manual to make those expectations easier to understand and easier to talk about.
+
+We want to do careful, useful science at a pace we can sustain. You’ll see how that plays out in everyday decisions, from choosing a project that fits your semester to asking a colleague to check your work.
+
+Start with a question you have today. If something here leaves you wondering how it applies to you, bring it up at our next meeting. Chances are someone else has been wondering, too.
 
 {{< lab_manual >}}
 

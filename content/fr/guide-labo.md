@@ -8,9 +8,13 @@ reading_time: false
 share: false
 ---
 
-Des ressources pour les membres actuels et futurs du labo SAGE. Pour les possibilités et les formulaires de candidature, consultez [Se joindre au labo](../nous-joindre/).
+Bienvenue au labo SAGE! Que vous ayez envie de découvrir la recherche ou que vous en soyez déjà à votre première étude, ça nous fait plaisir de vous accueillir.
 
-Vous faites déjà partie du labo? Consultez la page [Accueil des membres du labo]({{< relref "accueil-auxiliaires.md" >}}) pour vos premières lectures et la préparation de votre première rencontre de projet.
+À quel moment une idée est-elle assez mûre pour en parler? Comment se préparer à une première rencontre de supervision? Bien des choses qui aident à trouver sa place dans un labo ne sont écrites nulle part. On a rédigé ce guide pour rendre nos attentes plus claires et pour qu’on puisse en discuter ouvertement.
+
+Au labo, on veut faire de la recherche rigoureuse et utile, à un rythme qu’on peut maintenir. Vous verrez comment cette philosophie se traduit au quotidien, par exemple quand vient le temps de choisir un projet réaliste pour la session ou de demander à un collègue de vérifier votre travail.
+
+Commencez par une question qui vous préoccupe en ce moment. Si vous vous demandez comment un conseil s’applique à votre situation, parlez-nous-en à la prochaine rencontre. Il y a de bonnes chances que quelqu’un d’autre se pose la même question!
 
 {{< lab_manual >}}
 

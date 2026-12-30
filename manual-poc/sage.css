@@ -23,12 +23,10 @@ body.quarto-dark { background: #0a0a0a; color: #e5e5e5; }
 /* The landing page already has a visible heading in the book outline. */
 main:has(> section.level1.unnumbered) > header#title-block-header { display: none; }
 .sidebar-section { margin-top: .65em; }
-#sec-manual .level2 > p:has(> strong > a) {
-  font: 600 1.05rem/1.35 Arial, sans-serif;
-  margin: 1.25rem 0 .35rem;
-}
-#sec-manual .level2 > p > strong > a { font-weight: inherit; }
-#sec-manual .level2 > p:not(:has(strong)) { font-size: .96rem; }
+body:has(#sec-manual) #TOC { display: none; }
+#sec-manual { max-width: 68ch; margin: 1.25rem auto 0; }
+#sec-manual > p:first-of-type { font-size: 1.18rem; line-height: 1.55; }
+#sec-manual .actions { margin-top: 2rem; }
 main p > label:has(input[type=checkbox]) {
   font: 600 1.1rem/1.4 Arial, sans-serif;
   cursor: pointer;

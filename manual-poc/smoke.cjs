@@ -2,8 +2,9 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 
 async function check() {
-  const origin = process.env.MANUAL_ORIGIN || 'http://127.0.0.1:8765';
   const integrated = process.argv.includes('--integrated');
+  const split = integrated || process.argv.includes('--split-preview');
+  const origin = process.env.MANUAL_ORIGIN || 'http://127.0.0.1:' + (split && !integrated ? 8769 : 8765);
   const browser = await chromium.launch(process.env.CI ? {} : {channel: 'chrome'});
   try {
     const page = await browser.newPage();
@@ -11,29 +12,52 @@ async function check() {
     await page.route('**/*', route => route.request().url().startsWith(origin + '/') ?
       route.continue() : route.abort());
     const pdfs = new Set();
-    for (const [route, query] of [['/manual/', 'workload'], ['/fr/manuel/', 'charge']]) {
+    const editions = [['/manual/', 'workload', 'sage-en'], ['/fr/manuel/', 'charge', 'sage-fr']];
+    if (split) editions.push(['/primer/', 'empathy', 'primer-en'], ['/fr/precis/', 'empathie', 'primer-fr']);
+    for (const [route, query, stem] of editions) {
+      const primer = stem.startsWith('primer-');
       if (integrated) {
         const fr = route.startsWith('/fr/');
         await page.goto(origin + (fr ? '/fr/' : '/'));
-        const menu = page.locator('a.nav-link').filter({hasText: fr ? 'Guide du labo' : 'Lab Manual'}).first();
-        const [book] = await Promise.all([page.waitForEvent('popup'), menu.click()]);
+        if (primer) {
+          assert.equal(await page.locator('a.nav-link[href="' + route + '"]').count(), 0);
+          await page.goto(origin + (fr ? '/fr/recherche/' : '/research/'));
+        }
+        const entry = page.locator((primer ? 'main a' : 'a.nav-link') + '[href="' + route + '"]').first();
+        const [book] = await Promise.all([page.waitForEvent('popup'), entry.click()]);
         await book.waitForURL(origin + route);
         await book.close();
         assert.ok(await page.locator('a[href="https://github.com/rempsyc/lab"]').first()
           .evaluate(a => a.target === '_blank' && a.relList.contains('noopener')));
-        await page.goto(origin + (fr ? '/fr/guide-labo/' : '/lab-manual/'));
+        const former = fr ? '/fr/manuel/' : '/manual/';
+        await page.goto(origin + (primer ? former + 'concepts.html' : fr ? '/fr/guide-labo/' : '/lab-manual/'));
         await page.waitForURL(origin + route);
-        const archived = await page.request.get(origin + '/downloads/sage-lab-manual-' + (fr ? 'fr' : 'en') + '.pdf');
-        assert.equal((await archived.body()).subarray(0, 5).toString(), '%PDF-');
+        if (primer) {
+          const bookmark = (fr ? 'altruisme' : 'altruism') + '.html#quarto-document-content';
+          await page.goto(origin + former + bookmark);
+          await page.waitForURL(origin + route + bookmark);
+          await page.goto(origin + route);
+        } else {
+          const archived = await page.request.get(origin + '/downloads/sage-lab-manual-' + (fr ? 'fr' : 'en') + '.pdf');
+          assert.equal((await archived.body()).subarray(0, 5).toString(), '%PDF-');
+        }
       } else {
         await page.goto(origin + route);
       }
-      const chapters = await page.locator('main section.level2 p strong a').evaluateAll(as => as.map(a => a.href));
-      assert.equal(chapters.length, 27);
+      assert.equal(await page.locator('main section.level2').count(), 0);
+      const reading = page.locator('main p a');
+      assert.equal(await reading.count(), split && !primer ? 1 : 0);
+      if (split && !primer) {
+        assert.equal(await reading.evaluate(a => a.href), origin + (route.startsWith('/fr/') ? '/fr/precis/' : '/primer/'));
+        assert.equal(await reading.getAttribute('target'), '_blank');
+      }
+      assert.ok(await page.locator('#sec-manual > p').count() >= 3);
+      const chapters = await page.locator('a.sidebar-link:has(.chapter-title)').evaluateAll(as => as.map(a => a.href));
+      assert.equal(chapters.length, primer ? 8 : split ? 18 : 27);
       for (const url of [origin + route, ...chapters]) {
         await page.setViewportSize({width: 1340, height: 870});
         assert.equal((await page.goto(url)).status(), 200);
-        assert.equal(await page.locator('main h1:visible').count(), 1);
+        assert.equal(await page.locator('main h1:visible').count(), 1, url);
         assert.ok(await page.locator('img').evaluateAll(imgs => imgs.every(i =>
           i.src === 'https://www.computerhope.com/issues/pictures/fingers.jpg' || i.naturalWidth > 0)), url);
         if (await page.locator('main h2').count()) assert.ok(await page.locator('#TOC a').count(), url);
@@ -58,7 +82,7 @@ async function check() {
           assert.ok(await boxes.first().isChecked());
         }
         const downloads = await page.locator('.actions [download]').evaluateAll(as => as.map(a => a.href));
-        assert.deepEqual(downloads, [origin + route + (route === '/manual/' ? 'sage-en.pdf' : 'sage-fr.pdf')]);
+        assert.deepEqual(downloads, [origin + route + stem + '.pdf']);
         for (const href of downloads) {
           if (pdfs.has(href)) continue;
           const response = await page.request.get(href);
@@ -75,12 +99,14 @@ async function check() {
       await page.setViewportSize({width: 1340, height: 870});
       await page.goto(origin + route);
       const toggle = page.locator('.sidebar-item-toggle').first();
-      if (await toggle.getAttribute('aria-expanded') === 'false') {
+      if (!primer) {
+        if (await toggle.getAttribute('aria-expanded') === 'false') {
+          await toggle.click();
+          await page.locator('#quarto-sidebar-section-1.show').waitFor();
+        }
         await toggle.click();
-        await page.locator('#quarto-sidebar-section-1.show').waitFor();
+        await page.locator('#quarto-sidebar-section-1').waitFor({state: 'hidden'});
       }
-      await toggle.click();
-      await page.locator('#quarto-sidebar-section-1').waitFor({state: 'hidden'});
       await page.locator('.nav-page-next a').click();
       assert.equal(page.url(), chapters[0]);
       await page.locator('.nav-page-previous a').click();
@@ -91,7 +117,7 @@ async function check() {
       await page.locator('.aa-Item').first().waitFor();
       console.log(route, 'passed');
     }
-    assert.equal(pdfs.size, 2);
+    assert.equal(pdfs.size, editions.length);
   } finally {
     await browser.close();
   }

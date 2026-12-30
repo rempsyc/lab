@@ -30,7 +30,7 @@ class Links(HTMLParser):
             self.downloads.append(ref)
 
 
-def check_books(site, pages, routes):
+def check_books(site, pages, routes, primer=False):
     documents = {}
     for lang, route in routes.items():
         folder = site / route
@@ -38,7 +38,7 @@ def check_books(site, pages, routes):
         search = json.loads((folder / "search.json").read_text(encoding="utf8"))
         indexed = {item["href"].split("#")[0] for item in search}
         for key, (slug, *_) in pages[lang].items():
-            name = "index" if key == "lab-manual" else slug
+            name = "index" if key in ("lab-manual", "concept-primers") else slug
             path = folder / (name + ".html")
             doc = documents[path.resolve()] = Links(path)
             if path.name not in indexed:
@@ -46,7 +46,7 @@ def check_books(site, pages, routes):
             peer = "index" if name == "index" else pages[other][key][0]
             if (folder / doc.switch).resolve() != site / routes[other] / (peer + ".html"):
                 raise ValueError(f"Incorrect language switch on {path}")
-            expected = [f"sage-{lang}.pdf"]
+            expected = [f"primer-{lang}.pdf" if primer else f"sage-{lang}.pdf"]
             if (folder / (name + ".pdf")).exists():
                 raise ValueError(f"Unexpected chapter PDF for {path}")
             if doc.downloads != expected:
@@ -69,17 +69,21 @@ def check_books(site, pages, routes):
                 raise ValueError(f"Broken anchor on {path.name}: {ref}")
 
 
-def install(site, public, pages, routes, canonical):
-    check_books(site, pages, routes)
+def install(site, public, pages, routes, canonical, previous_routes=None):
+    primer = previous_routes is not None
+    check_books(site, pages, routes, primer)
     (public / "downloads").mkdir(exist_ok=True)
     for lang, route in routes.items():
         home = public / ("fr" if lang == "fr" else "")
+        if primer:
+            home = home / ("recherche" if lang == "fr" else "research")
         html = (home / "index.html").read_text(encoding="utf8")
         if not re.search(r'href=["\x27]?[^ >"\x27]*/' + route + r'/["\x27 >]', html):
             raise ValueError(f"Hugo navigation is missing /{route}/")
         shutil.copytree(site / route, public / route, dirs_exist_ok=True)
-        shutil.copy(site / route / f"sage-{lang}.pdf",
-                    public / "downloads" / f"sage-lab-manual-{lang}.pdf")
+        if not primer:
+            shutil.copy(site / route / f"sage-{lang}.pdf",
+                        public / "downloads" / f"sage-lab-manual-{lang}.pdf")
         for key, (slug, title, *_) in pages[lang].items():
             old = public / canonical[lang][slug].strip("/") / "index.html"
             original = old.read_text(encoding="utf8")
@@ -97,6 +101,20 @@ def install(site, public, pages, routes, canonical):
                 (target / (slug + ".pdf")).unlink(missing_ok=True)
                 relative = Path(os.path.relpath(target / (slug + ".html"), old.parent)).as_posix()
                 label = "Lire dans le guide du labo" if lang == "fr" else "Read in the Lab Manual"
+                if primer:
+                    destination = target if key == "concept-primers" else target / (slug + ".html")
+                    suffix = "/" if key == "concept-primers" else ""
+                    relative = Path(os.path.relpath(destination, old.parent)).as_posix() + suffix
+                    label = "Lire dans Pourquoi aidons-nous?" if lang == "fr" else "Read in Why We Help"
+                    # Preserve bookmarks from the former combined Quarto edition.
+                    former = public / previous_routes[lang] / (slug + ".html")
+                    url = Path(os.path.relpath(destination, former.parent)).as_posix() + suffix
+                    former.write_text(
+                        f'<!doctype html><html lang="{lang}"><meta charset="utf-8">'
+                        f'<title>{title}</title><link rel="canonical" href="{url}">'
+                        f'<script>location.replace("{url}"+location.search+location.hash)</script>'
+                        f'<meta http-equiv="refresh" content="0;url={url}">'
+                        f'<a href="{url}">{title}</a></html>', encoding="utf8")
                 result, count = re.subn(r'(<main\b[^>]*>)',
                     lambda m: m[1] + f'<p data-pagefind-ignore><a class="underline" href="{relative}">{label} →</a></p>',
                     original, count=1)

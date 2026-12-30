@@ -13,6 +13,8 @@ share: false
 
 SAGE investigates how psychological science can promote prosocial change, support individual well-being, and strengthen the evidence on which those efforts depend. Our central ambition is to develop a science of **robust prosociality**: changes in empathy, kindness, cooperation, and social cohesion that endure across time, settings, populations, and measures. Informed by contemplative traditions and theories of self and social identity, our work is organized around three interconnected research programs. [Explore our current projects](../projects/) for a concrete view of this work.
 
+For an introduction to empathy, altruism, and the gap between good intentions and action, read our primer [*Why We Help*](/primer/).
+
 ## Robust prosociality, identity, and collective life {#prosociality}
 
 {{< research_image src="media/research/prosociality.jpg" alt="A diverse group joining their hands in a circle" >}}
