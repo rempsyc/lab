@@ -26,7 +26,7 @@ This distinction is central to the SAGE Lab’s work on contemplative and other 
 | Personal distress | Self-oriented discomfort when encountering another’s suffering | Whether relief comes through helping or disengagement. |
 | Compassion | Concern for suffering with a wish to alleviate it | Competence or successful benefit. |
 
-Terminology overlaps across traditions. [Singer and Klimecki (2014)](https://doi.org/10.1016/j.cub.2014.06.054) distinguish emotional sharing, distress, and compassionate concern. [Goetz, Keltner, and Simon-Thomas (2010)](https://doi.org/10.1037/a0018807) examine compassion’s proposed affective and evolutionary profile. These are useful distinctions, not a universally adopted vocabulary.
+Terminology overlaps across traditions. {{< cite singer2014 narrative >}} distinguish emotional sharing, distress, and compassionate concern. {{< cite goetz2010 narrative >}} examine compassion’s proposed affective and evolutionary profile. These are useful distinctions, not a universally adopted vocabulary.
 
 **Illustration:** someone can understand a colleague’s worry without feeling it, feel distressed by it without knowing how to respond, or offer thoughtful assistance without sharing the same emotion.
 
@@ -38,21 +38,21 @@ A correlation between reported concern and helping cannot identify the ultimate 
 
 ## How to measure it
 
-[Davis (1983)](https://doi.org/10.1037/0022-3514.44.1.113) developed a multidimensional self-report approach that separates perspective-taking, empathic concern, personal distress, and fantasy. Subscales should not be treated as interchangeable indicators of one response.
+{{< cite davis1983 narrative >}} developed a multidimensional self-report approach that separates perspective-taking, empathic concern, personal distress, and fantasy. Subscales should not be treated as interchangeable indicators of one response.
 
 Use separate items or tasks for the proposed processes. Distinguish a report about the present episode from a trait questionnaire about typical reactions. Check whether a “compassion” outcome actually asks about concern, distress, intentions, or past behavior.
 
 Pair psychological outcomes with a relevant behavioral opportunity. Record what participants could do, its cost, and the beneficiary’s outcome. Physiological or brain measures can inform a process hypothesis, but do not replace behavioral or recipient evidence.
 
-[Eyal, Steffel, and Epley (2018)](https://doi.org/10.1037/pspa0000115) distinguish imagining another’s perspective from obtaining information directly. For perspective-taking, distinguish trying to understand from accurate understanding. When a recipient’s report is available, compare the inference with that report rather than assuming that imagining their perspective is successful.
+{{< cite eyal2018 narrative >}} distinguish imagining another’s perspective from obtaining information directly. For perspective-taking, distinguish trying to understand from accurate understanding. When a recipient’s report is available, compare the inference with that report rather than assuming that imagining their perspective is successful.
 
 ## Selected training evidence
 
-[Weng et al. (2013)](https://doi.org/10.1177/0956797612469537) found greater redistribution to a victim after compassion training than after reappraisal training in healthy young adults. The result concerns a consequential task and a specified comparison; it does not establish lifetime change or all forms of helping.
+{{< cite weng2013 narrative >}} found greater redistribution to a victim after compassion training than after reappraisal training in healthy young adults. The result concerns a consequential task and a specified comparison; it does not establish lifetime change or all forms of helping.
 
-[Böckler et al. (2018)](https://doi.org/10.1038/s41598-018-31813-8) found different effects of mental-training modules on task-based and self-reported prosocial outcomes. This supports examining the content of training and the outcome separately.
+{{< cite bockler2018 narrative >}} found different effects of mental-training modules on task-based and self-reported prosocial outcomes. This supports examining the content of training and the outcome separately.
 
-[Kreplin, Farias, and Brazil (2018)](https://doi.org/10.1038/s41598-018-20299-z) found that conclusions about meditation’s prosocial effects depended on outcome and methodological features. Training labels, comparator quality, and follow-up matter when interpreting apparent benefits.
+{{< cite kreplin2018 narrative >}} found that conclusions about meditation’s prosocial effects depended on outcome and methodological features. Training labels, comparator quality, and follow-up matter when interpreting apparent benefits.
 
 ## Questions that remain open
 

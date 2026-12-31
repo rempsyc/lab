@@ -36,11 +36,11 @@ Il s’agit d’un repère méthodologique, pas d’une séquence obligatoire é
 
 ## Ce que soutiennent les données
 
-[Webb et Sheeran (2006)](https://doi.org/10.1037/0033-2909.132.2.249) synthétisent des expériences qui modifient les intentions et évaluent le comportement ultérieur. Les changements comportementaux sont plus petits que les changements d’intention. Cela justifie de distinguer les résultats, sans fournir une taille universelle de l’écart en prosocialité.
+{{< cite webb2006 narrative >}} synthétisent des expériences qui modifient les intentions et évaluent le comportement ultérieur. Les changements comportementaux sont plus petits que les changements d’intention. Cela justifie de distinguer les résultats, sans fournir une taille universelle de l’écart en prosocialité.
 
-Les intentions d’implémentation associent un indice pertinent à une réponse planifiée : « Si cette situation survient, alors je ferai ceci. » La [synthèse de Sheeran, Listrom et Gollwitzer (2025; en ligne en 2024)](https://doi.org/10.1080/10463283.2024.2334563) observe des bénéfices sur divers résultats et des conditions qui les modèrent. Planifier peut soutenir l’action sans garantir une aide efficace ou durable.
+Les intentions d’implémentation associent un indice pertinent à une réponse planifiée : « Si cette situation survient, alors je ferai ceci. » La synthèse de {{< cite sheeran2025 narrative >}} observe des bénéfices sur divers résultats et des conditions qui les modèrent. Planifier peut soutenir l’action sans garantir une aide efficace ou durable.
 
-La théorie de l’autodétermination distingue l’action personnellement endossée de la pression externe ou de la contrainte intérieure. La motivation autonome comprend des activités valorisées sans être agréables. [Ryan et Deci (2020)](https://doi.org/10.1016/j.cedpsych.2020.101860). Des travaux sur l’aide examinent également la qualité de la motivation et le bien-être des personnes aidantes et bénéficiaires. [Weinstein et Ryan (2010)](https://doi.org/10.1037/a0016984).
+La théorie de l’autodétermination distingue l’action personnellement endossée de la pression externe ou de la contrainte intérieure. La motivation autonome comprend des activités valorisées sans être agréables {{< cite ryan2020 >}}. Des travaux sur l’aide examinent également la qualité de la motivation et le bien-être des personnes aidantes et bénéficiaires {{< cite weinstein2010 >}}.
 
 ## Tester séparément motivation et mise en action
 

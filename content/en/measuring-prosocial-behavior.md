@@ -31,15 +31,15 @@ Record the intended beneficiary, the actor’s available options and resources, 
 | Questionnaires and informant reports | Recalled behavior, self-perceptions, motives, or observed tendencies | Item content, timeframe, reporting bias, and who could observe the behavior. |
 | Experience sampling | Repeated recent experiences in everyday contexts | Missed opportunities, selective reporting, burden, missingness, and dependence between observations. |
 
-A transfer in a trust game can reflect more than trust alone. [Cox (2004)](https://doi.org/10.1016/S0899-8256(03)00119-2) used comparison games to distinguish trust and reciprocity from other-regarding allocation preferences. A consequential choice can still have an ambiguous psychological interpretation.
+A transfer in a trust game can reflect more than trust alone. {{< cite cox2004 narrative >}} used comparison games to distinguish trust and reciprocity from other-regarding allocation preferences. A consequential choice can still have an ambiguous psychological interpretation.
 
 ## Reliability and generalization
 
 Repeated trials can improve precision, but repeated versions of one task do not establish transfer to different forms of help. Aggregate across meaningfully chosen occasions, model learning and order effects, and retain information about context.
 
-Evidence about external validity is mixed. [Galizzi and Navarro-Martinez (2019)](https://doi.org/10.1287/mnsc.2017.2908) reported limited prediction of field behavior from social-preference games. [Wang and Navarro-Martinez (2023)](https://doi.org/10.1016/j.geb.2023.06.006) showed that aggregating games and field behaviors can improve prediction. These findings motivate checking measurement error and the target domain rather than treating all games as either universally valid or useless.
+Evidence about external validity is mixed. {{< cite galizzi2019 narrative >}} reported limited prediction of field behavior from social-preference games. {{< cite wang2023 narrative >}} showed that aggregating games and field behaviors can improve prediction. These findings motivate checking measurement error and the target domain rather than treating all games as either universally valid or useless.
 
-Experience sampling brings assessment into daily life. [Hofmann et al. (2014)](https://doi.org/10.1126/science.1251560) used repeated reports to study everyday moral experience. Such reports remain reports: they do not independently reveal every missed need or establish recipient benefit.
+Experience sampling brings assessment into daily life. {{< cite hofmann2014 narrative >}} used repeated reports to study everyday moral experience. Such reports remain reports: they do not independently reveal every missed need or establish recipient benefit.
 
 ## Separate amount from quality
 
@@ -61,6 +61,6 @@ For an intervention, an immediate task tests an immediate outcome. Persistence r
 
 ## Essential reading
 
-- **Cox (2004):** experimental contrasts that clarify the interpretation of trust and reciprocity.
-- **Galizzi and Navarro-Martinez (2019), with Wang and Navarro-Martinez (2023):** contrasting evidence about lab–field prediction and aggregation.
-- **Hofmann et al. (2014):** an example of repeated assessment outside the laboratory.
+- **{{< cite cox2004 narrative >}}:** experimental contrasts that clarify the interpretation of trust and reciprocity.
+- **{{< cite galizzi2019 narrative >}}, with {{< cite wang2023 narrative >}}:** contrasting evidence about lab–field prediction and aggregation.
+- **{{< cite hofmann2014 narrative >}}:** an example of repeated assessment outside the laboratory.

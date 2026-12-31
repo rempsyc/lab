@@ -40,7 +40,7 @@ Une publication peut enrichir un dossier, mais les projets et les évaluations �
 
 Un travail de cours particulièrement solide peut parfois être développé en compte rendu de livre, commentaire, synthèse ciblée ou article, si une revue accepte ce format et si le texte apporte une contribution réelle. Cela demande une réécriture, une vérification des sources et un choix éditorial approprié.
 
-Pendant ma maîtrise, j’ai développé un travail de cours en [compte rendu de livre publié dans Frontiers in Psychology en 2019](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02814/full). Ce format était sans frais de publication pour moi à l’époque. C’est un exemple de parcours possible, pas une garantie que cette revue offre encore le même format ou les mêmes conditions. Vérifiez les [types d’articles actuellement acceptés](https://www.frontiersin.org/journals/psychology/for-authors/article-types) et les frais avant de préparer une soumission.
+Pendant ma maîtrise, j’ai développé un travail de cours en compte rendu de livre publié dans Frontiers in Psychology {{< cite theriault2019 >}}. Ce format était sans frais de publication pour moi à l’époque. C’est un exemple de parcours possible, pas une garantie que cette revue offre encore le même format ou les mêmes conditions. Vérifiez les [types d’articles actuellement acceptés](https://www.frontiersin.org/journals/psychology/for-authors/article-types) et les frais avant de préparer une soumission.
 
 Un compte rendu de livre n’est pas une étude empirique; sa valeur dans la sélection dépend du programme et de votre contribution. Sur le CV, distinguez clairement les travaux publiés, acceptés, soumis et en préparation. Un préprint n’est pas automatiquement un article évalué par les pairs.
 

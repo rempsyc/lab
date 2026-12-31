@@ -26,7 +26,7 @@ For the SAGE Lab, this map connects established research to our proposed [robust
 | Cooperation | How do people contribute under interdependence? | Cooperation can also benefit the actor. |
 | Effective helping | Does the response fit the recipient’s needs and improve an outcome that matters? | Frequency and sacrifice do not establish effectiveness. |
 
-Choose and state a definition before choosing a task. The review by [Pfattheicher, Nielsen, and Thielmann (2022)](https://doi.org/10.1016/j.copsyc.2021.08.021) documents variation in definitions and calls for corresponding operationalizations.
+Choose and state a definition before choosing a task. The review by {{< cite pfattheicher2022 narrative >}} documents variation in definitions and calls for corresponding operationalizations.
 
 ## How the field studies these questions
 
@@ -51,7 +51,7 @@ A predictor’s association depends on the behavior and circumstances studied. A
 | Motivation and decision accounts | How do emotions, principles, anticipated impact, and personal consequences shape choice? | A single mechanism behind every act. |
 | Learning and expertise accounts | How do intentions become accessible, practiced, and adaptable responses? | That fluent repetition remains beneficial after needs change. |
 
-Evolutionary function, immediate motivation, and development through training are different explanatory questions. The [SAVE framework](https://doi.org/10.1146/annurev-psych-010213-115054) connects appraisal, values, and emotions across levels. [Erlandsson and Dickert’s typology](https://doi.org/10.1177/08997640241280983) organizes proposed decision mechanisms into four families: emotions, moral principles, anticipated impact, and anticipated personal consequences. These syntheses help compare explanations.
+Evolutionary function, immediate motivation, and development through training are different explanatory questions. The SAVE framework {{< cite keltner2014 >}} connects appraisal, values, and emotions across levels. The typology proposed by {{< cite erlandsson2025 narrative >}} organizes proposed decision mechanisms into four families: emotions, moral principles, anticipated impact, and anticipated personal consequences. These syntheses help compare explanations.
 
 ## Landmarks and open questions
 

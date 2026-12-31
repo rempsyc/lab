@@ -31,15 +31,15 @@ Préciser le bénéficiaire, les options et les ressources disponibles, l’occa
 | Questionnaires et évaluations par autrui | Souvenirs, perceptions de soi, motifs ou tendances observées | Contenu, période couverte, biais de déclaration et possibilité d’observer. |
 | Échantillonnage de l’expérience | Expériences récentes répétées au quotidien | Occasions manquées, déclarations sélectives, fardeau, données manquantes et dépendance entre observations. |
 
-Un transfert dans un jeu de confiance peut refléter autre chose que la confiance. [Cox (2004)](https://doi.org/10.1016/S0899-8256(03)00119-2) utilise des jeux de comparaison pour distinguer la confiance et la réciprocité des préférences de répartition envers autrui. Même un choix conséquent peut avoir une interprétation psychologique ambiguë.
+Un transfert dans un jeu de confiance peut refléter autre chose que la confiance. {{< cite cox2004 narrative >}} utilise des jeux de comparaison pour distinguer la confiance et la réciprocité des préférences de répartition envers autrui. Même un choix conséquent peut avoir une interprétation psychologique ambiguë.
 
 ## Fiabilité et généralisation
 
 Répéter les essais peut améliorer la précision, mais répéter une seule tâche ne démontre pas le transfert à d’autres formes d’aide. Regrouper des occasions choisies de façon justifiée, modéliser l’apprentissage et l’ordre, et conserver l’information sur le contexte.
 
-Les résultats sur la validité externe sont contrastés. [Galizzi et Navarro-Martinez (2019)](https://doi.org/10.1287/mnsc.2017.2908) rapportent une prédiction limitée des comportements de terrain à partir des jeux de préférences sociales. [Wang et Navarro-Martinez (2023)](https://doi.org/10.1016/j.geb.2023.06.006) montrent que l’agrégation des jeux et des comportements de terrain peut améliorer cette prédiction. Ces travaux invitent à examiner l’erreur de mesure et le domaine visé.
+Les résultats sur la validité externe sont contrastés. {{< cite galizzi2019 narrative >}} rapportent une prédiction limitée des comportements de terrain à partir des jeux de préférences sociales. {{< cite wang2023 narrative >}} montrent que l’agrégation des jeux et des comportements de terrain peut améliorer cette prédiction. Ces travaux invitent à examiner l’erreur de mesure et le domaine visé.
 
-L’échantillonnage de l’expérience rapproche l’évaluation du quotidien. [Hofmann et ses collègues (2014)](https://doi.org/10.1126/science.1251560) utilisent des déclarations répétées d’expériences morales. Ces déclarations ne révèlent toutefois pas indépendamment tous les besoins ignorés ni les bénéfices pour autrui.
+L’échantillonnage de l’expérience rapproche l’évaluation du quotidien. {{< cite hofmann2014 narrative >}} utilisent des déclarations répétées d’expériences morales. Ces déclarations ne révèlent toutefois pas indépendamment tous les besoins ignorés ni les bénéfices pour autrui.
 
 ## Distinguer quantité et qualité
 
@@ -61,6 +61,6 @@ Une tâche immédiate après une intervention évalue un résultat immédiat. La
 
 ## Lectures essentielles
 
-- **Cox (2004) :** des contrastes expérimentaux pour interpréter la confiance et la réciprocité.
-- **Galizzi et Navarro-Martinez (2019), puis Wang et Navarro-Martinez (2023) :** des résultats contrastés sur la prédiction laboratoire–terrain et l’agrégation.
-- **Hofmann et ses collègues (2014) :** un exemple d’évaluation répétée hors laboratoire.
+- **{{< cite cox2004 narrative >}} :** des contrastes expérimentaux pour interpréter la confiance et la réciprocité.
+- **{{< cite galizzi2019 narrative >}}, puis {{< cite wang2023 narrative >}} :** des résultats contrastés sur la prédiction laboratoire–terrain et l’agrégation.
+- **{{< cite hofmann2014 narrative >}} :** un exemple d’évaluation répétée hors laboratoire.

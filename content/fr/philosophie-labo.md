@@ -55,7 +55,7 @@ Nous utilisons l’IA pour rehausser les exigences scientifiques, en réinvestis
 
 ## Aiguiser la scie
 
-Mener une recherche de haute qualité exige plus que de l'enthousiasme : cela demande la maîtrise d'outils et de méthodes fondamentales. Comme le soulignait Stephen Covey dans *Les 7 habitudes de ceux qui réalisent tout ce qu'ils entreprennent* (Covey, 1989), nous devons prendre le temps d'« aiguiser la scie » en développant des compétences clés qui rendent notre travail principal plus efficace et plus fiable.
+Mener une recherche de haute qualité exige plus que de l'enthousiasme : cela demande la maîtrise d'outils et de méthodes fondamentales. Comme le soulignait Stephen Covey dans *Les 7 habitudes de ceux qui réalisent tout ce qu'ils entreprennent* {{< cite covey1989 >}}, nous devons prendre le temps d'« aiguiser la scie » en développant des compétences clés qui rendent notre travail principal plus efficace et plus fiable.
 
 > *« Si j'avais huit heures pour abattre un arbre, j'en passerais six à affûter ma hache. »*
 > — Attribué à Abraham Lincoln
@@ -74,13 +74,13 @@ La haute performance en recherche ne consiste pas à travailler jusqu'à l'épui
 
 Nous invitons les membres du laboratoire à chercher constamment à s'améliorer. Pour des raccourcis à mettre en pratique au quotidien, consultez [Devenir un Power User]({{< relref "devenir-un-power-user.md" >}}). Les ouvrages suivants ont particulièrement influencé notre approche de la gestion personnelle et de la productivité :
 
-* **High Performance Habits: How Extraordinary People Become That Way** (Burchard, 2017).
+* **High Performance Habits: How Extraordinary People Become That Way** {{< cite burchard2017 >}}.
   Met l'accent sur des habitudes délibérées — comme générer de l'énergie, susciter la nécessité et faire preuve de courage — qui soutiennent le succès à long terme sans compromettre le bien-être.
-* **Les 7 habitudes de ceux qui réalisent tout ce qu'ils entreprennent** (*The 7 Habits of Highly Effective People*, Covey, 1989).
+* **Les 7 habitudes de ceux qui réalisent tout ce qu'ils entreprennent** (*The 7 Habits of Highly Effective People*) {{< cite covey1989 >}}.
   Un cadre classique axé sur l'intégrité personnelle, la proactivité, la priorité accordée à ce qui importe vraiment et la recherche de bénéfices mutuels dans le travail collaboratif.
-* **S'organiser pour réussir : Le guide du GTD** (*Getting Things Done: The Art of Stress-Free Productivity*, Allen, 2001).
+* **S'organiser pour réussir : Le guide du GTD** (*Getting Things Done: The Art of Stress-Free Productivity*) {{< cite allen2001 >}}.
   Un système de gestion des tâches pour clarifier ses engagements, organiser ses actions et maintenir un esprit dégagé face à la surcharge cognitive.
-* **Le Pouvoir de la volonté** (*Willpower: Rediscovering the Greatest Human Strength*, Baumeister & Tierney, 2011).
+* **Le Pouvoir de la volonté** (*Willpower: Rediscovering the Greatest Human Strength*) {{< cite baumeister2011 >}}.
   Examine la science du contrôle de soi, la fatigue décisionnelle et la façon de structurer ses routines pour préserver son énergie mentale pour l'essentiel.
 
 ## Travail profond et productivité lente : l'influence de Cal Newport
@@ -89,13 +89,13 @@ La mentalité de notre laboratoire est fortement influencée par les écrits de 
 
 La vie académique moderne peut facilement dériver vers une communication réactive — vérifier ses courriels, répondre aux messageries instantanées et enchaîner les réunions fragmentées — au détriment de la réflexion intellectuelle soutenue. Nous résistons à cette tendance en appliquant les principes tirés des ouvrages clés de Newport :
 
-* **Deep Work : La valeur de la concentration dans un monde de distractions** (*Deep Work: Rules for Focused Success in a Distracted World*) (Newport, 2016).
+* **Deep Work : La valeur de la concentration dans un monde de distractions** (*Deep Work: Rules for Focused Success in a Distracted World*) {{< cite newport2016 >}}.
   La découverte scientifique et la rigueur intellectuelle exigent de longues périodes de concentration ininterrompue. Nous protégeons des plages horaires pour la réflexion approfondie, la lecture, la rédaction et l'analyse de données complexes.
-* **Slow Productivity: The Lost Art of Accomplishment Without Burnout** (Newport, 2024).
+* **Slow Productivity: The Lost Art of Accomplishment Without Burnout** {{< cite newport2024 >}}.
   Nous adoptons un rythme de travail qui priorise l'accomplissement de moins de projets, le travail à une intensité naturelle et l'obsession de la qualité. Les contributions scientifiques significatives se construisent lentement et délibérément au fil du temps.
-* **A World Without Email: Reimagining Work in an Age of Communication Overload** (Newport, 2021).
+* **A World Without Email: Reimagining Work in an Age of Communication Overload** {{< cite newport2021 >}}.
   Nous structurons la communication du laboratoire de façon intentionnelle afin de réduire la sollicitation constante et permettre à chacun de passer plus de temps à réfléchir qu'à gérer sa boîte de réception.
-* **So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love** (Newport, 2012).
+* **So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love** {{< cite newport2012 >}}.
   Nous adoptons un « esprit d'artisan », en nous concentrant sur l'acquisition de compétences rares et précieuses grâce à une pratique délibérée plutôt qu'en attendant que la passion ou la motivation ne survienne.
 
 ## Écriture scientifique et carrière académique
@@ -104,9 +104,9 @@ L'écriture n'est pas qu'un simple outil de compte rendu de recherches terminée
 
 Pour aborder la rédaction scientifique et le développement de carrière avec clarté, nous recommandons les ouvrages suivants :
 
-* **How to Write a Lot: A Practical Guide to Productive Academic Writing** (Silvia, 2007).
+* **How to Write a Lot: A Practical Guide to Productive Academic Writing** {{< cite silvia2007 >}}.
   Un guide pratique pour surmonter le blocage de l'écrivain en instaurant un horaire de rédaction régulier et non négociable, transformant l'écriture en habitude quotidienne plutôt qu'en événement émotionnel.
-* **The Compleat Academic: A Career Guide** (Zanna & Darley, 2004).
+* **The Compleat Academic: A Career Guide** {{< cite darley2004 >}}.
   Un guide complet pour naviguer dans la profession académique, offrant des conseils sur la demande de subventions, la publication, l'enseignement, l'éthique de recherche et l'avancement de carrière.
 
 En combinant contrôle de qualité rigoureux, développement ciblé des compétences, habitudes personnelles efficaces, concentration profonde et pratiques de rédaction durables, nous visons à créer un environnement de recherche où la science et les chercheurs s'épanouissent pleinement.

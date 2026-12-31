@@ -26,7 +26,7 @@ Pour le Labo SAGE, cet aperçu relie les recherches existantes à notre [cadre p
 | Coopération | Comment contribue-t-on dans une situation d’interdépendance? | La coopération peut aussi bénéficier à la personne qui agit. |
 | Aide efficace | La réponse correspond-elle aux besoins du bénéficiaire et améliore-t-elle un résultat pertinent? | La fréquence et le sacrifice ne démontrent pas l’efficacité. |
 
-Choisir et préciser une définition avant de sélectionner une tâche. [Pfattheicher, Nielsen et Thielmann (2022)](https://doi.org/10.1016/j.copsyc.2021.08.021) documentent la diversité des définitions et soulignent l’importance de mesures cohérentes avec celles-ci.
+Choisir et préciser une définition avant de sélectionner une tâche. {{< cite pfattheicher2022 narrative >}} documentent la diversité des définitions et soulignent l’importance de mesures cohérentes avec celles-ci.
 
 ## Comment étudie-t-on ces questions
 
@@ -51,7 +51,7 @@ L’association d’un prédicteur dépend du comportement et des circonstances 
 | Motivation et décision | Comment les émotions, les principes, l’impact anticipé et les conséquences personnelles façonnent-ils le choix? | Un mécanisme unique derrière chaque action. |
 | Apprentissage et expertise | Comment les intentions deviennent-elles des réponses accessibles, pratiquées et adaptatives? | Qu’une répétition fluide demeure bénéfique lorsque les besoins changent. |
 
-La fonction évolutive, la motivation immédiate et le développement par l’entraînement sont des questions distinctes. Le [cadre SAVE](https://doi.org/10.1146/annurev-psych-010213-115054) relie les évaluations, les valeurs et les émotions à plusieurs niveaux. La [typologie d’Erlandsson et Dickert](https://doi.org/10.1177/08997640241280983) organise les mécanismes décisionnels proposés autour des émotions, des principes moraux, de l’impact anticipé et des conséquences personnelles. Ces synthèses facilitent la comparaison des explications.
+La fonction évolutive, la motivation immédiate et le développement par l’entraînement sont des questions distinctes. Le cadre SAVE {{< cite keltner2014 >}} relie les évaluations, les valeurs et les émotions à plusieurs niveaux. La typologie proposée par {{< cite erlandsson2025 narrative >}} organise les mécanismes décisionnels proposés autour des émotions, des principes moraux, de l’impact anticipé et des conséquences personnelles. Ces synthèses facilitent la comparaison des explications.
 
 ## Études marquantes et questions ouvertes
 

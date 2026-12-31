@@ -1,0 +1,4292 @@
+[
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Lara B.",
+        "family": "Aknin"
+      },
+      {
+        "given": "Elizabeth W.",
+        "family": "Dunn"
+      },
+      {
+        "given": "Michael I.",
+        "family": "Norton"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "title": "Happiness runs in a circular motion: Evidence for a positive feedback loop between prosocial spending and happiness",
+    "container-title": "Journal of Happiness Studies",
+    "volume": "13",
+    "issue": "2",
+    "page": "347-355",
+    "DOI": "10.1007/s10902-011-9267-5",
+    "id": "aknin2012"
+  },
+  {
+    "id": "allen2001",
+    "type": "book",
+    "title": "Getting things done: The art of stress-free productivity",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "publisher": "Viking",
+    "author": [
+      {
+        "family": "Allen",
+        "given": "David"
+      }
+    ]
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "James",
+        "family": "Andreoni"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1990
+        ]
+      ]
+    },
+    "title": "Impure altruism and donations to public goods: A theory of warm-glow giving",
+    "container-title": "The Economic Journal",
+    "volume": "100",
+    "issue": "401",
+    "page": "464-477",
+    "DOI": "10.2307/2234133",
+    "id": "andreoni1990"
+  },
+  {
+    "type": "report",
+    "author": [
+      {
+        "family": "Aparicio",
+        "given": "Juan P."
+      },
+      {
+        "family": "Valenta",
+        "given": "David"
+      },
+      {
+        "family": "Mikola",
+        "given": "Derek"
+      },
+      {
+        "family": "Fiala",
+        "given": "Lenka"
+      },
+      {
+        "family": "Baki",
+        "given": "Ghina Abdul"
+      },
+      {
+        "family": "Fazio",
+        "given": "Luna"
+      },
+      {
+        "family": "Barbarioli",
+        "given": "Bruno"
+      },
+      {
+        "family": "Brodeur",
+        "given": "Abel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Generative AI boosts productivity across the expertise ladder",
+    "genre": "I4R Discussion Paper",
+    "number": "349",
+    "publisher": "Institute for Replication",
+    "URL": "https://ideas.repec.org/p/zbw/i4rdps/349.html",
+    "id": "aparicio2026"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Ashwini",
+        "family": "Ashokkumar"
+      },
+      {
+        "given": "Luke",
+        "family": "Hewitt"
+      },
+      {
+        "given": "Isaias",
+        "family": "Ghezae"
+      },
+      {
+        "given": "Robb",
+        "family": "Willer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Large language models can predict the results of social science experiments",
+    "container-title": "Nature",
+    "volume": "656",
+    "issue": "8126",
+    "page": "115-122",
+    "DOI": "10.1038/s41586-026-10742-x",
+    "id": "ashokkumar2026"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Gita",
+        "family": "Bangera"
+      },
+      {
+        "given": "Sara E.",
+        "family": "Brownell"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "title": "Course-based undergraduate research experiences can make scientific research more inclusive",
+    "container-title": "CBE—Life Sciences Education",
+    "volume": "13",
+    "issue": "4",
+    "page": "602-606",
+    "DOI": "10.1187/cbe.14-06-0099",
+    "id": "bangera2014"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "C. Daniel",
+        "family": "Batson"
+      },
+      {
+        "given": "Bruce D.",
+        "family": "Duncan"
+      },
+      {
+        "given": "Paula",
+        "family": "Ackerman"
+      },
+      {
+        "given": "Terese",
+        "family": "Buckley"
+      },
+      {
+        "given": "Kimberly",
+        "family": "Birch"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "title": "Is empathic emotion a source of altruistic motivation?",
+    "container-title": "Journal of Personality and Social Psychology",
+    "volume": "40",
+    "issue": "2",
+    "page": "290-302",
+    "DOI": "10.1037/0022-3514.40.2.290",
+    "id": "batson1981"
+  },
+  {
+    "id": "baumeister2011",
+    "type": "book",
+    "title": "Willpower: Rediscovering the greatest human strength",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "publisher": "Penguin Press",
+    "author": [
+      {
+        "family": "Baumeister",
+        "given": "Roy F."
+      },
+      {
+        "family": "Tierney",
+        "given": "John"
+      }
+    ]
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Anne",
+        "family": "Böckler"
+      },
+      {
+        "given": "Anita",
+        "family": "Tusche"
+      },
+      {
+        "given": "Peter",
+        "family": "Schmidt"
+      },
+      {
+        "given": "Tania",
+        "family": "Singer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Distinct mental trainings differentially affect altruistically motivated, norm motivated, and self-reported prosocial behaviour",
+    "container-title": "Scientific Reports",
+    "volume": "8",
+    "issue": "1",
+    "page": "13560",
+    "DOI": "10.1038/s41598-018-31813-8",
+    "id": "bockler2018"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Abel",
+        "family": "Brodeur"
+      },
+      {
+        "given": "Derek",
+        "family": "Mikola"
+      },
+      {
+        "given": "Nikolai",
+        "family": "Cook"
+      },
+      {
+        "given": "Lenka",
+        "family": "Fiala"
+      },
+      {
+        "given": "Thomas",
+        "family": "Brailey"
+      },
+      {
+        "given": "Ryan",
+        "family": "Briggs"
+      },
+      {
+        "given": "Alexandra",
+        "family": "de Gendre"
+      },
+      {
+        "given": "Yannick",
+        "family": "Dupraz"
+      },
+      {
+        "given": "Jacopo",
+        "family": "Gabani"
+      },
+      {
+        "given": "Romain",
+        "family": "Gauriot"
+      },
+      {
+        "given": "Joanne",
+        "family": "Haddad"
+      },
+      {
+        "given": "Goncalo",
+        "family": "Lima"
+      },
+      {
+        "given": "Jörg",
+        "family": "Ankel-Peters"
+      },
+      {
+        "given": "Anna",
+        "family": "Dreber"
+      },
+      {
+        "given": "Douglas",
+        "family": "Campbell"
+      },
+      {
+        "given": "Lamis",
+        "family": "Kattan"
+      },
+      {
+        "given": "Diego",
+        "family": "Marino Fages"
+      },
+      {
+        "given": "Fabian",
+        "family": "Mierisch"
+      },
+      {
+        "given": "Pu",
+        "family": "Sun"
+      },
+      {
+        "given": "Taylor",
+        "family": "Wright"
+      },
+      {
+        "given": "Marie",
+        "family": "Connolly"
+      },
+      {
+        "given": "Fernando",
+        "family": "Hoces de la Guardia"
+      },
+      {
+        "given": "Magnus",
+        "family": "Johannesson"
+      },
+      {
+        "given": "Edward",
+        "family": "Miguel"
+      },
+      {
+        "given": "Lars",
+        "family": "Vilhuber"
+      },
+      {
+        "given": "Alejandro",
+        "family": "Abarca"
+      },
+      {
+        "given": "Mahesh",
+        "family": "Acharya"
+      },
+      {
+        "given": "Sossou Simplice",
+        "family": "Adjisse"
+      },
+      {
+        "given": "Ahwaz",
+        "family": "Akhtar"
+      },
+      {
+        "given": "Eduardo Alberto",
+        "family": "Ramirez Lizardi"
+      },
+      {
+        "given": "Sabina",
+        "family": "Albrecht"
+      },
+      {
+        "given": "Synøve Nygaard",
+        "family": "Andersen"
+      },
+      {
+        "given": "Zubaria",
+        "family": "Andlib"
+      },
+      {
+        "given": "Falak",
+        "family": "Arrora"
+      },
+      {
+        "given": "Thomas",
+        "family": "Ash"
+      },
+      {
+        "given": "Etienne",
+        "family": "Bacher"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Bachler"
+      },
+      {
+        "given": "Félix",
+        "family": "Bacon"
+      },
+      {
+        "given": "Manuel",
+        "family": "Bagues"
+      },
+      {
+        "given": "Timea",
+        "family": "Balogh"
+      },
+      {
+        "given": "Alisher",
+        "family": "Batmanov"
+      },
+      {
+        "given": "Mara",
+        "family": "Barschkett"
+      },
+      {
+        "given": "Barış Kaan",
+        "family": "Basdil"
+      },
+      {
+        "given": "Jaromír",
+        "family": "Baxa"
+      },
+      {
+        "given": "Sascha O.",
+        "family": "Becker"
+      },
+      {
+        "given": "Monica",
+        "family": "Beeder"
+      },
+      {
+        "given": "Louis-Philippe",
+        "family": "Beland"
+      },
+      {
+        "given": "Abdel-Hamid",
+        "family": "Bello"
+      },
+      {
+        "given": "Daniel Benenson",
+        "family": "Markovits"
+      },
+      {
+        "given": "Grant",
+        "family": "Benjamin"
+      },
+      {
+        "given": "Thomas",
+        "family": "Bergeron"
+      },
+      {
+        "given": "Moussa P.",
+        "family": "Blimpo"
+      },
+      {
+        "given": "Marco",
+        "family": "Binetti"
+      },
+      {
+        "given": "Carl",
+        "family": "Bonander"
+      },
+      {
+        "given": "Joseph",
+        "family": "Bonneau"
+      },
+      {
+        "given": "Endre",
+        "family": "Borbáth"
+      },
+      {
+        "given": "Nicolai",
+        "family": "Borgen"
+      },
+      {
+        "given": "Solveig Topstad",
+        "family": "Borgen"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Borowsky"
+      },
+      {
+        "given": "Elisa",
+        "family": "Brini"
+      },
+      {
+        "given": "Myriam",
+        "family": "Brown"
+      },
+      {
+        "given": "Martin",
+        "family": "Brun"
+      },
+      {
+        "given": "Stephan",
+        "family": "Bruns"
+      },
+      {
+        "given": "Nino",
+        "family": "Buliskeria"
+      },
+      {
+        "given": "Andrea",
+        "family": "Calef"
+      },
+      {
+        "given": "Alistair",
+        "family": "Cameron"
+      },
+      {
+        "given": "Pamela",
+        "family": "Campa"
+      },
+      {
+        "given": "Santiago",
+        "family": "Campos-Rodríguez"
+      },
+      {
+        "given": "Giulio Giacomo",
+        "family": "Cantone"
+      },
+      {
+        "given": "Fenella",
+        "family": "Carpena"
+      },
+      {
+        "given": "Perry Jess",
+        "family": "Carter"
+      },
+      {
+        "given": "Paul Castañeda",
+        "family": "Dower"
+      },
+      {
+        "given": "Ondrej",
+        "family": "Castek"
+      },
+      {
+        "given": "Jill",
+        "family": "Caviglia-Harris"
+      },
+      {
+        "given": "Gabriella Chauca",
+        "family": "Strand"
+      },
+      {
+        "given": "Shi",
+        "family": "Chen"
+      },
+      {
+        "given": "Sya In",
+        "family": "Chzhen"
+      },
+      {
+        "given": "Jong",
+        "family": "Chung"
+      },
+      {
+        "given": "Jason",
+        "family": "Collins"
+      },
+      {
+        "given": "Alexander",
+        "family": "Coppock"
+      },
+      {
+        "given": "Hugo",
+        "family": "Cordeau"
+      },
+      {
+        "given": "Ben",
+        "family": "Couillard"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Crechet"
+      },
+      {
+        "given": "Lorenzo",
+        "family": "Crippa"
+      },
+      {
+        "given": "Jing",
+        "family": "Cui"
+      },
+      {
+        "given": "Christian",
+        "family": "Czymara"
+      },
+      {
+        "given": "Haley",
+        "family": "Daarstad"
+      },
+      {
+        "given": "Danh Chi",
+        "family": "Dao"
+      },
+      {
+        "given": "Daniel",
+        "family": "Dao"
+      },
+      {
+        "given": "Marco David",
+        "family": "Schmandt"
+      },
+      {
+        "given": "Astrid",
+        "family": "de Linde"
+      },
+      {
+        "given": "Lucas",
+        "family": "De Melo"
+      },
+      {
+        "given": "Lachlan",
+        "family": "Deer"
+      },
+      {
+        "given": "Micole",
+        "family": "De Vera"
+      },
+      {
+        "given": "Velichka",
+        "family": "Dimitrova"
+      },
+      {
+        "given": "Jan Fabian",
+        "family": "Dollbaum"
+      },
+      {
+        "given": "Jan Matti",
+        "family": "Dollbaum"
+      },
+      {
+        "given": "Michael",
+        "family": "Donnelly"
+      },
+      {
+        "given": "Luu Duc Toan",
+        "family": "Huynh"
+      },
+      {
+        "given": "Tsvetomira",
+        "family": "Dumbalska"
+      },
+      {
+        "given": "Jamie",
+        "family": "Duncan"
+      },
+      {
+        "given": "Kiet Tuan",
+        "family": "Duong"
+      },
+      {
+        "given": "Thibaut",
+        "family": "Duprey"
+      },
+      {
+        "given": "Christoph",
+        "family": "Dworschak"
+      },
+      {
+        "given": "Sigmund",
+        "family": "Ellingsrud"
+      },
+      {
+        "given": "Ali",
+        "family": "Elminejad"
+      },
+      {
+        "given": "Yasmine",
+        "family": "Eissa"
+      },
+      {
+        "given": "Andrea",
+        "family": "Erhart"
+      },
+      {
+        "given": "Giulian",
+        "family": "Etingin-Frati"
+      },
+      {
+        "given": "Elaheh",
+        "family": "Fatemipour"
+      },
+      {
+        "given": "Alexa",
+        "family": "Federice"
+      },
+      {
+        "given": "Jan",
+        "family": "Feld"
+      },
+      {
+        "given": "Guidon",
+        "family": "Fenig"
+      },
+      {
+        "given": "Mojtaba",
+        "family": "Firouzjaeiangalougah"
+      },
+      {
+        "given": "Erlend",
+        "family": "Fleisje"
+      },
+      {
+        "given": "Alexandre",
+        "family": "Fortier-Chouinard"
+      },
+      {
+        "given": "Julia Francesca",
+        "family": "Engel"
+      },
+      {
+        "given": "Nadjim",
+        "family": "Fréchet"
+      },
+      {
+        "given": "Reid",
+        "family": "Fortier"
+      },
+      {
+        "given": "Tilman",
+        "family": "Fries"
+      },
+      {
+        "given": "Michael James",
+        "family": "Frith"
+      },
+      {
+        "given": "Thomas",
+        "family": "Galipeau"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Gallegos"
+      },
+      {
+        "given": "Areez",
+        "family": "Gangji"
+      },
+      {
+        "given": "Xiaoying",
+        "family": "Gao"
+      },
+      {
+        "given": "Cloé",
+        "family": "Garnache"
+      },
+      {
+        "given": "Attila",
+        "family": "Gáspár"
+      },
+      {
+        "given": "Evelina",
+        "family": "Gavrilova"
+      },
+      {
+        "given": "Arijit",
+        "family": "Ghosh"
+      },
+      {
+        "given": "Garreth",
+        "family": "Gibney"
+      },
+      {
+        "given": "Grant",
+        "family": "Gibson"
+      },
+      {
+        "given": "Geir",
+        "family": "Godager"
+      },
+      {
+        "given": "Leonard",
+        "family": "Goff"
+      },
+      {
+        "given": "Da",
+        "family": "Gong"
+      },
+      {
+        "given": "Javier",
+        "family": "González"
+      },
+      {
+        "given": "Jeremy D.",
+        "family": "Gretton"
+      },
+      {
+        "given": "Cristina",
+        "family": "Griffa"
+      },
+      {
+        "given": "Idaliya",
+        "family": "Grigoryeva"
+      },
+      {
+        "given": "Maja",
+        "family": "Grøtting"
+      },
+      {
+        "given": "Eric",
+        "family": "Guntermann"
+      },
+      {
+        "given": "Jiaqi",
+        "family": "Guo"
+      },
+      {
+        "given": "Alexi",
+        "family": "Gugushvili"
+      },
+      {
+        "given": "Hooman",
+        "family": "Habibnia"
+      },
+      {
+        "given": "Sonja",
+        "family": "Häffner"
+      },
+      {
+        "given": "Jonathan D.",
+        "family": "Hall"
+      },
+      {
+        "given": "Olle",
+        "family": "Hammar"
+      },
+      {
+        "given": "Amund Hanson",
+        "family": "Kordt"
+      },
+      {
+        "given": "Barry",
+        "family": "Hashimoto"
+      },
+      {
+        "given": "Jonathan S.",
+        "family": "Hartley"
+      },
+      {
+        "given": "Carina I.",
+        "family": "Hausladen"
+      },
+      {
+        "given": "Tomáš",
+        "family": "Havránek"
+      },
+      {
+        "given": "Harry",
+        "family": "He"
+      },
+      {
+        "given": "Matthew",
+        "family": "Hepplewhite"
+      },
+      {
+        "given": "Mario",
+        "family": "Herrera-Rodriguez"
+      },
+      {
+        "given": "Felix",
+        "family": "Heuer"
+      },
+      {
+        "given": "Anthony",
+        "family": "Heyes"
+      },
+      {
+        "given": "Anson T. Y.",
+        "family": "Ho"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Holmes"
+      },
+      {
+        "given": "Armando",
+        "family": "Holzknecht"
+      },
+      {
+        "given": "Yu-Hsiang Dexter",
+        "family": "Hsu"
+      },
+      {
+        "given": "Shiang-Hung",
+        "family": "Hu"
+      },
+      {
+        "given": "Yu-Shiuan",
+        "family": "Huang"
+      },
+      {
+        "given": "Mathias",
+        "family": "Huebener"
+      },
+      {
+        "given": "Christoph",
+        "family": "Huber"
+      },
+      {
+        "given": "Kim P.",
+        "family": "Huynh"
+      },
+      {
+        "given": "Zuzana",
+        "family": "Irsova"
+      },
+      {
+        "given": "Ozan",
+        "family": "Isler"
+      },
+      {
+        "given": "Niklas",
+        "family": "Jakobsson"
+      },
+      {
+        "given": "Raphaël",
+        "family": "Jananji"
+      },
+      {
+        "given": "Tharaka A.",
+        "family": "Jayalath"
+      },
+      {
+        "given": "Michael",
+        "family": "Jetter"
+      },
+      {
+        "given": "Jenny",
+        "family": "John"
+      },
+      {
+        "given": "Rachel Joy",
+        "family": "Forshaw"
+      },
+      {
+        "given": "Felipe",
+        "family": "Juan"
+      },
+      {
+        "given": "Valon",
+        "family": "Kadriu"
+      },
+      {
+        "given": "Sunny",
+        "family": "Karim"
+      },
+      {
+        "given": "Edmund",
+        "family": "Kelly"
+      },
+      {
+        "given": "Duy Khanh",
+        "family": "Hoang Dang"
+      },
+      {
+        "given": "Tazia",
+        "family": "Khushboo"
+      },
+      {
+        "given": "Jin",
+        "family": "Kim"
+      },
+      {
+        "given": "Gustav",
+        "family": "Kjellsson"
+      },
+      {
+        "given": "Anders",
+        "family": "Kjelsrud"
+      },
+      {
+        "given": "Andreas",
+        "family": "Kotsadam"
+      },
+      {
+        "given": "Jori",
+        "family": "Korpershoek"
+      },
+      {
+        "given": "Lewis",
+        "family": "Krashinsky"
+      },
+      {
+        "given": "Suranjana",
+        "family": "Kundu"
+      },
+      {
+        "given": "Alexander",
+        "family": "Kustov"
+      },
+      {
+        "given": "Nurlan",
+        "family": "Lalayev"
+      },
+      {
+        "given": "Audrée",
+        "family": "Langlois"
+      },
+      {
+        "given": "Jill",
+        "family": "Laufer"
+      },
+      {
+        "given": "Blake",
+        "family": "Lee-Whiting"
+      },
+      {
+        "given": "Andreas",
+        "family": "Leibing"
+      },
+      {
+        "given": "Gabriel",
+        "family": "Lenz"
+      },
+      {
+        "given": "Joel",
+        "family": "Levin"
+      },
+      {
+        "given": "Peng",
+        "family": "Li"
+      },
+      {
+        "given": "Tongzhe",
+        "family": "Li"
+      },
+      {
+        "given": "Yuchen",
+        "family": "Lin"
+      },
+      {
+        "given": "Ariel",
+        "family": "Listo"
+      },
+      {
+        "given": "Dan",
+        "family": "Liu"
+      },
+      {
+        "given": "Xuewen",
+        "family": "Lu"
+      },
+      {
+        "given": "Elvina",
+        "family": "Lukmanova"
+      },
+      {
+        "given": "Alex",
+        "family": "Luscombe"
+      },
+      {
+        "given": "Lester R.",
+        "family": "Lusher"
+      },
+      {
+        "given": "Ke",
+        "family": "Lyu"
+      },
+      {
+        "given": "Hai",
+        "family": "Ma"
+      },
+      {
+        "given": "Nicolas",
+        "family": "Mäder"
+      },
+      {
+        "given": "Clifton",
+        "family": "Makate"
+      },
+      {
+        "given": "Alice",
+        "family": "Malmberg"
+      },
+      {
+        "given": "Adit",
+        "family": "Maitra"
+      },
+      {
+        "given": "Marco",
+        "family": "Mandas"
+      },
+      {
+        "given": "Jan",
+        "family": "Marcus"
+      },
+      {
+        "given": "Shushanik",
+        "family": "Margaryan"
+      },
+      {
+        "given": "Lili",
+        "family": "Márk"
+      },
+      {
+        "given": "Andres",
+        "family": "Martignano"
+      },
+      {
+        "given": "Abigail",
+        "family": "Marsh"
+      },
+      {
+        "given": "Isabella",
+        "family": "Masetto"
+      },
+      {
+        "given": "Anthony",
+        "family": "McCanny"
+      },
+      {
+        "given": "Emma",
+        "family": "McManus"
+      },
+      {
+        "given": "Ryan",
+        "family": "McWay"
+      },
+      {
+        "given": "Lennard",
+        "family": "Metson"
+      },
+      {
+        "given": "Jonas Minet",
+        "family": "Kinge"
+      },
+      {
+        "given": "Sumit",
+        "family": "Mishra"
+      },
+      {
+        "given": "Myra",
+        "family": "Mohnen"
+      },
+      {
+        "given": "Jakob",
+        "family": "Moeller"
+      },
+      {
+        "given": "Rosalie",
+        "family": "Montambeault"
+      },
+      {
+        "given": "Sébastien",
+        "family": "Montpetit"
+      },
+      {
+        "given": "Louis-Philippe",
+        "family": "Morin"
+      },
+      {
+        "given": "Todd",
+        "family": "Morris"
+      },
+      {
+        "given": "Scott",
+        "family": "Moser"
+      },
+      {
+        "given": "Fabio Yoshio Suguri",
+        "family": "Motoki"
+      },
+      {
+        "given": "Lucija",
+        "family": "Muehlenbachs"
+      },
+      {
+        "given": "Andreea",
+        "family": "Musulan"
+      },
+      {
+        "given": "Marco",
+        "family": "Musumeci"
+      },
+      {
+        "given": "Munirul",
+        "family": "Nabin"
+      },
+      {
+        "given": "Karim",
+        "family": "Nchare"
+      },
+      {
+        "given": "Florian",
+        "family": "Neubauer"
+      },
+      {
+        "given": "Quan M. P.",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Tuan",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Viet",
+        "family": "Nguyen-Tien"
+      },
+      {
+        "given": "Ali",
+        "family": "Niazi"
+      },
+      {
+        "given": "Giorgi",
+        "family": "Nikolaishvili"
+      },
+      {
+        "given": "Ardyn",
+        "family": "Nordstrom"
+      },
+      {
+        "given": "Patrick",
+        "family": "Nüß"
+      },
+      {
+        "given": "Angela",
+        "family": "Odermatt"
+      },
+      {
+        "given": "Matt",
+        "family": "Olson"
+      },
+      {
+        "given": "Henning",
+        "family": "Øien"
+      },
+      {
+        "given": "Tim",
+        "family": "Ölkers"
+      },
+      {
+        "given": "Miquel",
+        "family": "Oliver i Vert"
+      },
+      {
+        "given": "Emre",
+        "family": "Oral"
+      },
+      {
+        "given": "Christian",
+        "family": "Oswald"
+      },
+      {
+        "given": "Ali",
+        "family": "Ousman"
+      },
+      {
+        "given": "Ömer",
+        "family": "Özak"
+      },
+      {
+        "given": "Shubham",
+        "family": "Pandey"
+      },
+      {
+        "given": "Alexandre",
+        "family": "Pavlov"
+      },
+      {
+        "given": "Martino",
+        "family": "Pelli"
+      },
+      {
+        "given": "Romeo",
+        "family": "Penheiro"
+      },
+      {
+        "given": "RyuGyung",
+        "family": "Park"
+      },
+      {
+        "given": "Eva Pérez",
+        "family": "Martel"
+      },
+      {
+        "given": "Tereza",
+        "family": "Petrovičová"
+      },
+      {
+        "given": "Linh",
+        "family": "Phan"
+      },
+      {
+        "given": "Alexa",
+        "family": "Prettyman"
+      },
+      {
+        "given": "Jakub",
+        "family": "Procházka"
+      },
+      {
+        "given": "Aqila",
+        "family": "Putri"
+      },
+      {
+        "given": "Julian",
+        "family": "Quandt"
+      },
+      {
+        "given": "Kangyu",
+        "family": "Qiu"
+      },
+      {
+        "given": "Loan Quynh",
+        "family": "Thi Nguyen"
+      },
+      {
+        "given": "Andaleeb",
+        "family": "Rahman"
+      },
+      {
+        "given": "Carson H.",
+        "family": "Rea"
+      },
+      {
+        "given": "Adam",
+        "family": "Reiremo"
+      },
+      {
+        "given": "Laëtitia",
+        "family": "Renée"
+      },
+      {
+        "given": "Joseph",
+        "family": "Richardson"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Rivers"
+      },
+      {
+        "given": "Bruno",
+        "family": "Rodrigues"
+      },
+      {
+        "given": "William",
+        "family": "Roelofs"
+      },
+      {
+        "given": "Tobias",
+        "family": "Roemer"
+      },
+      {
+        "given": "Ole",
+        "family": "Rogeberg"
+      },
+      {
+        "given": "Julian",
+        "family": "Rose"
+      },
+      {
+        "given": "Andrew",
+        "family": "Roskos-Ewoldsen"
+      },
+      {
+        "given": "Paul",
+        "family": "Rosmer"
+      },
+      {
+        "given": "Barbara",
+        "family": "Sabada"
+      },
+      {
+        "given": "Soodeh",
+        "family": "Saberian"
+      },
+      {
+        "given": "Nicolas",
+        "family": "Salamanca"
+      },
+      {
+        "given": "Georg",
+        "family": "Sator"
+      },
+      {
+        "given": "Daniel",
+        "family": "Scates"
+      },
+      {
+        "given": "Elmar",
+        "family": "Schlüter"
+      },
+      {
+        "given": "Cameron",
+        "family": "Sells"
+      },
+      {
+        "given": "Sharmi",
+        "family": "Sen"
+      },
+      {
+        "given": "Ritika",
+        "family": "Sethi"
+      },
+      {
+        "given": "Anna",
+        "family": "Shcherbiak"
+      },
+      {
+        "given": "Moyosore",
+        "family": "Sogaolu"
+      },
+      {
+        "given": "Matt",
+        "family": "Soosalu"
+      },
+      {
+        "given": "Erik Ø.",
+        "family": "Sørensen"
+      },
+      {
+        "given": "Manali",
+        "family": "Sovani"
+      },
+      {
+        "given": "Noah",
+        "family": "Spencer"
+      },
+      {
+        "given": "Stefan",
+        "family": "Staubli"
+      },
+      {
+        "given": "Renske",
+        "family": "Stans"
+      },
+      {
+        "given": "Anya",
+        "family": "Stewart"
+      },
+      {
+        "given": "Felix",
+        "family": "Stips"
+      },
+      {
+        "given": "Kieran",
+        "family": "Stockley"
+      },
+      {
+        "given": "Stephenson",
+        "family": "Strobel"
+      },
+      {
+        "given": "Ethan",
+        "family": "Struby"
+      },
+      {
+        "given": "John P.",
+        "family": "Tang"
+      },
+      {
+        "given": "Idil",
+        "family": "Tanrisever"
+      },
+      {
+        "given": "Thomas Tao",
+        "family": "Yang"
+      },
+      {
+        "given": "Ipek",
+        "family": "Tastan"
+      },
+      {
+        "given": "Dejan",
+        "family": "Tatić"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Tatlow"
+      },
+      {
+        "given": "Féraud Tchuisseu",
+        "family": "Seuyong"
+      },
+      {
+        "given": "Rémi",
+        "family": "Thériault"
+      },
+      {
+        "given": "Vincent",
+        "family": "Thivierge"
+      },
+      {
+        "given": "Wenjie",
+        "family": "Tian"
+      },
+      {
+        "given": "Filip-Mihai",
+        "family": "Toma"
+      },
+      {
+        "given": "Maddalena",
+        "family": "Totarelli"
+      },
+      {
+        "given": "Van-Anh",
+        "family": "Tran"
+      },
+      {
+        "given": "Hung",
+        "family": "Truong"
+      },
+      {
+        "given": "Nikita",
+        "family": "Tsoy"
+      },
+      {
+        "given": "Kerem",
+        "family": "Tuzcuoglu"
+      },
+      {
+        "given": "Diego",
+        "family": "Ubfal"
+      },
+      {
+        "given": "Laura",
+        "family": "Villalobos"
+      },
+      {
+        "given": "Julian",
+        "family": "Walterskirchen"
+      },
+      {
+        "given": "Joseph Tao-yi",
+        "family": "Wang"
+      },
+      {
+        "given": "Vasudha",
+        "family": "Wattal"
+      },
+      {
+        "given": "Matthew D.",
+        "family": "Webb"
+      },
+      {
+        "given": "Bryan S.",
+        "family": "Weber"
+      },
+      {
+        "given": "Reinhard",
+        "family": "Weisser"
+      },
+      {
+        "given": "Wei-Chien",
+        "family": "Weng"
+      },
+      {
+        "given": "Christian",
+        "family": "Westheide"
+      },
+      {
+        "given": "Kimberly",
+        "family": "White"
+      },
+      {
+        "given": "Jacob",
+        "family": "Winter"
+      },
+      {
+        "given": "Timo",
+        "family": "Wochner"
+      },
+      {
+        "given": "Matt",
+        "family": "Woerman"
+      },
+      {
+        "given": "Jared",
+        "family": "Wong"
+      },
+      {
+        "given": "Ritchie",
+        "family": "Woodard"
+      },
+      {
+        "given": "Marcin",
+        "family": "Wroński"
+      },
+      {
+        "given": "Myra",
+        "family": "Yazbeck"
+      },
+      {
+        "given": "Gustav Chung",
+        "family": "Yang"
+      },
+      {
+        "given": "Luther",
+        "family": "Yap"
+      },
+      {
+        "given": "Kareman",
+        "family": "Yassin"
+      },
+      {
+        "given": "Hao",
+        "family": "Ye"
+      },
+      {
+        "given": "Jin Young",
+        "family": "Yoon"
+      },
+      {
+        "given": "Chris",
+        "family": "Yurris"
+      },
+      {
+        "given": "Tahreen",
+        "family": "Zahra"
+      },
+      {
+        "given": "Mirela",
+        "family": "Zaneva"
+      },
+      {
+        "given": "Aline",
+        "family": "Zayat"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ziwei",
+        "family": "Zhao"
+      },
+      {
+        "given": "Yaolang",
+        "family": "Zhong"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Reproducibility and robustness of economics and political science research",
+    "container-title": "Nature",
+    "volume": "652",
+    "issue": "8108",
+    "page": "151-156",
+    "DOI": "10.1038/s41586-026-10251-x",
+    "id": "brodeur2026robustness"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Abel",
+        "family": "Brodeur"
+      },
+      {
+        "given": "David",
+        "family": "Valenta"
+      },
+      {
+        "given": "Alexandru",
+        "family": "Marcoci"
+      },
+      {
+        "given": "Juan P.",
+        "family": "Aparicio"
+      },
+      {
+        "given": "Derek",
+        "family": "Mikola"
+      },
+      {
+        "given": "Bruno",
+        "family": "Barbarioli"
+      },
+      {
+        "given": "Rohan",
+        "family": "Alexander"
+      },
+      {
+        "given": "Lachlan",
+        "family": "Deer"
+      },
+      {
+        "given": "Tom",
+        "family": "Stafford"
+      },
+      {
+        "given": "Lars",
+        "family": "Vilhuber"
+      },
+      {
+        "given": "Gunther",
+        "family": "Bensch"
+      },
+      {
+        "given": "Fabio",
+        "family": "Motoki"
+      },
+      {
+        "given": "Mohamed",
+        "family": "Abdelhady"
+      },
+      {
+        "given": "Yousra",
+        "family": "Abdelmoula"
+      },
+      {
+        "given": "Ghina Abdul",
+        "family": "Baki"
+      },
+      {
+        "given": "Tomás",
+        "family": "Aguirre"
+      },
+      {
+        "given": "Sriraj",
+        "family": "Aiyer"
+      },
+      {
+        "given": "Shumi",
+        "family": "Akhtar"
+      },
+      {
+        "given": "Farida",
+        "family": "Akhtar"
+      },
+      {
+        "given": "Melle R.",
+        "family": "Albada"
+      },
+      {
+        "given": "Micah",
+        "family": "Altman"
+      },
+      {
+        "given": "David",
+        "family": "Angenendt"
+      },
+      {
+        "given": "Zahra",
+        "family": "Arjmandi Lari"
+      },
+      {
+        "given": "Jorge Armando",
+        "family": "De León Tejada"
+      },
+      {
+        "given": "David Rodriguez",
+        "family": "Arana"
+      },
+      {
+        "given": "Igor",
+        "family": "Asanov"
+      },
+      {
+        "given": "Anastasiya-Mariya",
+        "family": "Noha"
+      },
+      {
+        "given": "Rebecca",
+        "family": "Ashong"
+      },
+      {
+        "given": "Tobias",
+        "family": "Auer"
+      },
+      {
+        "given": "Francisco J.",
+        "family": "Bahamonde-Birke"
+      },
+      {
+        "given": "Bradley J.",
+        "family": "Baker"
+      },
+      {
+        "given": "Söhnke M.",
+        "family": "Bartram"
+      },
+      {
+        "given": "Dongqi",
+        "family": "Bao"
+      },
+      {
+        "given": "Lucija",
+        "family": "Batinovic"
+      },
+      {
+        "given": "Tommaso",
+        "family": "Batistoni"
+      },
+      {
+        "given": "Monica",
+        "family": "Beeder"
+      },
+      {
+        "given": "Louis-Philippe",
+        "family": "Beland"
+      },
+      {
+        "given": "Carsten",
+        "family": "Gero Bienz"
+      },
+      {
+        "given": "Christ Billy",
+        "family": "Aryanto"
+      },
+      {
+        "given": "Cylcia",
+        "family": "Bolibaugh"
+      },
+      {
+        "given": "Carl",
+        "family": "Bonander"
+      },
+      {
+        "given": "Ramiro",
+        "family": "Bravo"
+      },
+      {
+        "given": "Egor",
+        "family": "Bronnikov"
+      },
+      {
+        "given": "Stephan",
+        "family": "Bruns"
+      },
+      {
+        "given": "Nino",
+        "family": "Buliskeria"
+      },
+      {
+        "given": "Sara",
+        "family": "Caicedo-Silva"
+      },
+      {
+        "given": "Andrea",
+        "family": "Calef"
+      },
+      {
+        "given": "Juan",
+        "family": "Sebastian Cano Arias"
+      },
+      {
+        "given": "Gustavo",
+        "family": "A. Castillo Alvarez"
+      },
+      {
+        "given": "Solomon",
+        "family": "Caulker"
+      },
+      {
+        "given": "Simonas",
+        "family": "Cepenas"
+      },
+      {
+        "given": "Arthur",
+        "family": "Chatton"
+      },
+      {
+        "given": "Zirou",
+        "family": "Chen"
+      },
+      {
+        "given": "Ngozi",
+        "family": "Chioma Ewurum"
+      },
+      {
+        "given": "Anda-Bianca",
+        "family": "Ciocîrlan"
+      },
+      {
+        "given": "Felix J.",
+        "family": "Clouth"
+      },
+      {
+        "given": "Jason",
+        "family": "Collins"
+      },
+      {
+        "given": "Nikolai",
+        "family": "Cook"
+      },
+      {
+        "given": "Cesar",
+        "family": "Cornejo"
+      },
+      {
+        "given": "João",
+        "family": "Craveiro"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Créchet"
+      },
+      {
+        "given": "Jing",
+        "family": "Cui"
+      },
+      {
+        "given": "Niveditha",
+        "family": "Chalil Vayalabron"
+      },
+      {
+        "given": "Christian",
+        "family": "Czymara"
+      },
+      {
+        "given": "Carlos Daniel",
+        "family": "Bermúdez Jaramillo"
+      },
+      {
+        "given": "Hannes",
+        "family": "Datta"
+      },
+      {
+        "given": "Lien",
+        "family": "Denoo"
+      },
+      {
+        "given": "Arshia",
+        "family": "Dhaliwal"
+      },
+      {
+        "given": "Nency",
+        "family": "Dhameja"
+      },
+      {
+        "given": "Elodie",
+        "family": "Djemai"
+      },
+      {
+        "given": "Erwan",
+        "family": "Dujeancourt"
+      },
+      {
+        "given": "Uǧurcan",
+        "family": "Dündar"
+      },
+      {
+        "given": "Thibaut",
+        "family": "Duprey"
+      },
+      {
+        "given": "Yasmine",
+        "family": "Eissa"
+      },
+      {
+        "given": "Youssef",
+        "family": "El Fassi"
+      },
+      {
+        "given": "Ismail",
+        "family": "El Fassi"
+      },
+      {
+        "given": "Keaton",
+        "family": "Ellis"
+      },
+      {
+        "given": "Ali",
+        "family": "Elminejad"
+      },
+      {
+        "given": "Mahmoud",
+        "family": "Elsherif"
+      },
+      {
+        "given": "Aysil",
+        "family": "Emirmahmutoglu"
+      },
+      {
+        "given": "Giulian",
+        "family": "Etingin-Frati"
+      },
+      {
+        "given": "Emeka",
+        "family": "Eze"
+      },
+      {
+        "given": "Jan Fabian",
+        "family": "Dollbaum"
+      },
+      {
+        "given": "Jan",
+        "family": "Feld"
+      },
+      {
+        "given": "Andres",
+        "family": "Felipe Rengifo Jaramillo"
+      },
+      {
+        "given": "Guidon",
+        "family": "Fenig"
+      },
+      {
+        "given": "Victoria",
+        "family": "Fernandes"
+      },
+      {
+        "given": "Lenka",
+        "family": "Fiala"
+      },
+      {
+        "given": "Lukas",
+        "family": "Fink"
+      },
+      {
+        "given": "Mojtaba",
+        "family": "Firouzjaeiangalougah"
+      },
+      {
+        "given": "Sara",
+        "family": "Fish"
+      },
+      {
+        "given": "Jack",
+        "family": "Fitzgerald"
+      },
+      {
+        "given": "Rachel",
+        "family": "Forshaw"
+      },
+      {
+        "given": "Alexandre",
+        "family": "Fortier-Chouinard"
+      },
+      {
+        "given": "Louis",
+        "family": "Fréget"
+      },
+      {
+        "given": "Joris",
+        "family": "Frese"
+      },
+      {
+        "given": "Jacopo",
+        "family": "Gabani"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Gallegos"
+      },
+      {
+        "given": "Max C.",
+        "family": "Gamill"
+      },
+      {
+        "given": "Attila",
+        "family": "Gáspár"
+      },
+      {
+        "given": "Romain",
+        "family": "Gauriot"
+      },
+      {
+        "given": "Evelina",
+        "family": "Gavrilova"
+      },
+      {
+        "given": "Diogo",
+        "family": "Geraldes"
+      },
+      {
+        "given": "Giulio Giacomo",
+        "family": "Cantone"
+      },
+      {
+        "given": "Grant",
+        "family": "Gibson"
+      },
+      {
+        "given": "Dirk",
+        "family": "Goldschmitt"
+      },
+      {
+        "given": "Amélie",
+        "family": "Gourdon-Kanhukamwe"
+      },
+      {
+        "given": "Andrea",
+        "family": "Gregor de Varda"
+      },
+      {
+        "given": "Idaliya",
+        "family": "Grigoryeva"
+      },
+      {
+        "given": "Alexi",
+        "family": "Gugushvili"
+      },
+      {
+        "given": "Aaron H. A.",
+        "family": "Fletcher"
+      },
+      {
+        "given": "Florian",
+        "family": "Habermann"
+      },
+      {
+        "given": "Márton",
+        "family": "Hablicsek"
+      },
+      {
+        "given": "Joanne",
+        "family": "Haddad"
+      },
+      {
+        "given": "Jonathan D.",
+        "family": "Hall"
+      },
+      {
+        "given": "Olle",
+        "family": "Hammar"
+      },
+      {
+        "given": "Malek",
+        "family": "Hassouneh"
+      },
+      {
+        "given": "Carina I.",
+        "family": "Hausladen"
+      },
+      {
+        "given": "Sophie C. F.",
+        "family": "Hendrikse"
+      },
+      {
+        "given": "Matthew",
+        "family": "Hepplewhite"
+      },
+      {
+        "given": "Anson T. Y.",
+        "family": "Ho"
+      },
+      {
+        "given": "Senan",
+        "family": "Hogan-Hennessy"
+      },
+      {
+        "given": "Elliot",
+        "family": "Howley"
+      },
+      {
+        "given": "Gaoyang",
+        "family": "Huang"
+      },
+      {
+        "given": "Héloïse",
+        "family": "Hulstaert"
+      },
+      {
+        "given": "Zlatomira G.",
+        "family": "Ilchovska"
+      },
+      {
+        "given": "Paola",
+        "family": "Jaimes Santamaria"
+      },
+      {
+        "given": "Niklas",
+        "family": "Jakobsson"
+      },
+      {
+        "given": "Joakim",
+        "family": "Jansson"
+      },
+      {
+        "given": "Ewa",
+        "family": "Jarosz"
+      },
+      {
+        "given": "Hossein",
+        "family": "Jebeli"
+      },
+      {
+        "given": "Yanchen",
+        "family": "Jiang"
+      },
+      {
+        "given": "Hiba",
+        "family": "Junaid"
+      },
+      {
+        "given": "Rohan",
+        "family": "Kalluraya"
+      },
+      {
+        "given": "Sunny",
+        "family": "Karim"
+      },
+      {
+        "given": "Edmund",
+        "family": "Kelly"
+      },
+      {
+        "given": "Eva",
+        "family": "Kimel"
+      },
+      {
+        "given": "Sorravich",
+        "family": "Kingsuwankul"
+      },
+      {
+        "given": "Valentin",
+        "family": "Klotzbücher"
+      },
+      {
+        "given": "Daniel",
+        "family": "Krähmer"
+      },
+      {
+        "given": "Pijus",
+        "family": "Krūminas"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Kruus"
+      },
+      {
+        "given": "Essi",
+        "family": "Kujansuu"
+      },
+      {
+        "given": "Christoph F.",
+        "family": "Kurz"
+      },
+      {
+        "given": "Stephan",
+        "family": "Küster"
+      },
+      {
+        "given": "Blake",
+        "family": "Lee-Whiting"
+      },
+      {
+        "given": "Felix",
+        "family": "Lewandowski"
+      },
+      {
+        "given": "Tongzhe",
+        "family": "Li"
+      },
+      {
+        "given": "Ruoxi",
+        "family": "Li"
+      },
+      {
+        "given": "Dan",
+        "family": "Liu"
+      },
+      {
+        "given": "Jiacheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Helix",
+        "family": "Lo"
+      },
+      {
+        "given": "Katharina",
+        "family": "Loter"
+      },
+      {
+        "given": "Felipe",
+        "family": "Macedo Dias"
+      },
+      {
+        "given": "Christopher R.",
+        "family": "Madan"
+      },
+      {
+        "given": "Nicolas",
+        "family": "Mäder"
+      },
+      {
+        "given": "Marco",
+        "family": "Mandas"
+      },
+      {
+        "given": "Cesar",
+        "family": "Mantilla"
+      },
+      {
+        "given": "Jan",
+        "family": "Marcus"
+      },
+      {
+        "given": "Diego",
+        "family": "Marino Fages"
+      },
+      {
+        "given": "Xavier",
+        "family": "Martin"
+      },
+      {
+        "given": "Ryan",
+        "family": "McWay"
+      },
+      {
+        "given": "Daniel",
+        "family": "Medina-Gaspar"
+      },
+      {
+        "given": "Sisi",
+        "family": "Meng"
+      },
+      {
+        "given": "Lingyu",
+        "family": "Meng"
+      },
+      {
+        "given": "Simon",
+        "family": "Merz"
+      },
+      {
+        "given": "Alex P.",
+        "family": "Miller"
+      },
+      {
+        "given": "Thibault",
+        "family": "Mirabel"
+      },
+      {
+        "given": "Dibya Deepta",
+        "family": "Mishra"
+      },
+      {
+        "given": "Sumit",
+        "family": "Mishra"
+      },
+      {
+        "given": "Belay W.",
+        "family": "Moges"
+      },
+      {
+        "given": "Morteza",
+        "family": "Mohandes Mojarrad"
+      },
+      {
+        "given": "Myra",
+        "family": "Mohnen"
+      },
+      {
+        "given": "Louis-Philippe",
+        "family": "Morin"
+      },
+      {
+        "given": "Lucija",
+        "family": "Muehlenbachs"
+      },
+      {
+        "given": "Gastón",
+        "family": "Mullin"
+      },
+      {
+        "given": "Andreea",
+        "family": "Musulan"
+      },
+      {
+        "given": "Sara",
+        "family": "Muzzì"
+      },
+      {
+        "given": "James A. C.",
+        "family": "Myers"
+      },
+      {
+        "given": "Florian",
+        "family": "Neubauer"
+      },
+      {
+        "given": "Tuan",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Ali",
+        "family": "Niazi"
+      },
+      {
+        "given": "Ardyn",
+        "family": "Nordstrom"
+      },
+      {
+        "given": "Bartłomiej",
+        "family": "Nowak"
+      },
+      {
+        "given": "Daneal",
+        "family": "O’Habib"
+      },
+      {
+        "given": "Tim",
+        "family": "Ölkers"
+      },
+      {
+        "given": "Justin",
+        "family": "Ong"
+      },
+      {
+        "given": "Valeria",
+        "family": "Orozco Castiblanco"
+      },
+      {
+        "given": "Ömer",
+        "family": "Özak"
+      },
+      {
+        "given": "Ali I.",
+        "family": "Ozkes"
+      },
+      {
+        "given": "Mikael",
+        "family": "Paaso"
+      },
+      {
+        "given": "Shubham",
+        "family": "Pandey"
+      },
+      {
+        "given": "Varvara",
+        "family": "Papazoglou"
+      },
+      {
+        "given": "Romeo",
+        "family": "Penheiro"
+      },
+      {
+        "given": "Linh",
+        "family": "Pham"
+      },
+      {
+        "given": "Ulrike",
+        "family": "Phieler"
+      },
+      {
+        "given": "Peter",
+        "family": "Pütz"
+      },
+      {
+        "given": "Quan",
+        "family": "Qi"
+      },
+      {
+        "given": "Jingyi",
+        "family": "Qiu"
+      },
+      {
+        "given": "Manuel T.",
+        "family": "Rein"
+      },
+      {
+        "given": "David A.",
+        "family": "Reinstein"
+      },
+      {
+        "given": "Juuso",
+        "family": "Repo"
+      },
+      {
+        "given": "Nicolas",
+        "family": "Rudolf"
+      },
+      {
+        "given": "Shree",
+        "family": "Saha"
+      },
+      {
+        "given": "Orkun",
+        "family": "Saka"
+      },
+      {
+        "given": "Chiara",
+        "family": "Saponaro"
+      },
+      {
+        "given": "Georg",
+        "family": "Sator"
+      },
+      {
+        "given": "Martijn",
+        "family": "Schoenmakers"
+      },
+      {
+        "given": "Raffaello",
+        "family": "Seri"
+      },
+      {
+        "given": "Meet",
+        "family": "Shah"
+      },
+      {
+        "given": "Paul",
+        "family": "Sibille"
+      },
+      {
+        "given": "Christoph",
+        "family": "Siemroth"
+      },
+      {
+        "given": "Vladimir",
+        "family": "Skavysh"
+      },
+      {
+        "given": "Ben",
+        "family": "Slater"
+      },
+      {
+        "given": "Wenting",
+        "family": "Song"
+      },
+      {
+        "given": "Stefan",
+        "family": "Staubli"
+      },
+      {
+        "given": "Tobias",
+        "family": "Steindl"
+      },
+      {
+        "given": "Nomwendé Steven",
+        "family": "Waongo"
+      },
+      {
+        "given": "Paul",
+        "family": "Stott"
+      },
+      {
+        "given": "Stephenson",
+        "family": "Strobel"
+      },
+      {
+        "given": "Roshini",
+        "family": "Sudhaharan"
+      },
+      {
+        "given": "Pu",
+        "family": "Sun"
+      },
+      {
+        "given": "Scott D.",
+        "family": "Swain"
+      },
+      {
+        "given": "Oleksandr",
+        "family": "Talavera"
+      },
+      {
+        "given": "Hanz M.",
+        "family": "Tantiangco"
+      },
+      {
+        "given": "Georgy",
+        "family": "Tarasenko"
+      },
+      {
+        "given": "Boyd",
+        "family": "Tarlinton"
+      },
+      {
+        "given": "Mariam",
+        "family": "Tarraf"
+      },
+      {
+        "given": "Ken",
+        "family": "Teoh"
+      },
+      {
+        "given": "Rémi",
+        "family": "Thériault"
+      },
+      {
+        "given": "Bethan",
+        "family": "Thompson"
+      },
+      {
+        "given": "Tonghui",
+        "family": "Tian"
+      },
+      {
+        "given": "Wenjie",
+        "family": "Tian"
+      },
+      {
+        "given": "Emmanuel",
+        "family": "Tolani"
+      },
+      {
+        "given": "Nicolai",
+        "family": "Borgen"
+      },
+      {
+        "given": "Solveig",
+        "family": "Topstad Borgen"
+      },
+      {
+        "given": "Javier",
+        "family": "Torralba"
+      },
+      {
+        "given": "Carolina",
+        "family": "Velez-Ospina"
+      },
+      {
+        "given": "Man Wai",
+        "family": "Mak"
+      },
+      {
+        "given": "Lukas",
+        "family": "Wallrich"
+      },
+      {
+        "given": "Zeyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Leah",
+        "family": "Ward"
+      },
+      {
+        "given": "Matthew D.",
+        "family": "Webb"
+      },
+      {
+        "given": "Duncan",
+        "family": "Webb"
+      },
+      {
+        "given": "Bryan S.",
+        "family": "Weber"
+      },
+      {
+        "given": "Christoph",
+        "family": "Weber"
+      },
+      {
+        "given": "Wei-Chien",
+        "family": "Weng"
+      },
+      {
+        "given": "Christian",
+        "family": "Westheide"
+      },
+      {
+        "given": "Tom",
+        "family": "Wilkinson"
+      },
+      {
+        "given": "Kwong-Yu",
+        "family": "Wong"
+      },
+      {
+        "given": "Marcin",
+        "family": "Wroński"
+      },
+      {
+        "given": "Zhuangchen",
+        "family": "Wu"
+      },
+      {
+        "given": "Qixia",
+        "family": "Wu"
+      },
+      {
+        "given": "Victor Y.",
+        "family": "Wu"
+      },
+      {
+        "given": "Bohan",
+        "family": "Xiao"
+      },
+      {
+        "given": "Feihong",
+        "family": "Xu"
+      },
+      {
+        "given": "Cong",
+        "family": "Xu"
+      },
+      {
+        "given": "Pranav",
+        "family": "Yadav"
+      },
+      {
+        "given": "Yu",
+        "family": "Yang Chou"
+      },
+      {
+        "given": "Luther",
+        "family": "Yap"
+      },
+      {
+        "given": "Myra",
+        "family": "Yazbeck"
+      },
+      {
+        "given": "Bo",
+        "family": "Yao"
+      },
+      {
+        "given": "Zuzanna",
+        "family": "Zagrodzka"
+      },
+      {
+        "given": "Tahreen",
+        "family": "Zahra"
+      },
+      {
+        "given": "Mirela",
+        "family": "Zaneva"
+      },
+      {
+        "given": "Xiaomeng",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ziwei",
+        "family": "Zhao"
+      },
+      {
+        "given": "Han",
+        "family": "Zhong"
+      },
+      {
+        "given": "Aras",
+        "family": "Zirgulis"
+      },
+      {
+        "given": "Jiacheng",
+        "family": "Zou"
+      },
+      {
+        "given": "Floris",
+        "family": "Zoutman"
+      },
+      {
+        "given": "Christelle",
+        "family": "Zozoungbo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science",
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "volume": "123",
+    "issue": "22",
+    "page": "e2524747123",
+    "DOI": "10.1073/pnas.2524747123",
+    "id": "brodeur2026teams"
+  },
+  {
+    "id": "burchard2017",
+    "type": "book",
+    "title": "High performance habits: How extraordinary people become that way",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "publisher": "Hay House",
+    "author": [
+      {
+        "family": "Burchard",
+        "given": "Brendon"
+      }
+    ]
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Collier",
+        "given": "Peter J."
+      },
+      {
+        "family": "Morgan",
+        "given": "David L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "title": "“Is that paper really due today?” Differences in first-generation and traditional college students’ understandings of faculty expectations",
+    "container-title": "Higher Education",
+    "volume": "55",
+    "issue": "4",
+    "page": "425-446",
+    "URL": "https://eric.ed.gov/?id=EJ787423",
+    "id": "collier2008"
+  },
+  {
+    "type": "report",
+    "author": [
+      {
+        "family": "Cook",
+        "given": "Nikolai"
+      },
+      {
+        "family": "Mikola",
+        "given": "Derek"
+      },
+      {
+        "family": "Aparicio",
+        "given": "Juan P."
+      },
+      {
+        "family": "Fiala",
+        "given": "Lenka"
+      },
+      {
+        "family": "Baki",
+        "given": "Ghina Abdul"
+      },
+      {
+        "family": "Brodeur",
+        "given": "Abel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "Reproducibility, robustness, and randomization: Evidence from 274 social science articles",
+    "genre": "I4R Discussion Paper",
+    "number": "364",
+    "publisher": "Institute for Replication",
+    "URL": "https://ideas.repec.org/p/zbw/i4rdps/364.html",
+    "id": "cook2026"
+  },
+  {
+    "id": "covey1989",
+    "type": "book",
+    "title": "The 7 habits of highly effective people: Powerful lessons in personal change",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "publisher": "Simon & Schuster",
+    "author": [
+      {
+        "family": "Covey",
+        "given": "Stephen R."
+      }
+    ]
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "James C.",
+        "family": "Cox"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "title": "How to identify trust and reciprocity",
+    "container-title": "Games and Economic Behavior",
+    "volume": "46",
+    "issue": "2",
+    "page": "260-281",
+    "DOI": "10.1016/S0899-8256(03)00119-2",
+    "id": "cox2004"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Oliver Scott",
+        "family": "Curry"
+      },
+      {
+        "given": "Lee A.",
+        "family": "Rowland"
+      },
+      {
+        "given": "Caspar J.",
+        "family": "Van Lissa"
+      },
+      {
+        "given": "Sally",
+        "family": "Zlotowitz"
+      },
+      {
+        "given": "John",
+        "family": "McAlaney"
+      },
+      {
+        "given": "Harvey",
+        "family": "Whitehouse"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Happy to help? A systematic review and meta-analysis of the effects of performing acts of kindness on the well-being of the actor",
+    "container-title": "Journal of Experimental Social Psychology",
+    "volume": "76",
+    "page": "320-329",
+    "DOI": "10.1016/j.jesp.2018.02.014",
+    "id": "curry2018"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "John M.",
+        "family": "Darley"
+      },
+      {
+        "given": "C. Daniel",
+        "family": "Batson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1973
+        ]
+      ]
+    },
+    "title": "\"From Jerusalem to Jericho\": A study of situational and dispositional variables in helping behavior",
+    "container-title": "Journal of Personality and Social Psychology",
+    "volume": "27",
+    "issue": "1",
+    "page": "100-108",
+    "DOI": "10.1037/h0034449",
+    "id": "darley1973"
+  },
+  {
+    "id": "darley2004",
+    "type": "book",
+    "title": "The compleat academic: A career guide",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "publisher": "American Psychological Association",
+    "editor": [
+      {
+        "family": "Darley",
+        "given": "John M."
+      },
+      {
+        "family": "Zanna",
+        "given": "Mark P."
+      },
+      {
+        "family": "Roediger",
+        "given": "Henry L.",
+        "suffix": "III"
+      }
+    ],
+    "edition": "2"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Mark H.",
+        "family": "Davis"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1983
+        ]
+      ]
+    },
+    "title": "Measuring individual differences in empathy: Evidence for a multidimensional approach",
+    "container-title": "Journal of Personality and Social Psychology",
+    "volume": "44",
+    "issue": "1",
+    "page": "113-126",
+    "DOI": "10.1037/0022-3514.44.1.113",
+    "id": "davis1983"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "John",
+        "family": "Dunlosky"
+      },
+      {
+        "given": "Katherine A.",
+        "family": "Rawson"
+      },
+      {
+        "given": "Elizabeth J.",
+        "family": "Marsh"
+      },
+      {
+        "given": "Mitchell J.",
+        "family": "Nathan"
+      },
+      {
+        "given": "Daniel T.",
+        "family": "Willingham"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "title": "Improving students’ learning with effective learning techniques: Promising directions from cognitive and educational psychology",
+    "container-title": "Psychological Science in the Public Interest",
+    "volume": "14",
+    "issue": "1",
+    "page": "4-58",
+    "DOI": "10.1177/1529100612453266",
+    "id": "dunlosky2013"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Erlandsson",
+        "given": "Arvid"
+      },
+      {
+        "family": "Dickert",
+        "given": "Stephan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "A typology of psychological mechanisms underlying prosocial decisions",
+    "container-title": "Nonprofit and Voluntary Sector Quarterly",
+    "volume": "54",
+    "issue": "4",
+    "page": "912-957",
+    "DOI": "10.1177/08997640241280983",
+    "id": "erlandsson2025"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Tal",
+        "family": "Eyal"
+      },
+      {
+        "given": "Mary",
+        "family": "Steffel"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Epley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Perspective mistaking: Accurately understanding the mind of another requires getting perspective, not taking perspective",
+    "container-title": "Journal of Personality and Social Psychology",
+    "volume": "114",
+    "issue": "4",
+    "page": "547-571",
+    "DOI": "10.1037/pspa0000115",
+    "id": "eyal2018"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Fischer"
+      },
+      {
+        "given": "Joachim I.",
+        "family": "Krueger"
+      },
+      {
+        "given": "Tobias",
+        "family": "Greitemeyer"
+      },
+      {
+        "given": "Claudia",
+        "family": "Vogrincic"
+      },
+      {
+        "given": "Andreas",
+        "family": "Kastenmüller"
+      },
+      {
+        "given": "Dieter",
+        "family": "Frey"
+      },
+      {
+        "given": "Moritz",
+        "family": "Heene"
+      },
+      {
+        "given": "Magdalena",
+        "family": "Wicher"
+      },
+      {
+        "given": "Martina",
+        "family": "Kainbacher"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "title": "The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies",
+    "container-title": "Psychological Bulletin",
+    "volume": "137",
+    "issue": "4",
+    "page": "517-537",
+    "DOI": "10.1037/a0023304",
+    "id": "fischer2011"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Barbara L.",
+        "family": "Fredrickson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "title": "The broaden–and–build theory of positive emotions",
+    "container-title": "Philosophical Transactions of the Royal Society of London. Series B: Biological Sciences",
+    "volume": "359",
+    "issue": "1449",
+    "page": "1367-1377",
+    "DOI": "10.1098/rstb.2004.1512",
+    "id": "fredrickson2004"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Matteo M.",
+        "family": "Galizzi"
+      },
+      {
+        "given": "Daniel",
+        "family": "Navarro-Martinez"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "title": "On the external validity of social preference games: A systematic lab-field study",
+    "container-title": "Management Science",
+    "volume": "65",
+    "issue": "3",
+    "page": "976-1002",
+    "DOI": "10.1287/mnsc.2017.2908",
+    "id": "galizzi2019"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Jennifer L.",
+        "family": "Goetz"
+      },
+      {
+        "given": "Dacher",
+        "family": "Keltner"
+      },
+      {
+        "given": "Emiliana",
+        "family": "Simon-Thomas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "title": "Compassion: An evolutionary analysis and empirical review",
+    "container-title": "Psychological Bulletin",
+    "volume": "136",
+    "issue": "3",
+    "page": "351-374",
+    "DOI": "10.1037/a0018807",
+    "id": "goetz2010"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Wilhelm",
+        "family": "Hofmann"
+      },
+      {
+        "given": "Daniel C.",
+        "family": "Wisneski"
+      },
+      {
+        "given": "Mark J.",
+        "family": "Brandt"
+      },
+      {
+        "given": "Linda J.",
+        "family": "Skitka"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "title": "Morality in everyday life",
+    "container-title": "Science",
+    "volume": "345",
+    "issue": "6202",
+    "page": "1340-1343",
+    "DOI": "10.1126/science.1251560",
+    "id": "hofmann2014"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Bryant P. H.",
+        "family": "Hui"
+      },
+      {
+        "given": "Jacky C. K.",
+        "family": "Ng"
+      },
+      {
+        "given": "Erica",
+        "family": "Berzaghi"
+      },
+      {
+        "given": "Lauren A.",
+        "family": "Cunningham-Amos"
+      },
+      {
+        "given": "Aleksandr",
+        "family": "Kogan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title": "Rewards of kindness? A meta-analysis of the link between prosociality and well-being",
+    "container-title": "Psychological Bulletin",
+    "volume": "146",
+    "issue": "12",
+    "page": "1084-1116",
+    "DOI": "10.1037/bul0000298",
+    "id": "hui2020"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Alice M.",
+        "family": "Isen"
+      },
+      {
+        "given": "Paula F.",
+        "family": "Levin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1972
+        ]
+      ]
+    },
+    "title": "Effect of feeling good on helping: Cookies and kindness",
+    "container-title": "Journal of Personality and Social Psychology",
+    "volume": "21",
+    "issue": "3",
+    "page": "384-388",
+    "DOI": "10.1037/h0032317",
+    "id": "isen1972"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Anthony Abraham",
+        "family": "Jack"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "title": "(No) harm in asking: Class, acquired cultural capital, and academic engagement at an elite university",
+    "container-title": "Sociology of Education",
+    "volume": "89",
+    "issue": "1",
+    "page": "1-19",
+    "DOI": "10.1177/0038040715614913",
+    "id": "jack2016"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Dacher",
+        "family": "Keltner"
+      },
+      {
+        "given": "Aleksandr",
+        "family": "Kogan"
+      },
+      {
+        "given": "Paul K.",
+        "family": "Piff"
+      },
+      {
+        "given": "Sarina R.",
+        "family": "Saturn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "title": "The sociocultural appraisals, values, and emotions (SAVE) framework of prosociality: Core processes from gene to meme",
+    "container-title": "Annual Review of Psychology",
+    "volume": "65",
+    "issue": "1",
+    "page": "425-460",
+    "DOI": "10.1146/annurev-psych-010213-115054",
+    "id": "keltner2014"
+  },
+  {
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "King",
+        "given": "Gary"
+      },
+      {
+        "family": "Worthington",
+        "given": "Steven"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "AI article reviews dominate human peer reviews at their best: Evidence and policy choices",
+    "URL": "https://gking.harvard.edu/peerless/",
+    "id": "king2026"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Ute",
+        "family": "Kreplin"
+      },
+      {
+        "given": "Miguel",
+        "family": "Farias"
+      },
+      {
+        "given": "Inti A.",
+        "family": "Brazil"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "The limited prosocial effects of meditation: A systematic review and meta-analysis",
+    "container-title": "Scientific Reports",
+    "volume": "8",
+    "issue": "1",
+    "page": "2403",
+    "DOI": "10.1038/s41598-018-20299-z",
+    "id": "kreplin2018"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "R. Eric",
+        "family": "Landrum"
+      },
+      {
+        "given": "Rob",
+        "family": "Turrisi"
+      },
+      {
+        "given": "Jessica M.",
+        "family": "Brandel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "title": "College students' study time: Course level, time of semester, and grade earned",
+    "container-title": "Psychological Reports",
+    "volume": "98",
+    "issue": "3",
+    "page": "675-682",
+    "DOI": "10.2466/pr0.98.3.675-682",
+    "id": "landrum2006"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Itamar",
+        "family": "Lerner"
+      },
+      {
+        "given": "Shlomo",
+        "family": "Bentin"
+      },
+      {
+        "given": "Oren",
+        "family": "Shriki"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "title": "Spreading activation in an attractor network with latching dynamics: Automatic semantic priming revisited",
+    "container-title": "Cognitive Science",
+    "volume": "36",
+    "issue": "8",
+    "page": "1339-1382",
+    "DOI": "10.1111/cogs.12007",
+    "id": "lerner2012"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Mark",
+        "family": "Levine"
+      },
+      {
+        "given": "Amy",
+        "family": "Prosser"
+      },
+      {
+        "given": "David",
+        "family": "Evans"
+      },
+      {
+        "given": "Stephen",
+        "family": "Reicher"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "title": "Identity and emergency intervention: How social group membership and inclusiveness of group boundaries shape helping behavior",
+    "container-title": "Personality and Social Psychology Bulletin",
+    "volume": "31",
+    "issue": "4",
+    "page": "443-453",
+    "DOI": "10.1177/0146167204271651",
+    "id": "levine2005"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Murphy",
+        "given": "Ryan O."
+      },
+      {
+        "family": "Ackermann",
+        "given": "Kurt A."
+      },
+      {
+        "family": "Handgraaf",
+        "given": "Michel J. J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "title": "Measuring social value orientation",
+    "container-title": "Judgment and Decision Making",
+    "volume": "6",
+    "issue": "8",
+    "page": "771-781",
+    "URL": "https://ryanomurphy.com/resources/Murphy-Ackermann-Handgraaf-2011.pdf",
+    "id": "murphy2011"
+  },
+  {
+    "type": "chapter",
+    "author": [
+      {
+        "family": "Narvaez",
+        "given": "Darcia"
+      },
+      {
+        "family": "Lapsley",
+        "given": "Daniel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "title": "The psychological foundations of everyday morality and moral expertise",
+    "container-title": "Character psychology and character education",
+    "page": "140-165",
+    "publisher": "University of Notre Dame Press",
+    "editor": [
+      {
+        "family": "Lapsley",
+        "given": "Daniel"
+      },
+      {
+        "family": "Power",
+        "given": "F. Clark"
+      }
+    ],
+    "URL": "https://maplab.nd.edu/assets/224606/narvaez_lapsley_psychological_foundations_of_everyday_morality_and_moral_expertise.pdf",
+    "id": "narvaez2005"
+  },
+  {
+    "type": "book",
+    "author": [
+      {
+        "family": "Newport",
+        "given": "Cal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "title": "So good they can’t ignore you: Why skills trump passion in the quest for work you love",
+    "publisher": "Grand Central Publishing",
+    "id": "newport2012"
+  },
+  {
+    "type": "book",
+    "author": [
+      {
+        "family": "Newport",
+        "given": "Cal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "title": "Deep work: Rules for focused success in a distracted world",
+    "publisher": "Grand Central Publishing",
+    "id": "newport2016"
+  },
+  {
+    "type": "book",
+    "author": [
+      {
+        "family": "Newport",
+        "given": "Cal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "title": "A world without email: Reimagining work in an age of communication overload",
+    "publisher": "Portfolio",
+    "id": "newport2021"
+  },
+  {
+    "type": "book",
+    "author": [
+      {
+        "family": "Newport",
+        "given": "Cal"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Slow productivity: The lost art of accomplishment without burnout",
+    "publisher": "Portfolio",
+    "id": "newport2024"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Martin A.",
+        "family": "Nowak"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "title": "Five rules for the evolution of cooperation",
+    "container-title": "Science",
+    "volume": "314",
+    "issue": "5805",
+    "page": "1560-1563",
+    "DOI": "10.1126/science.1133755",
+    "id": "nowak2006"
+  },
+  {
+    "type": "report",
+    "author": [
+      {
+        "literal": "OECD"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Fixing frictions: ‘sludge audits’ around the world: How governments are using behavioural science to reduce psychological burdens in public services",
+    "container-title": "OECD Public Governance Policy Papers",
+    "DOI": "10.1787/5e9bb35c-en",
+    "publisher": "OECD Publishing",
+    "id": "oecd2024"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Stefan",
+        "family": "Pfattheicher"
+      },
+      {
+        "given": "Yngwie Asbjørn",
+        "family": "Nielsen"
+      },
+      {
+        "given": "Isabel",
+        "family": "Thielmann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "title": "Prosocial behavior and altruism: A review of concepts and definitions",
+    "container-title": "Current Opinion in Psychology",
+    "volume": "44",
+    "page": "124-129",
+    "DOI": "10.1016/j.copsyc.2021.08.021",
+    "id": "pfattheicher2022"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Natalie",
+        "family": "Popov"
+      },
+      {
+        "given": "Isabel",
+        "family": "Thielmann"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "The core tendencies underlying prosocial behavior: Testing a person–situation framework",
+    "container-title": "Journal of Personality",
+    "volume": "93",
+    "issue": "3",
+    "page": "633-652",
+    "DOI": "10.1111/jopy.12957",
+    "id": "popov2025"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Keith",
+        "family": "Rayner"
+      },
+      {
+        "given": "Elizabeth R.",
+        "family": "Schotter"
+      },
+      {
+        "given": "Michael E. J.",
+        "family": "Masson"
+      },
+      {
+        "given": "Mary C.",
+        "family": "Potter"
+      },
+      {
+        "given": "Rebecca",
+        "family": "Treiman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "title": "So much to read, so little time: How do we read, and can speed reading help?",
+    "container-title": "Psychological Science in the Public Interest",
+    "volume": "17",
+    "issue": "1",
+    "page": "4-34",
+    "DOI": "10.1177/1529100615623267",
+    "id": "rayner2016"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Richard M.",
+        "family": "Ryan"
+      },
+      {
+        "given": "Edward L.",
+        "family": "Deci"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title": "Intrinsic and extrinsic motivation from a self-determination theory perspective: Definitions, theory, practices, and future directions",
+    "container-title": "Contemporary Educational Psychology",
+    "volume": "61",
+    "page": "101860",
+    "DOI": "10.1016/j.cedpsych.2020.101860",
+    "id": "ryan2020"
+  },
+  {
+    "type": "chapter",
+    "author": [
+      {
+        "given": "Shalom H.",
+        "family": "Schwartz"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1977
+        ]
+      ]
+    },
+    "title": "Normative influences on altruism",
+    "container-title": "Advances in Experimental Social Psychology",
+    "page": "221-279",
+    "DOI": "10.1016/S0065-2601(08)60358-5",
+    "volume": "10",
+    "publisher": "Academic Press",
+    "editor": [
+      {
+        "family": "Berkowitz",
+        "given": "Leonard"
+      }
+    ],
+    "id": "schwartz1977"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Paschal",
+        "family": "Sheeran"
+      },
+      {
+        "given": "Olivia",
+        "family": "Listrom"
+      },
+      {
+        "given": "Peter M.",
+        "family": "Gollwitzer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests",
+    "container-title": "European Review of Social Psychology",
+    "volume": "36",
+    "issue": "1",
+    "page": "162-194",
+    "DOI": "10.1080/10463283.2024.2334563",
+    "id": "sheeran2025"
+  },
+  {
+    "id": "silvia2007",
+    "type": "book",
+    "title": "How to write a lot: A practical guide to productive academic writing",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "publisher": "American Psychological Association",
+    "author": [
+      {
+        "family": "Silvia",
+        "given": "Paul J."
+      }
+    ]
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Tania",
+        "family": "Singer"
+      },
+      {
+        "given": "Olga M.",
+        "family": "Klimecki"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "title": "Empathy and compassion",
+    "container-title": "Current Biology",
+    "volume": "24",
+    "issue": "18",
+    "page": "R875-R878",
+    "DOI": "10.1016/j.cub.2014.06.054",
+    "id": "singer2014"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Stinebrickner",
+        "given": "Ralph"
+      },
+      {
+        "family": "Stinebrickner",
+        "given": "Todd R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "title": "The causal effect of studying on academic performance",
+    "container-title": "The B.E. Journal of Economic Analysis & Policy",
+    "volume": "8",
+    "issue": "1",
+    "DOI": "10.2202/1935-1682.1868",
+    "id": "stinebrickner2008"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Maria",
+        "family": "Theobald"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "Study longer or study effectively? Better study strategies can compensate for less study time and predict goal achievement and lower negative affect",
+    "container-title": "British Journal of Educational Psychology",
+    "volume": "95",
+    "issue": "2",
+    "page": "405-420",
+    "DOI": "10.1111/bjep.12725",
+    "id": "theobald2025"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Rémi",
+        "family": "Thériault"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "title": "Book Review: Awareness Is Freedom: The Adventure of Psychology and Spirituality",
+    "container-title": "Frontiers in Psychology",
+    "volume": "10",
+    "page": "2814",
+    "DOI": "10.3389/fpsyg.2019.02814",
+    "id": "theriault2019"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Isabel",
+        "family": "Thielmann"
+      },
+      {
+        "given": "Giuliana",
+        "family": "Spadaro"
+      },
+      {
+        "given": "Daniel",
+        "family": "Balliet"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title": "Personality and prosocial behavior: A theoretical framework and meta-analysis",
+    "container-title": "Psychological Bulletin",
+    "volume": "146",
+    "issue": "1",
+    "page": "30-90",
+    "DOI": "10.1037/bul0000217",
+    "id": "thielmann2020"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Gerben A.",
+        "family": "van Kleef"
+      },
+      {
+        "given": "Gert-Jan",
+        "family": "Lelieveld"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "title": "Moving the self and others to do good: The emotional underpinnings of prosocial behavior",
+    "container-title": "Current Opinion in Psychology",
+    "volume": "44",
+    "page": "80-88",
+    "DOI": "10.1016/j.copsyc.2021.08.029",
+    "id": "vankleef2022"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Xinghua",
+        "family": "Wang"
+      },
+      {
+        "given": "Daniel",
+        "family": "Navarro-Martinez"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title": "Increasing the external validity of social preference games by reducing measurement error",
+    "container-title": "Games and Economic Behavior",
+    "volume": "141",
+    "page": "261-285",
+    "DOI": "10.1016/j.geb.2023.06.006",
+    "id": "wang2023"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Thomas L.",
+        "family": "Webb"
+      },
+      {
+        "given": "Paschal",
+        "family": "Sheeran"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "title": "Does changing behavioral intentions engender behavior change? A meta-analysis of the experimental evidence",
+    "container-title": "Psychological Bulletin",
+    "volume": "132",
+    "issue": "2",
+    "page": "249-268",
+    "DOI": "10.1037/0033-2909.132.2.249",
+    "id": "webb2006"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Netta",
+        "family": "Weinstein"
+      },
+      {
+        "given": "Richard M.",
+        "family": "Ryan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "title": "When helping helps: Autonomous motivation for prosocial behavior and its influence on well-being for the helper and recipient",
+    "container-title": "Journal of Personality and Social Psychology",
+    "volume": "98",
+    "issue": "2",
+    "page": "222-244",
+    "DOI": "10.1037/a0016984",
+    "id": "weinstein2010"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "given": "Helen Y.",
+        "family": "Weng"
+      },
+      {
+        "given": "Andrew S.",
+        "family": "Fox"
+      },
+      {
+        "given": "Alexander J.",
+        "family": "Shackman"
+      },
+      {
+        "given": "Diane E.",
+        "family": "Stodola"
+      },
+      {
+        "given": "Jessica Z. K.",
+        "family": "Caldwell"
+      },
+      {
+        "given": "Matthew C.",
+        "family": "Olson"
+      },
+      {
+        "given": "Gregory M.",
+        "family": "Rogers"
+      },
+      {
+        "given": "Richard J.",
+        "family": "Davidson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "title": "Compassion training alters altruism and neural responses to suffering",
+    "container-title": "Psychological Science",
+    "volume": "24",
+    "issue": "7",
+    "page": "1171-1180",
+    "DOI": "10.1177/0956797612469537",
+    "id": "weng2013"
+  },
+  {
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Yelbuz",
+        "given": "Büsra Elif"
+      },
+      {
+        "family": "Thielmann",
+        "given": "Isabel"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "The dispositional basis of selective prosociality",
+    "container-title": "Journal of Personality and Social Psychology",
+    "volume": "131",
+    "issue": "1",
+    "page": "160-182",
+    "DOI": "10.1037/pspp0000583",
+    "id": "yelbuz2026"
+  }
+]

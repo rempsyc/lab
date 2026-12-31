@@ -67,16 +67,31 @@ async function check() {
       assert.ok(await page.locator('#sec-manual > p').count() >= 3);
       const chapters = await page.locator('a.sidebar-link:has(.chapter-title)').evaluateAll(as => as.map(a => a.href));
       assert.equal(chapters.length, primer ? 8 : split ? 18 : 27);
+      const references = origin + route + 'references.html';
+      assert.equal(await page.locator('a.sidebar-link[href$="references.html"]').count(), 1);
       if (split) {
         assert.notEqual(await reading.first().getAttribute('target'), '_blank');
         await reading.first().click();
         assert.equal(page.url().split('#')[0], chapters[0]);
       }
-      for (const url of [origin + route, ...chapters]) {
+      let checkedCitation = false;
+      for (const url of [origin + route, ...chapters, references]) {
         await page.setViewportSize({width: 1340, height: 870});
         assert.equal((await page.goto(url)).status(), 200);
         if (integrated) assert.equal(await page.locator('main[data-pagefind-body]').count(), 1, url);
         assert.equal(await page.locator('main h1:visible').count(), 1, url);
+        if (url === references) {
+          assert.ok(checkedCitation && await page.locator('#refs .csl-entry').count() > 0);
+        } else if (!checkedCitation && await page.locator('main .citation a').count()) {
+          const citation = page.locator('main .citation a').first();
+          const href = await citation.evaluate(a => a.href);
+          assert.ok(href.startsWith(references + '#ref-'), href);
+          await citation.click();
+          await page.waitForURL(href);
+          assert.equal(await page.locator('#refs .csl-entry:target').count(), 1);
+          await page.goto(url);
+          checkedCitation = true;
+        }
         assert.ok(await page.locator('img').evaluateAll(imgs => imgs.every(i =>
           i.src === 'https://www.computerhope.com/issues/pictures/fingers.jpg' || i.naturalWidth > 0)), url);
         if (await page.locator('main h2').count()) assert.ok(await page.locator('#TOC a').count(), url);

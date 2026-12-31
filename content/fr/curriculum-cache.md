@@ -43,7 +43,7 @@ Le passage [du secondaire au cégep](https://www.csfoy.ca/parents/le-cegep-comme
 
 Le temps d’étude varie beaucoup. Dans l’[enquête NSSE de 2023](https://uwaterloo.ca/institutional-analysis-planning/sites/default/files/uploads/documents/nsse23-frequencies-and-statistical-comparisons-uwaterloo.pdf), environ 18 % des personnes de première année ayant répondu à l’Université de Waterloo déclaraient consacrer au plus 10 heures par semaine à la préparation de **l’ensemble de leurs cours**, et 21 % déclaraient y consacrer plus de 30 heures. La moyenne estimée était de 20,3 heures par semaine (écart-type d’environ 9,5 heures). Ces estimations reposent sur les réponses des personnes étudiantes de Waterloo pour l’ensemble de leurs cours. Le tableau publié montre l’ampleur des écarts entre les personnes qui ont répondu. Il ne donne pas les notes de celles qui ont déclaré environ 20 heures d’étude, ni si celles qui en ont déclaré plus de 30 ont obtenu de meilleures notes. Pour estimer le temps dont vous avez besoin dans un cours de l’UQAR, vérifiez ce que vous arrivez à faire avec la matière.
 
-Essayez d’expliquer une notion sans vos notes, de l’appliquer à un nouvel exemple ou de répondre à une question d’entraînement. [Répartissez ces exercices dans la semaine](https://doi.org/10.1177/1529100612453266) et servez-vous de la rétroaction des premières évaluations pour ajuster votre horaire et vos méthodes d’étude.
+Essayez d’expliquer une notion sans vos notes, de l’appliquer à un nouvel exemple ou de répondre à une question d’entraînement. Répartissez ces exercices dans la semaine {{< cite dunlosky2013 >}} et servez-vous de la rétroaction des premières évaluations pour ajuster votre horaire et vos méthodes d’étude.
 
 ### Est-ce qu’un examen peut porter sur un chapitre qui n’a pas été présenté en classe?
 
@@ -134,6 +134,6 @@ Le nombre de lettres et le type de répondantes ou répondants varient selon le 
 
 ## À propos de cette FAQ
 
-Les travaux de [Collier et Morgan](https://eric.ed.gov/?id=EJ787423) et de [Jack](https://doi.org/10.1177/0038040715614913) éclairent la façon dont les attentes du personnel enseignant et les échanges avec les profs peuvent être compris différemment selon les parcours. [Bangera et Brownell](https://doi.org/10.1187/cbe.14-06-0099) expliquent comment l’accès à la recherche peut dépendre de la façon dont les occasions sont offertes. Cette FAQ applique ces idées au contexte du bac en psychologie à l’UQAR. Pour une décision d’admission ou de cheminement, utilisez la fiche officielle du programme qui vous concerne.
+Les travaux de {{< cite collier2008 narrative >}} et de {{< cite jack2016 narrative >}} éclairent la façon dont les attentes du personnel enseignant et les échanges avec les profs peuvent être compris différemment selon les parcours. {{< cite bangera2014 narrative >}} expliquent comment l’accès à la recherche peut dépendre de la façon dont les occasions sont offertes. Cette FAQ applique ces idées au contexte du bac en psychologie à l’UQAR. Pour une décision d’admission ou de cheminement, utilisez la fiche officielle du programme qui vous concerne.
 
 Liens institutionnels vérifiés le 23 novembre 2026.

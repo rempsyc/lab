@@ -36,11 +36,11 @@ This is a design aid, not an established compulsory sequence. People may act hab
 
 ## What existing evidence supports
 
-[Webb and Sheeran (2006)](https://doi.org/10.1037/0033-2909.132.2.249) synthesized experiments that changed intentions and assessed subsequent behavior. Intention changes were accompanied by smaller behavioral changes. This supports separating the outcomes; it does not provide a universal gap size for prosociality.
+{{< cite webb2006 narrative >}} synthesized experiments that changed intentions and assessed subsequent behavior. Intention changes were accompanied by smaller behavioral changes. This supports separating the outcomes; it does not provide a universal gap size for prosociality.
 
-Implementation intentions link a relevant cue to a planned response: “If this situation occurs, then I will do this.” The [Sheeran, Listrom, and Gollwitzer synthesis (2025; online 2024)](https://doi.org/10.1080/10463283.2024.2334563) finds benefits across diverse outcomes and identifies conditions that moderate them. Planning is a candidate tool for enactment, not a guarantee of effective or enduring helping.
+Implementation intentions link a relevant cue to a planned response: “If this situation occurs, then I will do this.” The review by {{< cite sheeran2025 narrative >}} finds benefits across diverse outcomes and identifies conditions that moderate them. Planning is a candidate tool for enactment, not a guarantee of effective or enduring helping.
 
-Self-determination theory distinguishes personally endorsed action from externally pressured or internally compelled action. Autonomous motivation includes valued activities that are not enjoyable. [Ryan and Deci (2020)](https://doi.org/10.1016/j.cedpsych.2020.101860). Research on helping also examines the quality of motivation and helper and recipient well-being. [Weinstein and Ryan (2010)](https://doi.org/10.1037/a0016984).
+Self-determination theory distinguishes personally endorsed action from externally pressured or internally compelled action. Autonomous motivation includes valued activities that are not enjoyable {{< cite ryan2020 >}}. Research on helping also examines the quality of motivation and helper and recipient well-being {{< cite weinstein2010 >}}.
 
 ## Motivation and implementation need different tests
 

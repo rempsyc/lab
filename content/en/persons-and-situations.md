@@ -20,7 +20,7 @@ For the SAGE Lab, this approach connects the prediction of helping with the prop
 
 A disposition is a relatively enduring tendency; an affordance is a possibility or demand that a situation provides. An opportunity to exploit someone, a chance to reciprocate, and dependence on an uncertain partner create different choices.
 
-The [Thielmann, Spadaro, and Balliet meta-analysis (2020)](https://doi.org/10.1037/bul0000217) relates personality associations across economic games to their situational affordances. This supports specifying the interaction structure before interpreting a trait–behavior association. It does not imply that one trait predicts every kind of help.
+The meta-analysis by {{< cite thielmann2020 narrative >}} relates personality associations across economic games to their situational affordances. This supports specifying the interaction structure before interpreting a trait–behavior association. It does not imply that one trait predicts every kind of help.
 
 ## Useful predictor families
 
@@ -36,11 +36,11 @@ There is no universal ranking of these predictors. Compare them for a defined be
 
 ## What the evidence shows
 
-[Popov and Thielmann (2025)](https://doi.org/10.1111/jopy.12957) tested four proposed core tendencies across six incentivized games. Support for the predicted matches was mixed. The study is useful both as a test of person–situation reasoning and as a warning against treating the framework’s predictions as settled facts.
+{{< cite popov2025 narrative >}} tested four proposed core tendencies across six incentivized games. Support for the predicted matches was mixed. The study is useful both as a test of person–situation reasoning and as a warning against treating the framework’s predictions as settled facts.
 
-[Yelbuz and Thielmann (2026)](https://doi.org/10.1037/pspp0000583) distinguished general giving from selectivity across recipients, finding largely different personality correlates. Average generosity and the distribution of that generosity therefore deserve separate outcomes.
+{{< cite yelbuz2026 narrative >}} distinguished general giving from selectivity across recipients, finding largely different personality correlates. Average generosity and the distribution of that generosity therefore deserve separate outcomes.
 
-Experimental evidence also shows that a situation can change helping. In the classic [Darley and Batson study (1973)](https://doi.org/10.1037/h0034449), greater hurry reduced stopping to help. This result concerns a particular task and sample; it cannot establish that personality is generally unimportant.
+Experimental evidence also shows that a situation can change helping. In the classic study by {{< cite darley1973 narrative >}}, greater hurry reduced stopping to help. This result concerns a particular task and sample; it cannot establish that personality is generally unimportant.
 
 ## Average levels and response patterns
 
@@ -60,7 +60,7 @@ Strong situational effects and modest trait correlations do not establish a univ
 
 ## Essential reading
 
-- **Thielmann et al. (2020):** the personality–affordance synthesis.
-- **Popov and Thielmann (2025):** a direct test, including predictions that received limited support.
-- **Yelbuz and Thielmann (2026):** general generosity versus recipient selectivity.
-- **Darley and Batson (1973):** a classic experimental manipulation of hurry.
+- **{{< cite thielmann2020 narrative >}}:** the personality–affordance synthesis.
+- **{{< cite popov2025 narrative >}}:** a direct test, including predictions that received limited support.
+- **{{< cite yelbuz2026 narrative >}}:** general generosity versus recipient selectivity.
+- **{{< cite darley1973 narrative >}}:** a classic experimental manipulation of hurry.

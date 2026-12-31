@@ -9,11 +9,11 @@ reading_time: false
 share: false
 ---
 
-Être un **power user**, c’est chercher à réduire les frictions. Je repère les petites étapes que je répète souvent, comme retaper ma signature, chercher un lien de réunion ou ouvrir un menu pour une commande que j’utilise tous les jours. En sciences comportementales, le terme **sludge** désigne les frictions inutiles ou excessives qui compliquent une démarche. L’idée ici est de remarquer où ces étapes s’accumulent et d’adapter ses outils pour pouvoir se consacrer à son travail. [En savoir plus sur le sludge dans le rapport de l’OCDE](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
+Être un **power user**, c’est chercher à réduire les frictions. Je repère les petites étapes que je répète souvent, comme retaper ma signature, chercher un lien de réunion ou ouvrir un menu pour une commande que j’utilise tous les jours. En sciences comportementales, le terme **sludge** désigne les frictions inutiles ou excessives qui compliquent une démarche {{< cite oecd2024 >}}. L’idée ici est de remarquer où ces étapes s’accumulent et d’adapter ses outils pour pouvoir se consacrer à son travail.
 
 ## Lire rapidement pour saisir l’essentiel
 
-Commencez par le titre, les intertitres et les premières lignes. Ensuite, [repérez les mots](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) qui portent les idées principales. Vous pouvez sauter d’une section à l’autre et passer par-dessus des déterminants comme « le » ou « un » à cette première lecture. Par exemple, « sommeil », « étudiants » et « résultats aux examens » donnent vite une idée du sujet. Des concepts associés peuvent s’activer les uns les autres, comme l’illustrent les travaux sur l’[amorçage sémantique](https://doi.org/10.1111/cogs.12007).
+Commencez par le titre, les intertitres et les premières lignes {{< cite rayner2016 >}}. Ensuite, repérez les mots qui portent les idées principales. Vous pouvez sauter d’une section à l’autre et passer par-dessus des déterminants comme « le » ou « un » à cette première lecture. Par exemple, « sommeil », « étudiants » et « résultats aux examens » donnent vite une idée du sujet. Des concepts associés peuvent s’activer les uns les autres, comme l’illustrent les travaux sur l’amorçage sémantique {{< cite lerner2012 >}}.
 
 Une fois le passage pertinent repéré, ralentissez pour vérifier ce que l’auteur affirme. Un mot comme « pas » ou « seulement » peut changer le sens.
 

@@ -40,7 +40,7 @@ A publication can strengthen an application, but research projects and editorial
 
 An especially strong course assignment can sometimes be developed into a book review, commentary, focused synthesis or article if a journal accepts the format and the text makes a genuine contribution. This requires rewriting, checking sources and choosing an appropriate outlet.
 
-During my master’s, I developed a course assignment into a [book review published in Frontiers in Psychology in 2019](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02814/full). There was no publication fee for me at the time. This illustrates a possible pathway, not a guarantee that the journal still offers the same format or conditions. Check its [current article types](https://www.frontiersin.org/journals/psychology/for-authors/article-types) and fees before preparing a submission.
+During my master’s, I developed a course assignment into a book review published in Frontiers in Psychology {{< cite theriault2019 >}}. There was no publication fee for me at the time. This illustrates a possible pathway, not a guarantee that the journal still offers the same format or conditions. Check its [current article types](https://www.frontiersin.org/journals/psychology/for-authors/article-types) and fees before preparing a submission.
 
 A book review is not an empirical study; its value in selection depends on the program and your contribution. Clearly distinguish published, accepted, submitted and in-preparation work on your CV. A preprint is not automatically a peer-reviewed article.
 
