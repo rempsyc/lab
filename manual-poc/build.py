@@ -223,13 +223,18 @@ format:
         return re.sub(r'\]\(((?:\.\./|/|https://labosage\.com/)[^)]*)\)', link, text)
 
     slug = chapters[entry][0]
-    index = f"# {title} {{#sec-manual .unnumbered}}\n\n{expand(landing)}" + actions("index")
+    index = f"# {title} {{#sec-manual .unnumbered}}\n\n{expand(landing)}"
     if SPLIT and not primer:
+        philosophy = chapters["lab-philosophy"][0]
+        start = (f"Pour commencer le guide, découvrez notre [philosophie du laboratoire](#sec-{philosophy})."
+                 if fr else f"Ready to begin? Read [Lab Philosophy](#sec-{philosophy}) to see how we work together.")
+        index += f"\n\n{start}\n\n"
         note = ("Pour découvrir les idées au cœur de nos recherches, lisez notre précis [*Pourquoi aidons-nous?*]"
                 if fr else "To explore the ideas behind our research, read our primer [*Why We Help*]")
         relative = posixpath.relpath(PRIMER_ROUTES[lang], route)
         index += (f'::: {{.content-visible when-format="html"}}\n\n{note}({relative}/){{target="_blank" rel="noopener"}}.\n\n:::\n\n'
                   f'::: {{.content-visible when-format="typst"}}\n\n{note}(https://labosage.com/{PRIMER_ROUTES[lang]}/).\n\n:::\n')
+    index += actions("index")
     (book / "index.qmd").write_text(index, encoding="utf8")
     for key in keys:
         slug, heading, _, body = chapters[key]
@@ -270,18 +275,20 @@ def render_books():
 
 if __name__ == "__main__":
     if PUBLISH:
-        from integrate import install
+        from integrate import install, update_links
         # A clean build prevents stale previews or removed chapters from shipping.
         with tempfile.TemporaryDirectory(dir=WORK) as temp:
             WORK = Path(temp)
             SITE = WORK / "site"
             render_books()
+            redirects = {}
             for primer, routes in [(False, ROUTES), (True, PRIMER_ROUTES)]:
                 section = {
                     lang: {k: v for k, v in chapters.items() if (k in PRIMER_KEYS) == primer}
                     for lang, chapters in pages.items()
                 }
-                install(SITE, ROOT / "public", section, routes, canonical,
+                install(SITE, ROOT / "public", section, routes, canonical, redirects,
                         previous_routes=ROUTES if primer else None)
+            update_links(ROOT / "public", redirects)
     else:
         render_books()
