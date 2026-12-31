@@ -77,8 +77,12 @@ if not PUBLISH and not image.exists():
 
 
 def render(folder, fmt, file="."):
+    # Parallel Quarto processes can lock the shared Sass database on Pages.
+    env = os.environ.copy()
+    if sys.platform.startswith("linux"):
+        env["XDG_CACHE_HOME"] = str(folder.parent / f".cache-{folder.name}")
     subprocess.run([QUARTO, "render", file, "--to", fmt],
-                   cwd=folder, check=True)
+                   cwd=folder, check=True, env=env)
 
 
 def prepare(lang, primer):
