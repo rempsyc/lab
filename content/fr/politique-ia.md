@@ -18,11 +18,31 @@ Je vois cette évolution dans nos travaux sur la reproductibilité. Dans une [é
 
 Dans une [prépublication plus récente de l’Institute for Replication, Aparicio et ses collègues](https://ideas.repec.org/p/zbw/i4rdps/349.html) ont confié une tâche de recherche de sept heures à 276 personnes, des étudiants du premier cycle aux chercheurs chevronnés. Avec l’aide de l’IA, les participants ont plus souvent réussi à reproduire les résultats et à repérer des erreurs confirmées. Ils ont aussi réalisé plus de vérifications de robustesse jugées pertinentes par des spécialistes et rédigé de meilleures évaluations d’articles. Ces résultats nous donnent une raison concrète de prendre l’IA au sérieux comme outil de recherche et de vérifier dans quelles tâches elle nous aide à travailler avec plus de rigueur.
 
+Le [récit de Michael Frank sur les choix de son labo](https://babieslearninglanguage.blogspot.com/2026/10/my-labs-ai-policies-and-norms.html) a nourri cette politique.
+
 ## Quelle devrait être la valeur ajoutée des études universitaires?
 
-À mes yeux, la première priorité de l’université devrait être de développer la **pensée critique**. Cela suppose de connaître assez bien son domaine pour repérer un présupposé fragile, juger si les données répondent à la question posée et revoir son point de vue au besoin. L’université devrait aussi donner aux étudiants le temps de découvrir ce qui éveille leur curiosité et leur apprendre à orienter leurs propres recherches. Quelles questions méritent notre attention? De quelles préoccupations faut-il tenir compte? Quelles valeurs doivent guider nos choix? L’IA peut nous aider à explorer ces questions. Il nous revient de décider ce qui nous tient à cœur, quelles valeurs nous sommes prêts à défendre et quels choix nous sommes prêts à assumer. Apprendre à utiliser l’IA efficacement et de façon responsable fait partie de cette formation. Nous sommes au début de cette transition, et je réfléchis encore à ce qu’elle implique pour l’enseignement et l’encadrement.
+### Comment apprend-on à juger de la qualité d’un travail?
 
-En recherche, j’aime l’image du **pilote aux commandes** proposée par Dashun Wang. On peut s’appuyer sur des agents pour une partie du travail tout en gardant la responsabilité de définir le cap, de vérifier les résultats et d’assumer ce qu’on partage ou publie. Le [récit de Michael Frank sur les choix de son labo](https://babieslearninglanguage.blogspot.com/2026/10/my-labs-ai-policies-and-norms.html) a nourri cette politique.
+À mes yeux, la première priorité de l’université devrait être de développer la **pensée critique**. Cela suppose de connaître assez bien son domaine pour repérer un présupposé fragile, juger si les données répondent à la question posée et revoir son point de vue au besoin. Je souhaite aussi que les étudiants découvrent les questions qui leur tiennent assez à cœur pour y consacrer du temps. De quelles préoccupations faut-il tenir compte? Quelles valeurs devraient guider nos travaux?
+
+J’aime l’image du **pilote aux commandes** proposée par Dashun Wang. On peut confier une partie du travail à l’IA tout en gardant la responsabilité de choisir le cap, de vérifier les résultats et d’assumer ce qu’on publie. Comment développe-t-on le jugement qu’exige ce rôle?
+
+### Que se passe-t-il quand publier et former entrent en concurrence?
+
+Au labo, **former la relève et faire avancer la science** vont souvent de pair. J’enseigne à une étudiante ou à un étudiant à analyser des données. Son analyse nous aide à rédiger un article. Chacun y trouve son compte.
+
+Si mon seul objectif était de publier rapidement, je pourrais souvent faire l’analyse plus vite et à moindre coût avec l’IA. Pourtant, les heures que je gagnerais à laisser de côté les premiers essais, les erreurs et les corrections sont précisément celles où j’ai le plus à enseigner. Où les étudiants du bac acquerront-ils l’expérience en recherche qui les aidera à entrer au doctorat? Et au doctorat, comment apprendront-ils assez de statistiques pour repérer une erreur dans une analyse faite par l’IA?
+
+Supposons qu’une IA traite 1 000 observations quotidiennes comme si elles étaient indépendantes. Le code fonctionne. Le tableau est convaincant. Sauriez-vous expliquer pourquoi les estimations risquent de paraître plus précises qu’elles ne le sont si les mêmes 50 personnes ont répondu chaque jour pendant 20 jours? Je crois que les étudiants doivent prendre le temps de résoudre ce genre de problème **sans IA**. Il faut aussi qu’ils apprennent à s’en servir, à remettre ses choix en question et à expliquer à quels résultats ils font confiance et pourquoi.
+
+Je tiens à former la relève scientifique. Mais si l’université me récompense pour les articles que je publie et reconnaît peu le temps que je consacre à rendre quelqu’un autonome en recherche, elle m’incite à encadrer moins d’étudiants. Quelle place les universités réserveront-elles à l’encadrement dans notre charge de travail? Comment en tiendront-elles compte au moment de nous évaluer?
+
+### Quelle formation en recherche faut-il pour exercer en clinique?
+
+À l’UQAR, notre doctorat en psychologie est un D.Psy. Pour une personne qui se destine à la pratique clinique, l’essai doctoral sera peut-être le dernier projet de recherche qu’elle dirigera. Combien de temps devrions-nous consacrer ensemble à apprendre à mener une étude de bout en bout? Que pourrions-nous lui enseigner d’autre pendant ces heures?
+
+Je souhaite que chaque personne qui termine le programme sache remettre en question la conclusion d’une IA qui affirme qu’un traitement fonctionne. Qui a participé à l’étude? À quoi a-t-on comparé le traitement? Dans quelle mesure la situation des participants ressemble-t-elle à celle de la personne assise devant vous? Je me demande encore quelles étapes de la recherche il faut avoir réalisées soi-même pour développer ce jugement.
 
 ## Rehausser nos exigences
 

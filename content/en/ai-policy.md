@@ -18,11 +18,31 @@ For me, this shift is especially clear in research on reproducibility. In a [202
 
 In a [newer Institute for Replication preprint by Aparicio and colleagues](https://ideas.repec.org/p/zbw/i4rdps/349.html), 276 participants, from undergraduates to senior academics, took on a seven-hour research assignment. With AI assistance, participants were more likely to reproduce results and find verified errors, produced more expert-approved robustness checks, and wrote better referee reports. These results give us a concrete reason to take AI seriously as a research tool and to test where it helps us do more rigorous work.
 
+[Michael Frank’s account of how his lab is adapting](https://babieslearninglanguage.blogspot.com/2026/10/my-labs-ai-policies-and-norms.html) helped shape this policy.
+
 ## What should the added value of a university education be?
 
-For me, the university’s first priority should be to develop **critical thinking**. That means knowing your field well enough to spot a shaky assumption, judge whether the evidence answers the question, and change your mind when it doesn’t. Universities should also give students room to discover what they’re curious about and learn to direct their own research. Which questions deserve attention? Whose concerns should we take seriously? What values should guide the work? AI can help us explore those questions. We still have to decide what we care about, which values we’re prepared to stand behind, and what we’re willing to take responsibility for. Learning to use AI effectively and responsibly belongs in that education. We’re still early in this transition, and I’m still working out what it should mean for teaching and supervision.
+### How do we learn to judge the work?
 
-For research, I like Dashun Wang’s image of the researcher as **pilot in command**. We can rely on AI agents for parts of the work while choosing the direction, checking the results, and taking responsibility for what we share or publish. [Michael Frank’s account of how his lab is adapting](https://babieslearninglanguage.blogspot.com/2026/10/my-labs-ai-policies-and-norms.html) helped shape these policies.
+For me, the university’s first priority should be to develop **critical thinking**. That means knowing your field well enough to spot a shaky assumption, judge whether the evidence answers the question, and change your mind when it doesn’t. I also want students to discover which questions they care enough about to pursue. Whose concerns should we take seriously? What values should guide our work?
+
+I like Dashun Wang’s image of the researcher as **pilot in command**. We can delegate parts of the work to AI while choosing the direction, checking the results, and taking responsibility for what we publish. How do we develop the judgment that role demands?
+
+### What happens when publishing and training pull us in different directions?
+
+In my lab, **training students and advancing science** have often gone hand in hand. I teach a student to analyze data, and their analysis helps us write a paper. We both benefit.
+
+If my only goal were to publish quickly, I could often do the analysis faster and at less cost with AI. Yet the hours I’d save by skipping a beginner’s first attempts, mistakes, and revisions are precisely the hours when I have the most to teach. Where will undergraduates get the research experience that helps them enter a doctoral program? How will doctoral students learn enough statistics to recognize when AI gets an analysis wrong?
+
+Suppose an AI treats 1,000 daily observations as independent. The code runs. The table looks convincing. Would you know why the estimates might look more precise than they are if the same 50 people answered every day for 20 days? I think students need time to work through problems like this **without AI**. Then they need practice using it, challenging its choices, and explaining which results they trust and why.
+
+I want to train the next generation of researchers. But if universities reward publications and give little credit for the time it takes to teach someone to work independently, they encourage me to take on fewer students. How much time will they set aside for supervision in our workloads, and how will they recognize it when they evaluate us?
+
+### How much research training does a future clinician need?
+
+At UQAR, our psychology doctorate is a PsyD. For a student who plans to practise clinical psychology, the doctoral essay may be the last research project they lead. How much of our time together should we spend learning to conduct a study from start to finish? What else could we teach in those hours?
+
+I want every graduate to be able to question an AI’s claim that a treatment works. Who took part in the study? What was the treatment compared with? How closely do the participants’ circumstances resemble those of the person sitting across from you? I’m still working out which parts of conducting a study yourself are indispensable to developing that judgment.
 
 ## Raise the standard
 
