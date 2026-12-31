@@ -21,13 +21,14 @@ Take the [social cognition class in PSY1703](https://rempsyc.github.io/psy1703/c
 
 Suppose chapter 4 is about 40 pages long. Here’s one way to use six hours outside class, starting the weekend before the lecture.
 
-| When | Task | Time to reserve |
-| --- | --- | ---: |
-| Saturday | Read the first 20 pages of chapter 4. Think of a time you formed a first impression of someone. | 1 h 30 |
-| Sunday | Finish the chapter. Which details shaped that impression? Note one question for class. | 1 h 30 |
-| Monday | Prepare for Tuesday’s quiz. Explain the difference between self-concept and self-esteem from memory, then check your answer against chapter 3 and your lecture notes. | 1 h |
-| Wednesday and Friday | Spend an hour each day practising for the exam. On Wednesday, revisit the first two classes. On Friday, use examples to test yourself on the self and social cognition. | 2 h |
-| | **Total outside class** | **6 h** |
+| When | Task | Time |
+| ---------------------- | --------------------------------------------------------------- | ------------: |
+| Saturday | Read the first 20 pages of chapter 4. Recall a first impression you formed of someone. | 1 h 30 |
+| Sunday | Finish the chapter. Which details shaped your impression? Note a question for class. | 1 h 30 |
+| Monday | For the quiz, distinguish self-concept from self-esteem. Check your answer against chapter 3 and your notes. | 1 h |
+| Wednesday | Review the first two classes for the exam. Explain how you would test a social psychology question. | 1 h |
+| Friday | Test yourself on the self and social cognition using examples from classes 3 and 4. | 1 h |
+| **Total** | | **6 h** |
 
 This plan allows 1½ hours per 20 pages. [Rice University’s reading model](https://cte.rice.edu/resources/workload-estimator) gives that estimate for understanding a textbook with some unfamiliar concepts. Working through examples and evaluating claims could take nearly three hours per 20 pages. Time your first session to see how much you can cover.
 

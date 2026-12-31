@@ -21,13 +21,14 @@ Prenons la [séance sur la cognition sociale du cours PSY1703](https://rempsyc.g
 
 Supposons que le chapitre 4 compte environ 40 pages. Voici une façon de répartir six heures de travail personnel à partir de la fin de semaine qui précède le cours.
 
-| Quand | Tâche | Temps à réserver |
-| --- | --- | ---: |
-| Samedi | Lisez les 20 premières pages du chapitre 4. Repensez à votre première impression en rencontrant quelqu’un. | 1 h 30 |
-| Dimanche | Terminez le chapitre. Quels détails ont influencé cette impression? Notez une question à poser en classe. | 1 h 30 |
-| Lundi | Préparez le quiz du mardi. Expliquez de mémoire la différence entre le concept de soi et l’estime de soi. Vérifiez votre réponse dans le chapitre 3 et vos notes de cours. | 1 h |
-| Mercredi et vendredi | Consacrez une heure par jour à la préparation de l’examen. Mercredi, revenez sur les deux premiers cours. Vendredi, testez votre compréhension du soi et de la cognition sociale à l’aide d’exemples. | 2 h |
-| | **Total en dehors des séances** | **6 h** |
+| Quand | Tâche | Durée |
+| ---------------------- | --------------------------------------------------------------- | ------------: |
+| Samedi | Lisez les 20 premières pages du chapitre 4. Repensez à une première impression. | 1 h 30 |
+| Dimanche | Terminez le chapitre. Quels détails ont influencé votre impression? Notez une question à poser en classe. | 1 h 30 |
+| Lundi | Pour le quiz, distinguez le concept de soi de l’estime de soi. Vérifiez votre réponse dans le chapitre 3 et vos notes. | 1 h |
+| Mercredi | Révisez les deux premiers cours pour l’examen. Comment étudieriez-vous une question de psychologie sociale? | 1 h |
+| Vendredi | Testez votre compréhension du soi et de la cognition sociale avec des exemples tirés des cours 3 et 4. | 1 h |
+| **Total** | | **6 h** |
 
 Ce plan prévoit 1 h 30 par tranche de 20 pages. C’est ce qu’estime le [modèle de lecture de l’Université Rice](https://cte.rice.edu/resources/workload-estimator) pour comprendre un manuel qui présente quelques notions nouvelles. Si vous analysez les exemples et évaluez les arguments, les mêmes 20 pages pourraient prendre près de trois heures. Chronométrez votre première séance pour ajuster votre plan.
 
