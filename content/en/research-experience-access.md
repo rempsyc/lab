@@ -59,4 +59,4 @@ Testing a solution first requires an owner, a small scope, time and a way to ass
 
 ## A practical next step
 
-Identify a skill to develop, a few relevant teams and a realistic contribution. Protect study time and explore several routes rather than waiting for one placement. Our guide to [preparing for psychology graduate applications]({{< relref "preparing-graduate-applications.md" >}}) connects these steps with your training goals.
+Identify a skill to develop, a few relevant teams and a realistic contribution. Protect study time and explore several routes rather than waiting for one placement.

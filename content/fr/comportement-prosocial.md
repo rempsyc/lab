@@ -59,10 +59,6 @@ La [fiche sur l’altruisme](/fr/concepts/altruisme/) présente des études clas
 
 Comment les mesures se généralisent-elles? Quelles interventions modifient les comportements? La sollicitude s’étend-elle à différents bénéficiaires? Les bénéfices persistent-ils lorsque le soutien ou les incitations changent? Une intervention brève peut tester un mécanisme immédiat. La durabilité exige un suivi; le transfert exige d’autres tâches ou bénéficiaires.
 
-## Parcours de lecture
+## Lectures essentielles
 
-Poursuivre avec les [mesures](/fr/concepts/mesurer-comportement-prosocial/), les [personnes et situations](/fr/concepts/personnes-et-situations/), l’[empathie et la compassion](/fr/concepts/empathie-et-compassion/), puis le [passage de l’intention à l’action](/fr/concepts/intention-et-action/). Revenir ensuite à la [prosocialité robuste](/fr/concepts/prosocialite-robuste/).
-
-**Lectures essentielles :** Pfattheicher et ses collègues pour les définitions; Keltner et ses collègues pour SAVE; Erlandsson et Dickert pour les mécanismes décisionnels. Ces synthèses constituent un point de départ, pas un programme de séminaire complet.
-
-[Consulter les concepts importants](/fr/concepts/)
+Pfattheicher et ses collègues pour les définitions; Keltner et ses collègues pour SAVE; Erlandsson et Dickert pour les mécanismes décisionnels. Ces synthèses constituent un point de départ, pas un programme de séminaire complet.

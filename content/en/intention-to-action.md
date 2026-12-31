@@ -63,5 +63,3 @@ A comparison of experienced practitioners with nonpractitioners cannot isolate t
 A dependable response may require personally endorsed concern and learned enactment, with appropriate opportunities and support. This is part of the lab’s proposed account, not a conclusion established by the studies above. Persistence, transfer, recipient effectiveness, and helper sustainability require their own outcomes.
 
 **Essential reading:** Webb and Sheeran for experimental intention change; Sheeran et al. for planning; Ryan and Deci for motivational distinctions; Weinstein and Ryan for helping-specific motivation and well-being.
-
-[Continue to robust prosociality](/concepts/robust-prosociality/) · [Important concepts](/concepts/)

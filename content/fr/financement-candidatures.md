@@ -56,4 +56,4 @@ Vous venez d’un autre pays? Indiquez dans votre demande une bourse nationale d
 4. Convenez explicitement de la direction ou de l’accueil, des lettres et du partage de la rédaction. Une lettre n’est pas automatiquement disponible sur demande.
 5. Présentez un plan si la bourse est refusée ou retardée; le laboratoire ne promet pas de financement de remplacement.
 
-Les dates seront à revérifier avant chaque concours. Voir [le calendrier interorganismes canadien](https://www.canada.ca/en/research-coordinating-committee/program-calendar.html). Pour les attentes scientifiques, consultez les guides [D.Psy.](../candidatures-dpsy/) et [postdoc](../candidatures-postdoc/).
+Vérifiez les dates dans [le calendrier interorganismes canadien](https://www.canada.ca/en/research-coordinating-committee/program-calendar.html) avant chaque concours.

@@ -68,7 +68,7 @@ Consultez les [raccourcis de Chrome](https://support.google.com/chrome/answer/15
 
 ## Mettre en forme le texte dans Word et OneNote
 
-Ces raccourcis concernent les applications de bureau sous Windows. Le gras, l’italique et le soulignement ont aussi des raccourcis dans bien d’autres éditeurs de texte enrichi. Les combinaisons peuvent varier selon l’application et la version. Si vous utilisez Word en anglais, consultez [la version anglaise de ce guide](../../keyboard-shortcuts/#format-text-in-word-and-onenote).
+[Ces raccourcis](https://feuille.org/fiches/informatique/raccourcis-word/) concernent les applications de bureau sous Windows. Le gras, l’italique et le soulignement ont aussi des raccourcis dans bien d’autres éditeurs de texte enrichi. Les combinaisons peuvent varier selon l’application et la version. Si vous utilisez Word en anglais, consultez [la version anglaise de ce guide](../../keyboard-shortcuts/#format-text-in-word-and-onenote). Si un raccourci diffère, [vérifiez les commandes](https://support.microsoft.com/fr-fr/word/customize-keyboard-shortcuts) de votre version de Word.
 
 | Raccourci | Action |
 | --- | --- |
@@ -80,15 +80,13 @@ Ces raccourcis concernent les applications de bureau sous Windows. Le gras, l’
 | **Ctrl + Alt + 1** / **Ctrl + Alt + 2** / **Ctrl + Alt + 3** | Appliquer le style Titre 1, Titre 2 ou Titre 3. |
 | **Tab** / **Maj + Tab** | Descendre ou remonter d’un niveau dans une liste à puces. Placez le curseur au début de l’élément. Dans Word, cela dépend de l’option de mise en forme automatique qui règle les retraits avec les touches de tabulation et de retour arrière. |
 
-[Variantes localisées dans Word](https://feuille.org/fiches/informatique/raccourcis-word/) · [Vérifier les raccourcis dans votre installation de Word](https://support.microsoft.com/fr-fr/word/customize-keyboard-shortcuts)undefined.
-
 ### Raccourcis et calculs dans OneNote {#onenote}
 
 | Raccourci ou saisie | Action |
 | --- | --- |
 | **Ctrl + -** (trait d’union) | Barrer le texte ou retirer le barré. Dans Word, utilisez le bouton **Barré** sous l’onglet **Accueil**. |
-| **Ctrl + 1** | Ajouter une case à cocher **À faire**. Répétez le raccourci pour marquer la tâche comme terminée ou retirer la case. Vous pouvez aussi cliquer sur la case pour la cocher ou la décocher. |
-| **Expression suivie de `=`, puis Espace** | Calculer directement dans vos notes dans OneNote pour Windows. Tapez l’expression et le signe égal sans espaces, puis appuyez sur **Espace** pour insérer le résultat. |
+| **Ctrl + 1** | Ajouter une [case à cocher](https://support.microsoft.com/fr-fr/accessibility/onenote/keyboard-shortcuts-in-onenote) **À faire**. Répétez le raccourci pour marquer la tâche comme terminée ou retirer la case. Vous pouvez aussi cliquer sur la case pour la cocher ou la décocher. |
+| **Expression suivie de `=`, puis Espace** | [Calculer directement dans vos notes](https://support.microsoft.com/fr-fr/onenote/onenote-help-and-learning/insert-and-calculate-simple-math-equations-in-onenote) dans OneNote pour Windows. Tapez l’expression et le signe égal sans espaces, puis appuyez sur **Espace** pour insérer le résultat. |
 
 **Comment je fais le suivi de mon temps.** Je note les heures de début et de fin en heures décimales. Par exemple, `10.5` correspond à 10 h 30. Je soustrais l’heure de fin de l’heure de début de chaque bloc. Le résultat est négatif. Ainsi, `-5` correspond à cinq heures consacrées à ces activités. Je calcule aussi un sous-total pour les blocs que je classe sous PQO.
 
@@ -97,21 +95,17 @@ Ces raccourcis concernent les applications de bureau sous Windows. Le gras, l’
 | 2026-12-04 | Tapez `10-10.5+11-15.5=` → `-5` | Tapez `10-10.5=` → `-0.5` |
 | 2026-12-03 | Tapez `9.5-12.5+14.5-17+20-22=` → `-7.5` | Tapez `9.5-10+19.5-22=` → `-3` |
 
-[Raccourcis de OneNote](https://support.microsoft.com/fr-fr/accessibility/onenote/keyboard-shortcuts-in-onenote) · [Faire des calculs dans OneNote](https://support.microsoft.com/fr-fr/onenote/onenote-help-and-learning/insert-and-calculate-simple-math-equations-in-onenote).
-
 ## Raccourcis Google Docs
 
 | Raccourci | À quoi il sert |
 | --- | --- |
 | **Alt + /** | Ouvrir la recherche d’outils pour trouver une commande dans Google Docs. Sur Mac, appuyez sur **Option + /**. |
 
-Sélectionnez le texte à mettre en forme, puis appuyez sur **Alt + /** et tapez le nom d’une couleur ou d’une police. Par exemple, la recherche *Jaune* propose des commandes pour appliquer du jaune au texte ou au surlignage, ainsi que d’autres nuances. Utilisez la **flèche vers le bas** pour choisir la commande, puis appuyez sur **Entrée** pour l’appliquer.
-
-[Guide de Google sur la recherche d’outils](https://support.google.com/docs/answer/13466905?hl=fr)
+Sélectionnez le texte à mettre en forme, puis appuyez sur **[Alt + /](https://support.google.com/docs/answer/13466905?hl=fr)** et tapez le nom d’une couleur ou d’une police. Par exemple, la recherche *Jaune* propose des commandes pour appliquer du jaune au texte ou au surlignage, ainsi que d’autres nuances. Utilisez la **flèche vers le bas** pour choisir la commande, puis appuyez sur **Entrée** pour l’appliquer.
 
 ## Raccourcis Gmail
 
-Dans Gmail sur ordinateur, ouvrez **Paramètres → Voir tous les paramètres → Général**. Faites défiler jusqu’à **Raccourcis clavier**, sélectionnez **Activer les raccourcis clavier**, puis cliquez sur **Enregistrer les modifications** au bas de la page. Utilisez les raccourcis à une touche en lisant une conversation ou en sélectionnant des messages, hors des champs de rédaction et de recherche.
+Dans [Gmail sur ordinateur](https://support.google.com/mail/answer/6594?hl=fr), ouvrez **Paramètres → Voir tous les paramètres → Général**. Faites défiler jusqu’à **Raccourcis clavier**, sélectionnez **Activer les raccourcis clavier**, puis cliquez sur **Enregistrer les modifications** au bas de la page. Utilisez les raccourcis à une touche en lisant une conversation ou en sélectionnant des messages, hors des champs de rédaction et de recherche.
 
 | Raccourci | Action |
 | --- | --- |
@@ -121,13 +115,11 @@ Dans Gmail sur ordinateur, ouvrez **Paramètres → Voir tous les paramètres �
 | **#** (**Maj + 3** sur un clavier américain) | Mettre à la corbeille la conversation ouverte ou sélectionnée. Utilisez la combinaison qui produit **#** sur votre clavier. |
 | **Z** | Annuler la dernière action, par exemple un déplacement ou une suppression. |
 
-**Imprimer un courriel.** Ouvrez la conversation et cliquez sur l’icône **Tout imprimer** en haut à droite pour afficher une version imprimable de l’ensemble des messages. Pour n’imprimer qu’un seul message, ouvrez le menu **Plus → Imprimer** de ce message. **Ctrl + P** sur la page Gmail ouvre la boîte de dialogue d’impression du navigateur pour cette page.
-
-[Raccourcis clavier de Gmail](https://support.google.com/mail/answer/6594?hl=fr) · [Imprimer des messages Gmail](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=fr).
+**[Imprimer un courriel](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=fr).** Ouvrez la conversation et cliquez sur l’icône **Tout imprimer** en haut à droite pour afficher une version imprimable de l’ensemble des messages. Pour n’imprimer qu’un seul message, ouvrez le menu **Plus → Imprimer** de ce message. **Ctrl + P** sur la page Gmail ouvre la boîte de dialogue d’impression du navigateur pour cette page.
 
 ## Raccourcis Outlook
 
-Ces raccourcis s’appliquent à Outlook classique sous Windows. L’action de **Ctrl + N** dépend de la vue en cours.
+Ces raccourcis s’appliquent à [Outlook classique sous Windows](https://support.microsoft.com/fr-fr/accessibility/outlook/keyboard-shortcuts-for-outlook). L’action de **Ctrl + N** dépend de la vue en cours.
 
 | Raccourci | Où | Action |
 | --- | --- | --- |
@@ -138,11 +130,9 @@ Ces raccourcis s’appliquent à Outlook classique sous Windows. L’action de *
 
 **Transformer un courriel en événement.** Je m’en sers souvent quand un échange débouche sur quelque chose à planifier. Sous **Accueil → Étapes rapides**, j’ai associé **Ctrl + Maj + 1** à une [étape rapide](https://support.microsoft.com/fr-fr/outlook/mail/automate-common-or-repetitive-tasks-with-quick-steps-in-outlook) qui crée un rendez-vous à partir du texte du message. Je sélectionne le courriel, j’utilise le raccourci, je fixe la date et l’heure, puis j’ajoute les personnes à inviter au besoin. L’objet et le contexte sont déjà là.
 
-[Raccourcis clavier d’Outlook](https://support.microsoft.com/fr-fr/accessibility/outlook/keyboard-shortcuts-for-outlook).
-
 ## Raccourcis YouTube
 
-Utilisez ces raccourcis sur la page d’une vidéo YouTube, avec le curseur hors du champ de recherche ou de commentaire.
+Utilisez ces raccourcis sur la [page d’une vidéo YouTube](https://support.google.com/youtube/answer/7631406?hl=fr), avec le curseur hors du champ de recherche ou de commentaire.
 
 | Raccourci | Action |
 | --- | --- |
@@ -150,5 +140,3 @@ Utilisez ces raccourcis sur la page d’une vidéo YouTube, avec le curseur hors
 | **J** / **L** | Reculer ou avancer de 10 secondes. Pratique pour réécouter une phrase dans un cours ou avancer dans un tutoriel. |
 | **←** / **→** | Reculer ou avancer de 5 secondes lorsque la barre de lecture est sélectionnée. |
 | **F** | Activer ou quitter le plein écran de la vidéo. **Échap** permet aussi de quitter le plein écran. |
-
-[Consultez les raccourcis clavier de YouTube](https://support.google.com/youtube/answer/7631406?hl=fr).

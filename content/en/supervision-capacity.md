@@ -41,9 +41,3 @@ The proposed [SAGE Community](../community/) offers another way to connect: disc
 My aim is to be warm about people’s interest and precise about commitments, so that community participation and research opportunities can each be worthwhile on the terms actually offered.
 
 — Prof. Rémi Thériault
-
-[Explore ways to join the SAGE Lab](../join/).
-
-Preparing a project proposal? Our [student project decision tree]({{< relref "choosing-student-project.md" >}}) connects project goals, data and resources with the final capacity discussion.
-
-Looking beyond one lab? Read about [accessing research experience]({{< relref "research-experience-access.md" >}}): the shared capacity challenge, remote opportunities and collective options to explore.

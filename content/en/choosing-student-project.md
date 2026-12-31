@@ -40,5 +40,3 @@ Confirm supervision fit and capacity, ethics, timeline, skills, data access and 
 ## What to bring to the project discussion
 
 Prepare a short proposal with your question, the intended output, available materials, your role and realistic availability. Identify the help needed, foreseeable costs and the next decision. We can then agree on a bounded module or discuss whether a new project fits.
-
-The [research-assistant onboarding guide]({{< relref "ra-onboarding.md" >}}) provides the wider reading path. The [skills guide]({{< relref "research-skills.md" >}}) helps you choose learning goals, while the [SAGE Community]({{< relref "community.md" >}}) offers peer exchange. The [Idea Garden](https://rempsyc.github.io/research-ideas/) remains an optional archive for inspiration, rather than a list of approved projects.

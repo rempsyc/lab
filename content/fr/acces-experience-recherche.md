@@ -59,4 +59,4 @@ Pour tester une solution, il faut d’abord une personne responsable, un petit p
 
 ## Une prochaine étape concrète
 
-Repérez une compétence à développer, quelques équipes pertinentes et une contribution réaliste. Gardez les études prioritaires et diversifiez les pistes plutôt que d’attendre une seule place. Notre guide [Préparer sa candidature aux cycles supérieurs en psychologie]({{< relref "preparer-candidature-doctorat.md" >}}) aide à relier ces démarches à votre projet de formation.
+Repérez une compétence à développer, quelques équipes pertinentes et une contribution réaliste. Gardez les études prioritaires et diversifiez les pistes plutôt que d’attendre une seule place.

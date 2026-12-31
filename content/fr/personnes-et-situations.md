@@ -64,5 +64,3 @@ De forts effets situationnels et de modestes corrélations de traits ne détermi
 - **Popov et Thielmann (2025) :** test direct, incluant des prédictions peu soutenues.
 - **Yelbuz et Thielmann (2026) :** générosité générale et sélectivité.
 - **Darley et Batson (1973) :** manipulation classique de la pression temporelle.
-
-[Suite : empathie et compassion](/fr/concepts/empathie-et-compassion/) · [Mesures](/fr/concepts/mesurer-comportement-prosocial/) · [Concepts importants](/fr/concepts/)

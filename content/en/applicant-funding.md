@@ -56,4 +56,4 @@ From another country? Identify a national award portable to Canada, its rules an
 4. Explicitly agree on supervision/hosting, letters and writing responsibilities. A letter is not automatically available on request.
 5. State what happens if funding is declined or delayed; the lab does not promise replacement funding.
 
-Recheck dates before each competition. See the [Canadian interagency calendar](https://www.canada.ca/en/research-coordinating-committee/program-calendar.html) and our [PsyD](../psyd-applicants/) and [postdoc](../postdoc-applicants/) guides.
+Check the [Canadian interagency calendar](https://www.canada.ca/en/research-coordinating-committee/program-calendar.html) before each competition.

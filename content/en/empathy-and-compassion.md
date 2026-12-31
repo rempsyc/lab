@@ -67,5 +67,3 @@ For a proposed intervention, write a prediction that could fail: “this practic
 To connect this work to [robust prosociality](/concepts/robust-prosociality/), add the specific follow-up, recipient variation, or challenge needed for the robustness claim.
 
 **Essential reading:** Singer and Klimecki for distinctions; Goetz et al. for compassion theory; Weng et al. and Böckler et al. for primary training studies; Kreplin et al. for methodological qualifications.
-
-[Next: intention to action](/concepts/intention-to-action/) · [Important concepts](/concepts/)

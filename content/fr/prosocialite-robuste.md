@@ -62,8 +62,3 @@ Il s’agit d’un test proposé, pas d’un résultat établi. La valeur explic
 La *prosocialité robuste* adopte une perspective large sur les comportements bénéfiques, dont les motivations peuvent être altruistes, intéressées ou mixtes. Le cadre examine les conditions dans lesquelles l’aide demeure fiable et efficace; les affirmations concernant ses motivations exigent des preuves distinctes.
 
 Le cadre demeure une proposition. Nous n’avons établi ni échelle validée, ni trait moral universel, ni nouveauté du terme ou du modèle.
-
-[Lire la fiche sur l’altruisme](/fr/concepts/altruisme/) · [Consulter les concepts importants](/fr/concepts/)
-
-
-L’[aperçu du domaine](/fr/concepts/comportement-prosocial/), le [guide des mesures](/fr/concepts/mesurer-comportement-prosocial/) et la fiche sur le [passage à l’action](/fr/concepts/intention-et-action/) offrent des bases pour évaluer ce cadre proposé.

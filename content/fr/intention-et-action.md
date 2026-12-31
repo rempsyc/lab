@@ -63,5 +63,3 @@ Comparer des pratiquants expérimentés à des non-pratiquants n’isole pas l�
 Une réponse fiable pourrait demander une sollicitude endossée et une mise en action apprise, avec des occasions et un soutien appropriés. Cela fait partie du modèle proposé du laboratoire, sans être établi par les études citées. La persistance, le transfert, l’efficacité pour autrui et la soutenabilité exigent leurs propres résultats.
 
 **Lectures essentielles :** Webb et Sheeran pour le changement expérimental des intentions; Sheeran et ses collègues pour la planification; Ryan et Deci pour les distinctions motivationnelles; Weinstein et Ryan pour l’aide et le bien-être.
-
-[Poursuivre vers la prosocialité robuste](/fr/concepts/prosocialite-robuste/) · [Concepts importants](/fr/concepts/)

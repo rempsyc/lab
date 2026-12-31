@@ -64,5 +64,3 @@ Strong situational effects and modest trait correlations do not establish a univ
 - **Popov and Thielmann (2025):** a direct test, including predictions that received limited support.
 - **Yelbuz and Thielmann (2026):** general generosity versus recipient selectivity.
 - **Darley and Batson (1973):** a classic experimental manipulation of hurry.
-
-[Next: empathy and compassion](/concepts/empathy-and-compassion/) · [Measurement](/concepts/measuring-prosocial-behavior/) · [Important concepts](/concepts/)

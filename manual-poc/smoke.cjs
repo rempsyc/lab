@@ -58,17 +58,17 @@ async function check() {
       }
       assert.equal(await page.locator('main section.level2').count(), 0);
       const reading = page.locator('main p a');
-      assert.equal(await reading.count(), split && !primer ? 2 : 0);
+      assert.equal(await reading.count(), split ? (primer ? 1 : 2) : 0);
       if (split && !primer) {
         assert.equal(await reading.last().evaluate(a => a.href), origin + (route.startsWith('/fr/') ? '/fr/precis/' : '/primer/'));
         assert.equal(await reading.last().getAttribute('target'), '_blank');
         assert.ok(await reading.last().evaluate(a => !!(a.compareDocumentPosition(document.querySelector('.actions')) & Node.DOCUMENT_POSITION_FOLLOWING)));
-        assert.notEqual(await reading.first().getAttribute('target'), '_blank');
       }
       assert.ok(await page.locator('#sec-manual > p').count() >= 3);
       const chapters = await page.locator('a.sidebar-link:has(.chapter-title)').evaluateAll(as => as.map(a => a.href));
       assert.equal(chapters.length, primer ? 8 : split ? 18 : 27);
-      if (split && !primer) {
+      if (split) {
+        assert.notEqual(await reading.first().getAttribute('target'), '_blank');
         await reading.first().click();
         assert.equal(page.url().split('#')[0], chapters[0]);
       }

@@ -36,5 +36,3 @@ Research depends on resources, including participant compensation, software and 
 Choose one small project and make it concrete: reproduce an analysis from an open dataset, write a short report in R Markdown or Quarto, build a simple visualization or dashboard, draft a research question, or identify a funding opportunity and study its requirements. Sharing progress with peers through the [SAGE Community](../community/) can make the learning process more useful and more enjoyable.
 
 These skills are goals, not a checklist or a promise of a research position. They help people make meaningful contributions and make it easier to match an opportunity with the time, preparation, supervision, and funding available.
-
-[Explore current research opportunities](../join/).

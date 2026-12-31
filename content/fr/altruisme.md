@@ -114,14 +114,6 @@ Commencer par les trois premières pour les motivations, les différences indivi
 8. **Nowak, M. A. (2006).** [Five rules for the evolution of cooperation.](https://doi.org/10.1126/science.1133755) *Science, 314*, 1560–1563. Mécanismes évolutifs.
 9. **Murphy, R. O., Ackermann, K. A., and Handgraaf, M. J. J. (2011).** [Measuring social value orientation.](https://ryanomurphy.com/resources/Murphy-Ackermann-Handgraaf-2011.pdf) *Judgment and Decision Making, 6*, 771–781. Mesure des préférences de répartition.
 
-
-
-[Consulter les autres fiches](/fr/concepts/)
-
-
 ## Notre cadre proposé de prosocialité robuste
 
 L’[introduction à la prosocialité robuste](/fr/concepts/prosocialite-robuste/) élargit la question des motifs de l’aide aux conditions dans lesquelles une aide bénéfique reste fiable et s’adapte aux besoins changeants. Le cadre demeure provisoire; un comportement fiable ne suffit pas à établir une motivation altruiste.
-
-
-Pour situer le domaine, commencer par [la science du comportement prosocial](/fr/concepts/comportement-prosocial/). Pour concevoir une étude, consulter les [mesures](/fr/concepts/mesurer-comportement-prosocial/) et le [passage de l’intention à l’action](/fr/concepts/intention-et-action/).
