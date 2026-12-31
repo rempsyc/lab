@@ -17,20 +17,25 @@ At UQAR, [one credit represents about 45 hours](https://www.uqar.ca/app/uploads/
 
 ## Example week in social psychology
 
-Take the [social cognition class in PSY1703](https://rempsyc.github.io/psy1703/calendrier.html). In the [fall 2026 syllabus](https://rempsyc.github.io/psy1703/documents/plan-de-cours-psy1703-a2026.pdf), Tuesday’s class on September 22 began with a quiz on the previous lesson and chapter 3, about the self. The new reading was chapter 4, on social cognition. The first exam, on September 29, covered classes and chapters 1 through 4. There was no written assignment.
+In [PSY1703 in fall 2026](https://rempsyc.github.io/psy1703/documents/plan-de-cours-psy1703-a2026.pdf), the September 22 class began with a quiz on the self (class and chapter 3). We then covered social cognition. The first exam on September 29 covered classes and chapters 1–4. There was no written assignment.
 
-Suppose chapter 4 is about 40 pages long. Here’s one way to use six hours outside class, starting the weekend before the lecture.
+**What needs to stick?** Half the exam questions drew on the lectures and half on the textbook. Much of the material overlapped, but a concept could be tested even if it never came up in class. Use the [exam 1 study guide](https://rempsyc.github.io/psy1703/examens/01/guide.html) as a checklist. The social cognition block alone has 24 entries, some covering several concepts.
 
-| When | Task | Time |
+Here’s how I’d spend **six hours outside class** that week, assuming you’ve already made study notes for the first three classes.
+
+| When | What to do | Time |
 | ---------------------- | --------------------------------------------------------------- | ------------: |
-| Saturday | Read the first 20 pages of chapter 4. Recall a first impression you formed of someone. | 1 h 30 |
-| Sunday | Finish the chapter. Which details shaped your impression? Note a question for class. | 1 h 30 |
-| Monday | For the quiz, distinguish self-concept from self-esteem. Check your answer against chapter 3 and your notes. | 1 h |
-| Wednesday | Review the first two classes for the exam. Explain how you would test a social psychology question. | 1 h |
-| Friday | Test yourself on the self and social cognition using examples from classes 3 and 4. | 1 h |
+| Saturday | Read pp. 106–122. Start a study guide with one row per concept. Note the page and two or three details you need to remember. | 75 min |
+| Sunday | Recall Saturday’s terms before opening the book. Finish chapter 4 (pp. 123–137), add the remaining concepts and try the review questions on p. 137. | 75 min |
+| Monday | Prepare for the quiz. Cover the definitions in your chapter 3 study guide. Recite each one, check it against the slides and textbook, and mark what you missed. | 45 min |
+| Tuesday after class | Work through the [class 4 slides](https://rempsyc.github.io/psy1703/cours/04/diapositives.html). Add lecture examples and slide numbers to your guide. Flag anything covered only in the book or only in class. | 60 min |
+| Thursday | Test yourself from memory on all four blocks. Mix up the order, practise short written definitions and repeat the items you missed on Monday. | 60 min |
+| Friday | Trade practice questions with a classmate. Mix multiple-choice questions with short answers. Check each other’s explanations, then retry missed questions on your own. | 45 min |
 | **Total** | | **6 h** |
 
-This plan allows 1½ hours per 20 pages. [Rice University’s reading model](https://cte.rice.edu/resources/workload-estimator) gives that estimate for understanding a textbook with some unfamiliar concepts. Working through examples and evaluating claims could take nearly three hours per 20 pages. Time your first session to see how much you can cover.
+**What does one row look like?** Take *change blindness*. On the front of a card, ask what changed in the door experiment shown in class. On the back, write the definition and the detail that matters. *Change blindness* means failing to notice a change in a scene. When a door briefly blocked the view, about half the passersby missed the switch to a different person asking for directions. Later, try the reverse. Given the example, can you name the concept and define it from memory?
+
+Chapter 4 spans **32 pages** (pp. 106–137). This plan gives you 2½ hours for reading and starting your guide, and 3½ hours for the slides, memorization and practice. [Rice University’s reading model](https://cte.rice.edu/resources/workload-estimator) gives a useful starting estimate, but building a guide takes time too. If the reading takes longer, start earlier and keep the shorter review sessions. Six hours is a weekly average, and you may need more time before an exam.
 
 ## Does studying longer lead to better grades?
 
@@ -40,7 +45,7 @@ Why might the results differ? Students start with different levels of preparatio
 
 ## Adjust after your first week
 
-1. **Compare your estimate with what happened.** If the chapter took five hours instead of three, start the next reading earlier or split it across two sessions. Check your other courses for deadlines before shifting work.
+1. **Compare your estimate with what happened.** If the chapter took four hours instead of two and a half, start the next reading earlier or split it across two sessions. Check your other courses for deadlines before shifting work.
 2. **Check what you can do.** Close your notes and answer a practice question or apply the concept to an unfamiliar example. Spread these checks across a few days {{< cite dunlosky2013 >}}. Use quiz and assignment feedback to decide whether to change how you study, how much time you reserve, or both.
 3. **Ask about the task if you’re unsure.** For a reading, you could ask whether you’re expected to explain the main argument, interpret a figure, or apply the concepts. If workload or scheduling keeps getting in the way, the [Centre d’aide à la réussite (CAR)](https://www.uqar.ca/services/services-a-la-communaute-universitaire/centre-apprentissage-reussite-et-pedagogie-universitaire-carpu/car/outils-et-ressources/) offers resources on study strategies and time management.
 
