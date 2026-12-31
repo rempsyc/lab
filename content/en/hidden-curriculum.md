@@ -15,43 +15,33 @@ A SAGE Lab FAQ for students at UQAR and anyone considering its psychology degree
 
 ### What do CEGEP, baccalauréat, maîtrise, and doctorat mean?
 
-In Québec, a common route to university is a pre-university DEC at a CEGEP. A baccalauréat is an undergraduate bachelor’s degree, a maîtrise is a master’s degree, and a doctorat is a doctorate. Similar names can refer to different levels of study in other countries. If you studied in another system, ask UQAR how it will assess your previous studies and what documents to provide. Detailed course outlines may help with a course equivalency assessment.
-
-[Québec education system](https://www.quebec.ca/education/etudier-quebec/systeme-education) · [UQAR recognition of prior learning](https://www.uqar.ca/programmes-formations-et-admission/reconnaissance-dacquis/)
+In Québec, [a common route to university](https://www.quebec.ca/education/etudier-quebec/systeme-education) is a pre-university DEC at a CEGEP. A baccalauréat is an undergraduate bachelor’s degree, a maîtrise is a master’s degree, and a doctorat is a doctorate. Similar names can refer to different levels of study in other countries. If you studied in another system, ask UQAR [how it will assess your previous studies](https://www.uqar.ca/programmes-formations-et-admission/reconnaissance-dacquis/) and what documents to provide. Detailed course outlines may help with a course equivalency assessment.
 
 ### What does the Module de la psychologie do, and who should I ask?
 
 | If your question is about… | Start with… |
 | --- | --- |
 | An assignment, instructions, or feedback | The course outline, then the instructor or the teaching assistant listed there |
-| Course selection, prerequisites, or degree planning | The undergraduate psychology program office (Module de la psychologie), listed on the program page |
-| Registration, course changes, or withdrawal deadlines | The academic calendar, then the program office or the listed service if you need to check your situation |
-| Study strategies, mentoring, finances, or career guidance | UQAR’s student services directory |
+| Course selection, prerequisites, or degree planning | The undergraduate psychology program office (Module de la psychologie), listed on the [program page](https://www.uqar.ca/programmes-domaines-detudes/baccalaureat-en-psychologie/) |
+| Registration, course changes, or withdrawal deadlines | The [academic calendar](https://www.uqar.ca/programmes-formations-et-admission/calendrier-universitaire/), then the program office or the listed service if you need to check your situation |
+| Study strategies, mentoring, finances, or career guidance | UQAR’s [student services directory](https://www.uqar.ca/services/services-a-la-communaute-universitaire/) |
 | Accommodations, psychosocial support, or settling in from another country | The relevant specialist service in UQAR’s directory |
-
-[UQAR psychology bachelor’s degree](https://www.uqar.ca/programmes-domaines-detudes/baccalaureat-en-psychologie/) · [Academic calendar](https://www.uqar.ca/programmes-formations-et-admission/calendrier-universitaire/) · [UQAR services directory](https://www.uqar.ca/services/services-a-la-communaute-universitaire/)
 
 ## From CEGEP to university
 
 ### What changes about how I’m expected to work?
 
-Moving from high school to CEGEP already calls for more independence. Moving to university can mean another adjustment. In a bachelor’s program, you may have more assigned readings, several concepts to connect in the same week, and fewer individual reminders. You are responsible for checking the course outline and announcements on the designated platform (often Moodle), keeping track of deadlines, and planning your work between classes.
+Moving from [high school to CEGEP](https://www.csfoy.ca/parents/le-cegep-comment-ca-marche/differences-entre-le-secondaire-et-le-cegep) already calls for more independence. [Moving to university](https://www.uqac.ca/carrefour/la-pedagogie-de-la-premiere-annee/) can mean another adjustment. In a bachelor’s program, you may have more assigned readings, several concepts to connect in the same week, and fewer individual reminders. You are responsible for checking the course outline and announcements on the designated platform (often Moodle), keeping track of deadlines, and planning your work between classes.
 
-At UQAR, **one credit represents about 45 hours of total work, including assessments**. That gives about **135 hours over the term** for a three-credit course. If the course meets for three hours a week over 15 weeks, the arithmetic leaves **about six hours a week outside class**, averaged over the term. This is a planning estimate derived from the credit definition. The actual time varies with the course, the week, what you already know, and how you study.
-
-For a worked example of how to budget that time for readings, quizzes, and assignments, see [Planning your university workload]({{< relref "planning-university-workload.md" >}}).
-
-[UQAR Regulation 5 — credit definition and sections 12–13 on course outlines and grading](https://www.uqar.ca/app/uploads/2024/04/reglement5.pdf) · [From high school to CEGEP (in French)](https://www.csfoy.ca/parents/le-cegep-comment-ca-marche/differences-entre-le-secondaire-et-le-cegep) · [From CEGEP to university (in French)](https://www.uqac.ca/carrefour/la-pedagogie-de-la-premiere-annee/)
+At UQAR, **[one credit represents about 45 hours](https://www.uqar.ca/app/uploads/2024/04/reglement5.pdf) of total work, including assessments**. That gives about **135 hours over the term** for a three-credit course. If the course meets for three hours a week over 15 weeks, the arithmetic leaves **about six hours a week outside class**, averaged over the term. This is a planning estimate derived from the credit definition. The actual time varies with the course, the week, what you already know, and how you study.
 
 ### Does studying six hours a week mean I should get an A?
 
 **Your grade reflects what you demonstrate on assessments**, based on the course criteria and weighting. Spending six hours outside class gives you a starting point for your schedule. How much time you need depends on how well you can meet the course objectives.
 
-Study time varies widely. In the 2023 National Survey of Student Engagement, about 18% of first-year Waterloo respondents reported 10 hours or less per week preparing for **all their classes**, and 21% reported more than 30 hours. The survey’s estimated average was 20.3 hours per week (standard deviation about 9.5 hours). These are self-reported estimates across courses at Waterloo. The published table shows how study time varies across respondents. It does not show the grades of students who reported around 20 hours, or whether those reporting more than 30 hours earned higher grades. To see how much preparation you need for a particular UQAR course, check what you can do with the material.
+Study time varies widely. In the [2023 National Survey of Student Engagement](https://uwaterloo.ca/institutional-analysis-planning/sites/default/files/uploads/documents/nsse23-frequencies-and-statistical-comparisons-uwaterloo.pdf), about 18% of first-year Waterloo respondents reported 10 hours or less per week preparing for **all their classes**, and 21% reported more than 30 hours. The survey’s estimated average was 20.3 hours per week (standard deviation about 9.5 hours). These are self-reported estimates across courses at Waterloo. The published table shows how study time varies across respondents. It does not show the grades of students who reported around 20 hours, or whether those reporting more than 30 hours earned higher grades. To see how much preparation you need for a particular UQAR course, check what you can do with the material.
 
-Try explaining a concept without your notes, applying it to a new example, or answering a practice question. Space those checks across the week and use feedback from your first assessments to adjust both your schedule and your study methods.
-
-[NSSE 2023, University of Waterloo, pp. 16 and 44](https://uwaterloo.ca/institutional-analysis-planning/sites/default/files/uploads/documents/nsse23-frequencies-and-statistical-comparisons-uwaterloo.pdf) · [Research review on practice testing and spaced study](https://doi.org/10.1177/1529100612453266)
+Try explaining a concept without your notes, applying it to a new example, or answering a practice question. [Space those checks across the week](https://doi.org/10.1177/1529100612453266) and use feedback from your first assessments to adjust both your schedule and your study methods.
 
 ### Can an exam cover a chapter that wasn’t discussed in class?
 
@@ -64,11 +54,7 @@ In psychology, depending on the course objectives, you may be asked to apply a c
 1. Open each course outline and find where announcements and instructions will be posted.
 2. Enter assessment dates and weights in your calendar. Block out study time each week.
 3. Find the required readings, assigned pages, and when to read them. Check what the first assessment covers as soon as it’s announced.
-4. If an expectation is unclear, ask in class or during office hours. For help organizing your time or adjusting how you study, contact UQAR’s learning support centre early in the term.
-
-[UQAR’s learning support centre (CAR) — study strategies and time management](https://www.uqar.ca/services/services-a-la-communaute-universitaire/centre-apprentissage-reussite-et-pedagogie-universitaire-carpu/car/outils-et-ressources/)
-
-Want to turn your course outline into a weekly plan? See [Planning your university workload]({{< relref "planning-university-workload.md" >}}) for a worked example from social psychology.
+4. If an expectation is unclear, ask in class or during office hours. For help organizing your time or adjusting how you study, contact [UQAR’s learning support centre](https://www.uqar.ca/services/services-a-la-communaute-universitaire/centre-apprentissage-reussite-et-pedagogie-universitaire-carpu/car/outils-et-ressources/) early in the term.
 
 ## Talking to instructors
 
@@ -108,49 +94,35 @@ Look up research groups and check university and lab websites for openings. In y
 
 ### What if I can’t volunteer or the labs are full?
 
-Ask about paid roles, for-credit options, and when teams recruit. A methods course, a supervised project, or an undergraduate thesis can help you build and demonstrate research skills. Ask the program office about prerequisites and arrangements for the undergraduate thesis before planning your course choices. Keep a short record of your contributions and the methods you learned. Getting hands-on experience can also help you decide whether you enjoy the work.
-
-[Accessing research experience]({{< relref "research-experience-access.md" >}}) · [UQAR psychology degree and course sequence](https://www.uqar.ca/programmes-domaines-detudes/baccalaureat-en-psychologie/)
+Ask about paid roles, for-credit options, and when teams recruit. A methods course, a supervised project, or an [undergraduate thesis](https://www.uqar.ca/programmes-domaines-detudes/baccalaureat-en-psychologie/) can help you build and demonstrate research skills. Ask the program office about prerequisites and arrangements for the undergraduate thesis before planning your course choices. Keep a short record of your contributions and the methods you learned. Getting hands-on experience can also help you decide whether you enjoy the work.
 
 ## Planning what comes next
 
 ### If I’m considering a doctorate in psychology, when should I start preparing?
 
-You can start exploring in your first year, even if you’re still deciding among clinical practice, research, and other career paths. Early in your degree, look into the paths that interest you and check their entry requirements. As you progress, find out which courses and experiences are relevant, and note application and scholarship deadlines. UQAR’s career guidance service can help you compare your options.
-
-[Preparing for psychology graduate applications]({{< relref "preparing-graduate-applications.md" >}}) · [UQAR services directory](https://www.uqar.ca/services/services-a-la-communaute-universitaire/)
+You can start exploring in your first year, even if you’re still deciding among clinical practice, research, and other career paths. Early in your degree, look into the paths that interest you and check their entry requirements. As you progress, find out which courses and experiences are relevant, and note application and scholarship deadlines. [UQAR’s career guidance service](https://www.uqar.ca/services/services-a-la-communaute-universitaire/) can help you compare your options.
 
 ### Can I apply for a doctorate after my bachelor’s? What is the difference between a PsyD and a PhD?
 
-Some Québec clinical doctorates, including UQAR’s PsyD in Rimouski, accept applications from students coming from a bachelor’s degree. A PsyD is a professional doctorate. In Québec, some PhD programs combine research and clinical training and also lead to eligibility for psychologist licensure. Other PhDs focus on research and may require a master’s. Pathways vary across Canada. If you want to practise, confirm the specific degree with the regulator in the province where you intend to work.
-
-[UQAR psychology doctorate](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Degrees leading to licensure in Québec](https://www.ordrepsy.qc.ca/fr/permis-psychologue-diplome-quebecois) · [Becoming a psychologist in Canada](https://cpa.ca/students/career/becomingapsychologist/)
+Some Québec clinical doctorates, including [UQAR’s PsyD in Rimouski](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/), accept applications from students coming from a bachelor’s degree. A PsyD is a professional doctorate. In Québec, some PhD programs combine research and clinical training and also lead to [eligibility for psychologist licensure](https://www.ordrepsy.qc.ca/fr/permis-psychologue-diplome-quebecois). Other PhDs focus on research and may require a master’s. [Pathways vary across Canada](https://cpa.ca/students/career/becomingapsychologist/). If you want to practise, confirm the specific degree with the regulator in the province where you intend to work.
 
 ### What does a doctorate in psychology involve?
 
-The structure varies by program. At UQAR, the **PsyD is designed as four years of full-time study**, including summer terms. The 120-credit program combines coursework, a supervised research project that leads to a doctoral essay, a practicum through the university psychology clinic, and two internships in practice settings in the third and fourth years. Students work on their doctoral essay throughout the program alongside coursework and supervised clinical training.
-
-[UQAR PsyD structure and course sequence (in French)](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/)
+The structure varies by program. At UQAR, the **PsyD is designed as four years of full-time study**, including summer terms. The [120-credit program](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) combines coursework, a supervised research project that leads to a doctoral essay, a practicum through the university psychology clinic, and two internships in practice settings in the third and fourth years. Students work on their doctoral essay throughout the program alongside coursework and supervised clinical training.
 
 ### What makes me eligible? What makes my application competitive?
 
-Eligibility means meeting the published minimum requirements. Selection compares eligible applications against the program’s criteria and available places. For each program, check required courses, minimum GPA, how to secure a research supervisor, what experiences count, reference requirements, and deadlines. UQAR’s PsyD requires, among other things, 42 credits of foundational psychology and acceptance by a research supervisor. UQAR also publishes whether the program is open to international applicants. If you studied outside Québec or are studying in Canada with international student status, ask the program how its rules apply to you. Course equivalency and eligibility based on applicant status are separate questions.
-
-[Official UQAR PsyD requirements](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Guide to requesting PsyD supervision with Professor Thériault]({{< relref "psyd-applicants.md" >}})
+Eligibility means meeting the published minimum requirements. Selection compares eligible applications against the program’s criteria and available places. For each program, check required courses, minimum GPA, how to secure a research supervisor, what experiences count, reference requirements, and deadlines. [UQAR’s PsyD](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) requires, among other things, 42 credits of foundational psychology and acceptance by a research supervisor. UQAR also publishes whether the program is open to international applicants. If you studied outside Québec or are studying in Canada with international student status, ask the program how its rules apply to you. Course equivalency and eligibility based on applicant status are separate questions.
 
 ### Can research experience in a related field count?
 
 Yes. Experience in social work, health sciences, psychosociology, sociology, or education can be relevant. UQAR’s PsyD considers research experience when reviewing applications. To explain what you bring, describe the research question, your role, and what you learned to do. For example, in a social work project you might have conducted interviews, coded responses, or helped analyze data. Explain how those skills could help you do research in psychology.
 
-The admissions committee evaluates each experience against the program’s criteria. The psychology prerequisites still apply.
-
-[UQAR PsyD selection criteria (in French)](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [Accessing research experience]({{< relref "research-experience-access.md" >}})
+The admissions committee evaluates each experience against the [program’s criteria](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/). The psychology prerequisites still apply.
 
 ### Who should I ask for recommendation letters, and when?
 
-The number of letters and who can write them vary by program or scholarship. For example, McGill asks for three letters for its psychology PhD. UQAR’s PsyD asks for two letters, submitted directly by the referees using the official form. Proof that a supervisor has agreed to supervise you is a separate document. Your proposed doctoral essay supervisor or co-supervisor cannot write either letter.
-
-[UQAR PsyD application documents](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) · [McGill psychology PhD admissions](https://www.mcgill.ca/psychology/graduate/prospective-students/admission-requirements-procedures)
+The number of letters and who can write them vary by program or scholarship. For example, [McGill](https://www.mcgill.ca/psychology/graduate/prospective-students/admission-requirements-procedures) asks for three letters for its psychology PhD. [UQAR’s PsyD](https://www.uqar.ca/programmes-domaines-detudes/doctorat-en-psychologie-cheminement-professionnel/) asks for two letters, submitted directly by the referees using the official form. Proof that a supervisor has agreed to supervise you is a separate document. Your proposed doctoral essay supervisor or co-supervisor cannot write either letter.
 
 - **Starting in your first year**, create opportunities for people to see your work. Talk through an assignment during office hours, ask for feedback, or take part in a supervised project. A course, relevant job, or community role may also give someone a chance to see your skills, depending on the application criteria.
 - **During your degree**, think of three or four people who can describe your work using specific examples, then check which of them meet the criteria. Keep a short record of your work and contributions so you can remind them what you did.

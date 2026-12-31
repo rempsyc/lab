@@ -36,5 +36,3 @@ La recherche dépend de ressources, notamment pour rémunérer les personnes par
 Choisissez un petit projet et rendez-le concret : reproduire une analyse à partir d’un jeu de données ouvert, rédiger un court rapport avec R Markdown ou Quarto, créer une visualisation ou un tableau de bord simple, formuler une question de recherche ou repérer une possibilité de financement et en étudier les exigences. Partager vos progrès avec des pairs dans la [Communauté SAGE](../communaute/) peut rendre l’apprentissage plus utile et plus agréable.
 
 Ces compétences sont des objectifs, et non une liste de conditions ni une promesse de poste en recherche. Elles aident à contribuer de façon significative et facilitent l’arrimage entre une possibilité et le temps, la préparation, l’encadrement et le financement disponibles.
-
-[Découvrez les possibilités de recherche actuelles](../nous-joindre/).

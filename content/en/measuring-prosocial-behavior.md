@@ -14,8 +14,6 @@ lastmod: 2026-11-19
 
 **A measure is a sample of behavior or experience under particular conditions.** Choose it for the claim you want to test. A questionnaire about concern, an intention to volunteer, and completed volunteer work are different outcomes.
 
-This primer is a methods guide for the SAGE Lab. Use it alongside the [field overview](/concepts/prosocial-behavior/) and [altruism primer](/concepts/altruism/).
-
 ## Specify the target before the instrument
 
 Record the intended beneficiary, the actor’s available options and resources, the opportunity to act, actual costs, and the outcome of interest. Decide whether the claim concerns a state, a decision, a repeated pattern, an intervention effect, or an underlying motive.
@@ -66,5 +64,3 @@ For an intervention, an immediate task tests an immediate outcome. Persistence r
 - **Cox (2004):** experimental contrasts that clarify the interpretation of trust and reciprocity.
 - **Galizzi and Navarro-Martinez (2019), with Wang and Navarro-Martinez (2023):** contrasting evidence about lab–field prediction and aggregation.
 - **Hofmann et al. (2014):** an example of repeated assessment outside the laboratory.
-
-[Next: persons and situations](/concepts/persons-and-situations/) · [Important concepts](/concepts/)

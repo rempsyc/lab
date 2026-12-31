@@ -13,9 +13,9 @@ share: false
 
 ## Lire rapidement pour saisir l’essentiel
 
-Commencez par le titre, les intertitres et les premières lignes. Ensuite, repérez les mots qui portent les idées principales. Vous pouvez sauter d’une section à l’autre et passer par-dessus des déterminants comme « le » ou « un » à cette première lecture. Par exemple, « sommeil », « étudiants » et « résultats aux examens » donnent vite une idée du sujet. Des concepts associés peuvent s’activer les uns les autres, comme l’illustrent les travaux sur l’amorçage sémantique.
+Commencez par le titre, les intertitres et les premières lignes. Ensuite, [repérez les mots](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) qui portent les idées principales. Vous pouvez sauter d’une section à l’autre et passer par-dessus des déterminants comme « le » ou « un » à cette première lecture. Par exemple, « sommeil », « étudiants » et « résultats aux examens » donnent vite une idée du sujet. Des concepts associés peuvent s’activer les uns les autres, comme l’illustrent les travaux sur l’[amorçage sémantique](https://doi.org/10.1111/cogs.12007).
 
-Une fois le passage pertinent repéré, ralentissez pour vérifier ce que l’auteur affirme. Un mot comme « pas » ou « seulement » peut changer le sens. [Synthèse sur la lecture rapide et le survol](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) · [Recherche sur l’amorçage sémantique](https://doi.org/10.1111/cogs.12007)
+Une fois le passage pertinent repéré, ralentissez pour vérifier ce que l’auteur affirme. Un mot comme « pas » ou « seulement » peut changer le sens.
 
 ## Raccourcis clavier
 

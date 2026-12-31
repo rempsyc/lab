@@ -14,8 +14,6 @@ lastmod: 2026-11-19
 
 **Une mesure échantillonne un comportement ou une expérience dans certaines conditions.** La choisir en fonction de l’affirmation à tester. Un questionnaire sur la sollicitude, une intention de faire du bénévolat et du bénévolat accompli sont des résultats distincts.
 
-Cette fiche méthodologique du Labo SAGE complète l’[aperçu du domaine](/fr/concepts/comportement-prosocial/) et la [fiche sur l’altruisme](/fr/concepts/altruisme/).
-
 ## Définir la cible avant l’instrument
 
 Préciser le bénéficiaire, les options et les ressources disponibles, l’occasion d’agir, les coûts réels et le résultat visé. Déterminer si l’affirmation porte sur un état, une décision, un profil répété, un effet d’intervention ou une motivation sous-jacente.
@@ -66,5 +64,3 @@ Une tâche immédiate après une intervention évalue un résultat immédiat. La
 - **Cox (2004) :** des contrastes expérimentaux pour interpréter la confiance et la réciprocité.
 - **Galizzi et Navarro-Martinez (2019), puis Wang et Navarro-Martinez (2023) :** des résultats contrastés sur la prédiction laboratoire–terrain et l’agrégation.
 - **Hofmann et ses collègues (2014) :** un exemple d’évaluation répétée hors laboratoire.
-
-[Suite : personnes et situations](/fr/concepts/personnes-et-situations/) · [Concepts importants](/fr/concepts/)

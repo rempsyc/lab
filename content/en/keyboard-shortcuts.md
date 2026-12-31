@@ -68,27 +68,25 @@ See the [Chrome shortcut reference](https://support.google.com/chrome/answer/157
 
 ## Format text in Word and OneNote
 
-These shortcuts are for the Windows desktop apps. Bold, italics, and underline also work in many other rich-text editors. Paragraph and heading shortcuts can differ between apps. If you use Word in French, see the [French version of this guide](../fr/raccourcis-clavier/#mettre-en-forme-le-texte-dans-word-et-onenote).
+[These shortcuts](https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word) are for the Windows desktop apps. Bold, italics, and underline also work in many other rich-text editors. Paragraph and heading shortcuts can differ between apps. If you use Word in French, see the [French version of this guide](../fr/raccourcis-clavier/#mettre-en-forme-le-texte-dans-word-et-onenote).
 
 | Shortcut | What it does |
 | --- | --- |
 | **Ctrl + B** | Toggle bold. |
 | **Ctrl + I** | Toggle italics. |
 | **Ctrl + U** | Toggle underline. |
-| **Ctrl + Alt + H** | Apply or remove highlighting on selected text. |
+| **Ctrl + Alt + H** | Apply or remove [highlighting](https://office-watch.com/2022/fast-highlighting-two-shortcuts-word/) on selected text. |
 | **Ctrl + L** / **Ctrl + E** / **Ctrl + R** | Align a paragraph left, centre it, or align it right in Word. |
 | **Ctrl + Alt + 1** / **Ctrl + Alt + 2** / **Ctrl + Alt + 3** | Apply the Heading 1, Heading 2, or Heading 3 style. |
 | **Tab** / **Shift + Tab** | Move a bullet one level deeper or back up a level. Place the cursor at the start of the list item. In Word, this depends on the AutoFormat setting for indents with tabs and backspaces. |
-
-[Word shortcuts](https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word)undefined · [Highlighting in Word](https://office-watch.com/2022/fast-highlighting-two-shortcuts-word/).
 
 ### OneNote shortcuts and calculations {#onenote}
 
 | Shortcut or input | What it does |
 | --- | --- |
 | **Ctrl + -** (hyphen) | Apply or remove strikethrough. In Word, use **Strikethrough** on the **Home** tab. |
-| **Ctrl + 1** | Add a To Do checkbox. Repeat the shortcut to mark the item done or clear the tag. You can also click the box to check or uncheck it. |
-| **Expression + `=`, then Space** | Calculate directly in your notes in OneNote for Windows. Type the expression and equals sign with no spaces, then press **Space** to insert the answer. |
+| **Ctrl + 1** | Add a [To Do checkbox](https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote). Repeat the shortcut to mark the item done or clear the tag. You can also click the box to check or uncheck it. |
+| **Expression + `=`, then Space** | [Calculate directly in your notes](https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/insert-and-calculate-simple-math-equations-in-onenote) in OneNote for Windows. Type the expression and equals sign with no spaces, then press **Space** to insert the answer. |
 
 **How I track my time.** I jot down start and end times as decimal hours. For example, 10.5 is 10:30. I subtract each end time from its start time, so the negative result shows time spent and `-5` means five hours. I also keep a separate subtotal for entries I label PQO.
 
@@ -97,21 +95,17 @@ These shortcuts are for the Windows desktop apps. Bold, italics, and underline a
 | 2026-12-04 | Type `10-10.5+11-15.5=` → `-5` | Type `10-10.5=` → `-0.5` |
 | 2026-12-03 | Type `9.5-12.5+14.5-17+20-22=` → `-7.5` | Type `9.5-10+19.5-22=` → `-3` |
 
-[OneNote shortcuts](https://support.microsoft.com/en-us/accessibility/onenote/keyboard-shortcuts-in-onenote) · [Calculate in OneNote](https://support.microsoft.com/en-us/onenote/onenote-help-and-learning/insert-and-calculate-simple-math-equations-in-onenote).
-
 ## Google Docs shortcuts
 
 | Shortcut | What it does |
 | --- | --- |
 | **Alt + /** | Open the Tool finder to search Google Docs commands. On a Mac, press **Option + /**. |
 
-Select the text you want to format, then press **Alt + /** and type a color or font name. For example, typing *Yellow* brings up options such as **Text Color: Yellow** and **Highlight Color: Yellow**, along with other shades. Use the **Down Arrow** to choose the command and **Enter** to apply it.
-
-[Google’s guide to the Tool finder](https://support.google.com/docs/answer/13466905?hl=en)
+Select the text you want to format, then press **[Alt + /](https://support.google.com/docs/answer/13466905?hl=en)** and type a color or font name. For example, typing *Yellow* brings up options such as **Text Color: Yellow** and **Highlight Color: Yellow**, along with other shades. Use the **Down Arrow** to choose the command and **Enter** to apply it.
 
 ## Gmail shortcuts
 
-In Gmail on a computer, go to **Settings → See all settings → General**. Scroll to **Keyboard shortcuts**, select **Keyboard shortcuts on**, then click **Save Changes** at the bottom. Use the single-key shortcuts while reading a conversation or selecting messages, outside the message composer and search field.
+In [Gmail on a computer](https://support.google.com/mail/answer/6594?hl=en), go to **Settings → See all settings → General**. Scroll to **Keyboard shortcuts**, select **Keyboard shortcuts on**, then click **Save Changes** at the bottom. Use the single-key shortcuts while reading a conversation or selecting messages, outside the message composer and search field.
 
 | Shortcut | What it does |
 | --- | --- |
@@ -121,13 +115,11 @@ In Gmail on a computer, go to **Settings → See all settings → General**. Scr
 | **#** (**Shift + 3** on a US keyboard) | Move the open or selected conversation to the Trash. Use the key combination that types **#** on your keyboard. |
 | **Z** | Undo the last action, such as moving or deleting a conversation. |
 
-**Print an email.** Open the conversation and click the **Print all** icon at the top right to get a print-friendly view of the whole thread. To print just one message, use that message’s **More → Print** menu. **Ctrl + P** on the Gmail page opens the browser’s print dialog for that page.
-
-[Gmail keyboard shortcuts](https://support.google.com/mail/answer/6594?hl=en) · [Print Gmail messages](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=en).
+**[Print an email](https://support.google.com/mail/answer/8255?co=GENIE.Platform%3DDesktop&hl=en).** Open the conversation and click the **Print all** icon at the top right to get a print-friendly view of the whole thread. To print just one message, use that message’s **More → Print** menu. **Ctrl + P** on the Gmail page opens the browser’s print dialog for that page.
 
 ## Outlook shortcuts
 
-These are for classic Outlook on Windows. **Ctrl + N** follows the view you’re in.
+These are for [classic Outlook on Windows](https://support.microsoft.com/en-us/accessibility/outlook/keyboard-shortcuts-for-outlook). **Ctrl + N** follows the view you’re in.
 
 | Shortcut | Where | What it does |
 | --- | --- | --- |
@@ -138,11 +130,9 @@ These are for classic Outlook on Windows. **Ctrl + N** follows the view you’re
 
 **Turn an email into a calendar event.** I use this all the time when a conversation turns into something I need to schedule. I assigned **Ctrl + Shift + 1** to a [Quick Step](https://support.microsoft.com/en-us/outlook/mail/automate-common-or-repetitive-tasks-with-quick-steps-in-outlook) in **Home → Quick Steps** that creates an appointment with the text of the message. I select the email, run the shortcut, set the date and time, and add anyone I need to invite. The subject and context are already there.
 
-[Outlook keyboard shortcuts](https://support.microsoft.com/en-us/accessibility/outlook/keyboard-shortcuts-for-outlook).
-
 ## YouTube shortcuts
 
-Use these on a YouTube video page when you’re outside a search box or comment field.
+Use these on a [YouTube video page](https://support.google.com/youtube/answer/7631406?hl=en) when you’re outside a search box or comment field.
 
 | Shortcut | What it does |
 | --- | --- |
@@ -150,5 +140,3 @@ Use these on a YouTube video page when you’re outside a search box or comment 
 | **J** / **L** | Jump back or forward 10 seconds. Handy for replaying a sentence in a lecture or skipping ahead in a tutorial. |
 | **←** / **→** | Jump back or forward 5 seconds when the playback bar has focus. |
 | **F** | Enter or exit full screen for the video. **Esc** also exits video full screen. |
-
-[See YouTube’s keyboard shortcut reference](https://support.google.com/youtube/answer/7631406?hl=en).

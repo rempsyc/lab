@@ -18,8 +18,6 @@ A SAGE Lab concept primer for onboarding, study design, and discussion.
 
 Updated November 19, 2026.
 
-[Browse all concept primers](/concepts/)
-
 ## Definition and neighboring concepts
 
 **Psychological altruism** is motivation whose ultimate goal is to improve another person’s welfare. Feeling good afterward does not, by itself, show that feeling good was the goal. **Prosocial behavior** is the broader category of actions intended to benefit others; those actions can have altruistic, self-interested, or mixed motives. This distinction follows the motivational approach developed by [Batson and colleagues](https://doi.org/10.1037/0022-3514.40.2.290).
@@ -114,11 +112,6 @@ Start with the first three for motivation, individual differences, and situation
 8. **Nowak, M. A. (2006).** [Five rules for the evolution of cooperation.](https://doi.org/10.1126/science.1133755) *Science, 314*, 1560–1563. Evolutionary mechanisms.
 9. **Murphy, R. O., Ackermann, K. A., and Handgraaf, M. J. J. (2011).** [Measuring social value orientation.](https://ryanomurphy.com/resources/Murphy-Ackermann-Handgraaf-2011.pdf) *Judgment and Decision Making, 6*, 771–781. Allocation-preference measurement.
 
-
-
 ## Our proposed robust prosociality framework
 
 The [robust prosociality introduction](/concepts/robust-prosociality/) extends the question from why people help to when beneficial helping remains dependable and adapts to changing needs. The framework remains provisional; dependable behaviour alone does not establish altruistic motivation.
-
-
-For the wider field, start with [the science of prosocial behavior](/concepts/prosocial-behavior/). For study design, see [measurement](/concepts/measuring-prosocial-behavior/) and [the intention–action gap](/concepts/intention-to-action/).

@@ -41,9 +41,3 @@ La [Communauté SAGE](../communaute/) en préparation propose une autre façon d
 Mon objectif est d’accueillir chaleureusement l’intérêt des personnes tout en étant précis sur mes engagements, afin que la participation à la communauté et les possibilités de recherche puissent chacune être enrichissantes selon les conditions réellement offertes.
 
 — Professeur Rémi Thériault
-
-[Découvrir les façons de se joindre au labo SAGE](../nous-joindre/).
-
-Vous préparez une proposition de projet ? L’[arbre de décision des projets étudiants]({{< relref "choisir-projet-etudiant.md" >}}) relie les objectifs, les données et les ressources à la discussion finale sur la capacité.
-
-Vous cherchez des possibilités au-delà d’un laboratoire ? Consultez [Accéder à une expérience de recherche]({{< relref "acces-experience-recherche.md" >}}) : le défi collectif, les rôles à distance et les solutions à explorer.

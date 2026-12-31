@@ -62,8 +62,3 @@ This is a candidate test, not an established finding. Whether the account adds e
 *Robust prosociality* takes a broad view of beneficial behaviour, which can involve altruistic, self-interested, or mixed motives. The framework asks when helping remains dependable and effective; claims about its underlying motivation require separate evidence.
 
 The framework remains a proposal. We have not established a validated scale, a universal moral trait, or the novelty of the term or model.
-
-[Read the altruism primer](/concepts/altruism/) · [Browse important concepts](/concepts/)
-
-
-The [field overview](/concepts/prosocial-behavior/), [measurement guide](/concepts/measuring-prosocial-behavior/), and [intention–action primer](/concepts/intention-to-action/) provide foundations for evaluating this proposed framework.

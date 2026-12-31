@@ -40,5 +40,3 @@ Confirmez l’adéquation et la capacité d’encadrement, l’éthique, le cale
 ## Préparer la discussion sur le projet
 
 Apportez une courte proposition précisant votre question, le résultat visé, les ressources disponibles, votre rôle et vos disponibilités réalistes. Repérez l’aide nécessaire, les coûts prévisibles et la prochaine décision. Nous pourrons ensuite convenir d’une contribution délimitée ou discuter de la place d’un nouveau projet.
-
-Le [guide d’accueil des auxiliaires]({{< relref "accueil-auxiliaires.md" >}}) propose le parcours de lecture général. Le [guide des compétences]({{< relref "competences-recherche.md" >}}) aide à choisir les apprentissages, tandis que la [Communauté SAGE]({{< relref "communaute.md" >}}) offre des échanges entre pairs. Le [jardin d’idées](https://rempsyc.github.io/research-ideas/) reste une archive facultative pour trouver de l’inspiration, plutôt qu’une liste de projets approuvés.

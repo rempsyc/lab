@@ -59,10 +59,6 @@ The [altruism primer](/concepts/altruism/) introduces classic time-pressure, bys
 
 Current questions include how measures generalize, which interventions change actual behavior, how concern extends across recipients, and whether benefits persist when support or incentives change. Brief interventions can test immediate mechanisms. Durability needs follow-up; transfer needs different tasks or recipients.
 
-## Reading path
+## Essential reading
 
-Start with [measurement](/concepts/measuring-prosocial-behavior/), then [persons and situations](/concepts/persons-and-situations/), [empathy and compassion](/concepts/empathy-and-compassion/), and [intention to action](/concepts/intention-to-action/). Return to [robust prosociality](/concepts/robust-prosociality/) to examine the lab’s proposed synthesis.
-
-**Essential reading:** Pfattheicher et al. for definitions; Keltner et al. for SAVE; Erlandsson and Dickert for decision mechanisms. The linked works are starting syntheses, not a complete syllabus.
-
-[Browse important concepts](/concepts/)
+Pfattheicher et al. for definitions; Keltner et al. for SAVE; Erlandsson and Dickert for decision mechanisms. The linked works are starting syntheses, not a complete syllabus.

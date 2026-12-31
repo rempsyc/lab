@@ -13,9 +13,9 @@ Being a **power user** is about reducing friction. I look for small steps I repe
 
 ## Speed reading for the gist
 
-Start with the title, headings, and opening lines. Then scan for the words that carry the main ideas. You can jump between sections and skip words such as “the” or “a” on this first pass. For example, “sleep,” “students,” and “exam scores” quickly bring the topic to mind. Related concepts can cue one another, an idea from research on semantic priming.
+Start with the title, headings, and opening lines. Then [scan for the words](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) that carry the main ideas. You can jump between sections and skip words such as “the” or “a” on this first pass. For example, “sleep,” “students,” and “exam scores” quickly bring the topic to mind. Related concepts can cue one another, an idea from research on [semantic priming](https://doi.org/10.1111/cogs.12007).
 
-Once you’ve found the passage you need, slow down to check what the author actually claims. A word like “not” or “only” can change the meaning. [Research review on speed reading and skimming](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) · [Research on semantic priming](https://doi.org/10.1111/cogs.12007)
+Once you’ve found the passage you need, slow down to check what the author actually claims. A word like “not” or “only” can change the meaning.
 
 ## Keyboard shortcuts
 

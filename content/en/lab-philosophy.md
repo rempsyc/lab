@@ -110,5 +110,3 @@ To navigate academic writing and career growth with clarity and purpose, we reco
   A comprehensive resource for navigating the academic profession, offering practical advice on grant writing, publishing, teaching, research ethics, and career development.
 
 By combining rigorous quality controls, deliberate skill building, efficient personal habits, deep focus, and sustainable writing practices, we aim to build a research environment where both science and researchers thrive.
-
-[Explore current research projects](../projects/) or read about [skills for research at the SAGE Lab](../research-skills/). New research assistants can follow the [onboarding reading checklist]({{< relref "ra-onboarding.md" >}}).

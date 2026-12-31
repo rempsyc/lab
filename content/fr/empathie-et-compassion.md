@@ -67,5 +67,3 @@ Formuler une prédiction réfutable : « cette pratique modifie la sollicitude d
 Pour relier l’étude à la [prosocialité robuste](/fr/concepts/prosocialite-robuste/), ajouter le suivi, la variation des bénéficiaires ou la difficulté nécessaire à l’affirmation visée.
 
 **Lectures essentielles :** Singer et Klimecki pour les distinctions; Goetz et ses collègues pour la théorie; Weng et ses collègues et Böckler et ses collègues pour les études de formation; Kreplin et ses collègues pour les limites méthodologiques.
-
-[Suite : de l’intention à l’action](/fr/concepts/intention-et-action/) · [Concepts importants](/fr/concepts/)

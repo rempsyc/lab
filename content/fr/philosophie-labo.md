@@ -110,5 +110,3 @@ Pour aborder la rédaction scientifique et le développement de carrière avec c
   Un guide complet pour naviguer dans la profession académique, offrant des conseils sur la demande de subventions, la publication, l'enseignement, l'éthique de recherche et l'avancement de carrière.
 
 En combinant contrôle de qualité rigoureux, développement ciblé des compétences, habitudes personnelles efficaces, concentration profonde et pratiques de rédaction durables, nous visons à créer un environnement de recherche où la science et les chercheurs s'épanouissent pleinement.
-
-[Découvrir les projets de recherche en cours](../projets/) ou consulter les [compétences en recherche au labo SAGE](../competences-recherche/). Les nouveaux auxiliaires peuvent suivre le [parcours de lecture d’accueil]({{< relref "accueil-auxiliaires.md" >}}).
