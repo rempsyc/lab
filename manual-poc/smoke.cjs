@@ -22,6 +22,13 @@ async function check() {
         if (primer) {
           assert.equal(await page.locator('a.nav-link[href="' + route + '"]').count(), 0);
           await page.goto(origin + (fr ? '/fr/recherche/' : '/research/'));
+          const links = page.locator('main a[href^="' + route + '"]');
+          assert.equal(await links.count(), 4);
+          assert.equal(await page.locator('main a[href*="/concepts/"]').count(), 0);
+          assert.ok(await links.first().evaluate(a => a.closest('p').previousElementSibling.matches('h2')));
+          for (const href of await links.evaluateAll(as => as.map(a => a.href))) {
+            assert.equal((await page.request.get(href)).status(), 200);
+          }
         }
         const entry = page.locator((primer ? 'main a' : 'a.nav-link') + '[href="' + route + '"]').first();
         const [book] = await Promise.all([page.waitForEvent('popup'), entry.click()]);
@@ -30,6 +37,11 @@ async function check() {
         assert.ok(await page.locator('a[href="https://github.com/rempsyc/lab"]').first()
           .evaluate(a => a.target === '_blank' && a.relList.contains('noopener')));
         const former = fr ? '/fr/manuel/' : '/manual/';
+        const oldChapter = primer ? (fr ? 'concepts/altruisme' : 'concepts/altruism')
+                                  : (fr ? 'philosophie-labo' : 'lab-philosophy');
+        const suffix = '?from=bookmark#quarto-document-content';
+        await page.goto(origin + (fr ? '/fr/' : '/') + oldChapter + '/' + suffix);
+        await page.waitForURL(origin + route + oldChapter.split('/').pop() + '.html' + suffix);
         await page.goto(origin + (primer ? former + 'concepts.html' : fr ? '/fr/guide-labo/' : '/lab-manual/'));
         await page.waitForURL(origin + route);
         if (primer) {
@@ -46,17 +58,24 @@ async function check() {
       }
       assert.equal(await page.locator('main section.level2').count(), 0);
       const reading = page.locator('main p a');
-      assert.equal(await reading.count(), split && !primer ? 1 : 0);
+      assert.equal(await reading.count(), split && !primer ? 2 : 0);
       if (split && !primer) {
-        assert.equal(await reading.evaluate(a => a.href), origin + (route.startsWith('/fr/') ? '/fr/precis/' : '/primer/'));
-        assert.equal(await reading.getAttribute('target'), '_blank');
+        assert.equal(await reading.last().evaluate(a => a.href), origin + (route.startsWith('/fr/') ? '/fr/precis/' : '/primer/'));
+        assert.equal(await reading.last().getAttribute('target'), '_blank');
+        assert.ok(await reading.last().evaluate(a => !!(a.compareDocumentPosition(document.querySelector('.actions')) & Node.DOCUMENT_POSITION_FOLLOWING)));
+        assert.notEqual(await reading.first().getAttribute('target'), '_blank');
       }
       assert.ok(await page.locator('#sec-manual > p').count() >= 3);
       const chapters = await page.locator('a.sidebar-link:has(.chapter-title)').evaluateAll(as => as.map(a => a.href));
       assert.equal(chapters.length, primer ? 8 : split ? 18 : 27);
+      if (split && !primer) {
+        await reading.first().click();
+        assert.equal(page.url().split('#')[0], chapters[0]);
+      }
       for (const url of [origin + route, ...chapters]) {
         await page.setViewportSize({width: 1340, height: 870});
         assert.equal((await page.goto(url)).status(), 200);
+        if (integrated) assert.equal(await page.locator('main[data-pagefind-body]').count(), 1, url);
         assert.equal(await page.locator('main h1:visible').count(), 1, url);
         assert.ok(await page.locator('img').evaluateAll(imgs => imgs.every(i =>
           i.src === 'https://www.computerhope.com/issues/pictures/fingers.jpg' || i.naturalWidth > 0)), url);

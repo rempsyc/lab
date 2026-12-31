@@ -1,7 +1,8 @@
 """Install the verified Quarto output into a freshly rendered Hugo site."""
+from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 import json
 import os
 import re
@@ -69,7 +70,28 @@ def check_books(site, pages, routes, primer=False):
                 raise ValueError(f"Broken anchor on {path.name}: {ref}")
 
 
-def install(site, public, pages, routes, canonical, previous_routes=None):
+def preserve_headings(old, destination):
+    """Keep bookmarks where Hugo and Quarto slugify the same heading differently."""
+    def normalized(value):
+        return re.sub(r"^\d+-", "", re.sub("-+", "-", value.replace(".", "")).strip("-"))
+
+    original = old.read_text(encoding="utf8")
+    html = destination.read_text(encoding="utf8")
+    sections = re.findall(r'<section id="([^"]+)"', html)
+    result = html
+    for anchor in re.findall(r'<h[2-6] id=["\x27]?([^"\x27 >]+)', original):
+        if f'id="{anchor}"' in html:
+            continue
+        matches = [s for s in sections if normalized(s) == normalized(anchor)]
+        if len(matches) == 1:
+            marker = f'<section id="{matches[0]}"'
+            pos = result.index(">", result.index(marker)) + 1
+            result = result[:pos] + f'<span id="{escape(anchor)}"></span>' + result[pos:]
+    if result != html:
+        destination.write_text(result, encoding="utf8")
+
+
+def install(site, public, pages, routes, canonical, redirects, previous_routes=None):
     primer = previous_routes is not None
     check_books(site, pages, routes, primer)
     (public / "downloads").mkdir(exist_ok=True)
@@ -86,39 +108,61 @@ def install(site, public, pages, routes, canonical, previous_routes=None):
                         public / "downloads" / f"sage-lab-manual-{lang}.pdf")
         for key, (slug, title, *_) in pages[lang].items():
             old = public / canonical[lang][slug].strip("/") / "index.html"
-            original = old.read_text(encoding="utf8")
             target = public / route
-            if key == "lab-manual":
-                relative = Path(os.path.relpath(target, old.parent)).as_posix() + "/"
-                # The two index routes are aliases. Keep chapter pages and their
-                # fragment IDs available for bookmarks and direct references.
-                result = (f'<!doctype html><html lang="{lang}"><meta charset="utf-8">'
-                          f'<title>{title}</title><link rel="canonical" href="{relative}">'
-                          f'<meta http-equiv="refresh" content="0;url={relative}">'
-                          f'<a href="{relative}">{title}</a></html>')
-            else:
-                # Retire generated files left by an earlier incremental build.
-                (target / (slug + ".pdf")).unlink(missing_ok=True)
-                relative = Path(os.path.relpath(target / (slug + ".html"), old.parent)).as_posix()
-                label = "Lire dans le guide du labo" if lang == "fr" else "Read in the Lab Manual"
-                if primer:
-                    destination = target if key == "concept-primers" else target / (slug + ".html")
-                    suffix = "/" if key == "concept-primers" else ""
-                    relative = Path(os.path.relpath(destination, old.parent)).as_posix() + suffix
-                    label = "Lire dans Pourquoi aidons-nous?" if lang == "fr" else "Read in Why We Help"
-                    # Preserve bookmarks from the former combined Quarto edition.
-                    former = public / previous_routes[lang] / (slug + ".html")
-                    url = Path(os.path.relpath(destination, former.parent)).as_posix() + suffix
-                    former.write_text(
-                        f'<!doctype html><html lang="{lang}"><meta charset="utf-8">'
-                        f'<title>{title}</title><link rel="canonical" href="{url}">'
-                        f'<script>location.replace("{url}"+location.search+location.hash)</script>'
-                        f'<meta http-equiv="refresh" content="0;url={url}">'
-                        f'<a href="{url}">{title}</a></html>', encoding="utf8")
-                result, count = re.subn(r'(<main\b[^>]*>)',
-                    lambda m: m[1] + f'<p data-pagefind-ignore><a class="underline" href="{relative}">{label} →</a></p>',
-                    original, count=1)
-                if not count:
-                    raise ValueError(f"No main element in {old}")
-            old.write_text(result, encoding="utf8")
+            overview = key in ("lab-manual", "concept-primers")
+            destination = target if overview else target / (slug + ".html")
+            document = target / "index.html" if overview else destination
+            if not document.is_file():
+                raise ValueError(f"Missing redirect destination: {destination}")
+            # The Hugo site uses opt-in Pagefind indexing. Index the book text
+            # at its new address, leaving sidebars and navigation out.
+            html = document.read_text(encoding="utf8")
+            if '<main ' not in html:
+                raise ValueError(f"No main content in {document}")
+            document.write_text(html.replace('<main ', '<main data-pagefind-body ', 1)
+                                .replace('<nav class="actions"', '<nav data-pagefind-ignore class="actions"'),
+                                encoding="utf8")
+            (target / (slug + ".pdf")).unlink(missing_ok=True)
+            if not overview:
+                preserve_headings(old, destination)
+            sources = [old]
+            if primer:
+                sources.append(public / previous_routes[lang] / (slug + ".html"))
+            for source in sources:
+                path = "/" + source.relative_to(public).as_posix().removesuffix("index.html")
+                redirects[path] = "/" + destination.relative_to(public).as_posix() + ("/" if overview else "")
+                url = Path(os.path.relpath(destination, source.parent)).as_posix() + ("/" if overview else "")
+                source.write_text(
+                    f'<!doctype html><html lang="{lang}"><meta charset="utf-8">'
+                    f'<title>{escape(title)}</title><link rel="canonical" href="{url}">'
+                    f'<script>location.replace("{url}"+location.search+location.hash)</script>'
+                    f'<meta http-equiv="refresh" content="0;url={url}">'
+                    f'<a href="{url}">{escape(title)}</a></html>', encoding="utf8")
         print(f"Installed /{route}/ and verified {len(pages[lang])} legacy routes")
+
+
+def update_links(public, redirects):
+    """Point Hugo's generated and authored links directly at the books."""
+    anchor = re.compile(r'(<a\b[^>]*?\shref\s*=\s*["\x27]?)([^"\'\s>]+)', re.I)
+    for file in public.rglob("*.html"):
+        path = "/" + file.relative_to(public).as_posix().removesuffix("index.html")
+        if path in redirects:
+            continue
+        html = file.read_text(encoding="utf8")
+
+        def replace(match):
+            href = match[2]
+            if href.startswith(("#", "mailto:", "tel:")):
+                return match[0]
+            url = urlsplit(urljoin("https://labosage.com" + path, href))
+            if url.hostname not in ("labosage.com", "www.labosage.com"):
+                return match[0]
+            old = url.path.removesuffix("index.html")
+            target = redirects.get(old) or redirects.get(old + "/")
+            if not target:
+                return match[0]
+            return match[1] + url._replace(scheme="", netloc="", path=target).geturl()
+
+        result = anchor.sub(replace, html)
+        if result != html:
+            file.write_text(result, encoding="utf8")

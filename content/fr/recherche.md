@@ -13,8 +13,6 @@ share: false
 
 SAGE cherche à comprendre comment les sciences psychologiques peuvent favoriser le changement prosocial, soutenir le bien-être individuel et renforcer les connaissances sur lesquelles reposent ces efforts. Notre ambition centrale est de développer une science de la **prosocialité robuste** : des changements dans l’empathie, la bienveillance, la coopération et la cohésion sociale qui persistent dans le temps et se généralisent à différents contextes, populations et indicateurs. Inspirés par les traditions contemplatives et les théories du soi et de l’identité sociale, nos travaux s’articulent autour de trois programmes de recherche interreliés. [Découvrez nos projets en cours](../projets/) pour voir comment ces axes prennent forme concrètement.
 
-Pour découvrir ce que la recherche nous apprend sur l’empathie, l’altruisme et le passage de l’intention à l’action, lisez notre précis [*Pourquoi aidons-nous?*](/fr/precis/).
-
 ## Prosocialité robuste, identité et vie collective {#prosocialite}
 
 {{< research_image src="media/research/prosociality.jpg" alt="Un groupe diversifié réunissant les poings en cercle" >}}
@@ -55,9 +53,8 @@ Le [Jardin d’idées](https://rempsyc.github.io/research-ideas/) rassemble des 
 
 Les frontières entre ces programmes sont volontairement perméables : plusieurs de nos questions les plus prometteuses relient le bien-être individuel, les relations avec autrui, la vie collective et les méthodes employées pour les étudier.
 
-
 ## Concepts importants
 
-Nos [fiches conceptuelles](/fr/concepts/) présentent les définitions, les déterminants, les théories et les mesures qui éclairent nos recherches, notamment [l’altruisme](/fr/concepts/altruisme/). Nous présentons également notre [cadre proposé de prosocialité robuste](/fr/concepts/prosocialite-robuste/), dont le modèle explicatif reste en développement.
+Notre précis [*Pourquoi aidons-nous?*](/fr/precis/) explore ce qui nous pousse à aider les autres et pourquoi nos bonnes intentions ne se traduisent pas toujours en gestes. Le chapitre sur [l’altruisme](/fr/precis/altruisme.html) pose une question simple. Comment savoir si une personne cherche avant tout à faire du bien à quelqu’un d’autre?
 
-Notre [fiche sur le bien-être et la prosocialité](/fr/concepts/bien-etre-et-prosocialite/) relie deux de ces axes en examinant quand le bien-être encourage l’aide et quand le fait d’aider soutient le bien-être.
+Le chapitre sur [le bien-être et la prosocialité](/fr/precis/bien-etre-et-prosocialite.html) examine quand le fait de se sentir mieux encourage l’entraide et quand l’entraide favorise le bien-être. Le dernier chapitre présente notre proposition de [cadre de la prosocialité robuste](/fr/precis/prosocialite-robuste.html), dont le modèle explicatif reste en développement.
