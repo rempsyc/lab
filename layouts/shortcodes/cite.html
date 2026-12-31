@@ -1,0 +1,17 @@
+{{- /* Hugo preview. Quarto uses the same record with APA citeproc. */ -}}
+{{- $key := .Get 0 -}}
+{{- $ref := index (where hugo.Data.references "id" $key) 0 -}}
+{{- $authors := or $ref.author $ref.editor -}}
+{{- $first := index $authors 0 -}}
+{{- $name := or $first.family $first.literal -}}
+{{- if gt (len $authors) 2 -}}
+  {{- $name = printf "%s et al." $name -}}
+{{- else if eq (len $authors) 2 -}}
+  {{- $name = printf "%s %s %s" $name (cond (eq site.Language.Lang "fr") "et" "and") (index $authors 1).family -}}
+{{- end -}}
+{{- $year := index $ref.issued "date-parts" 0 0 -}}
+{{- $url := $ref.URL -}}
+{{- with $ref.DOI }}{{ $url = printf "https://doi.org/%s" . }}{{ end -}}
+{{- with $url }}<a href="{{ . }}">{{ end -}}
+{{- if eq (.Get 1) "narrative" }}{{ $name }} ({{ $year }}){{ else }}({{ $name }}, {{ $year }}){{ end -}}
+{{- with $url }}</a>{{ end -}}

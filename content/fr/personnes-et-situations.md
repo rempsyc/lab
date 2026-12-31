@@ -20,7 +20,7 @@ Pour le Labo SAGE, cette approche relie la prédiction de l’aide au [cadre pro
 
 Une disposition est une tendance relativement durable; une possibilité offerte par une situation, ou affordance, désigne ce qu’elle permet ou exige. Pouvoir exploiter autrui, rendre une faveur ou dépendre d’un partenaire incertain crée des choix différents.
 
-La [méta-analyse de Thielmann, Spadaro et Balliet (2020)](https://doi.org/10.1037/bul0000217) relie les associations entre personnalité et comportements dans différents jeux économiques aux caractéristiques des situations. Elle invite à préciser la structure de l’interaction avant d’interpréter une association. Elle ne signifie pas qu’un trait prédit toute forme d’aide.
+La méta-analyse de {{< cite thielmann2020 narrative >}} relie les associations entre personnalité et comportements dans différents jeux économiques aux caractéristiques des situations. Elle invite à préciser la structure de l’interaction avant d’interpréter une association. Elle ne signifie pas qu’un trait prédit toute forme d’aide.
 
 ## Familles de prédicteurs utiles
 
@@ -36,11 +36,11 @@ Il n’existe pas de classement universel de ces prédicteurs. Les comparer pour
 
 ## Ce que montrent les données
 
-[Popov et Thielmann (2025)](https://doi.org/10.1111/jopy.12957) testent quatre tendances centrales proposées dans six jeux avec incitations. Les correspondances prédites reçoivent un soutien contrasté. L’étude permet d’évaluer la logique personne–situation sans traiter toutes ses prédictions comme établies.
+{{< cite popov2025 narrative >}} testent quatre tendances centrales proposées dans six jeux avec incitations. Les correspondances prédites reçoivent un soutien contrasté. L’étude permet d’évaluer la logique personne–situation sans traiter toutes ses prédictions comme établies.
 
-[Yelbuz et Thielmann (2026)](https://doi.org/10.1037/pspp0000583) distinguent le don général de la sélectivité entre bénéficiaires et observent des corrélats de personnalité largement différents. La générosité moyenne et sa répartition méritent donc des résultats distincts.
+{{< cite yelbuz2026 narrative >}} distinguent le don général de la sélectivité entre bénéficiaires et observent des corrélats de personnalité largement différents. La générosité moyenne et sa répartition méritent donc des résultats distincts.
 
-Les expériences montrent également qu’une situation peut modifier l’aide. Dans l’étude classique de [Darley et Batson (1973)](https://doi.org/10.1037/h0034449), une plus forte pression temporelle réduisait la probabilité de s’arrêter pour aider. Ce résultat concerne une tâche et un échantillon précis; il ne montre pas que la personnalité est généralement négligeable.
+Les expériences montrent également qu’une situation peut modifier l’aide. Dans l’étude classique de {{< cite darley1973 narrative >}}, une plus forte pression temporelle réduisait la probabilité de s’arrêter pour aider. Ce résultat concerne une tâche et un échantillon précis; il ne montre pas que la personnalité est généralement négligeable.
 
 ## Niveau moyen et profil de réponse
 
@@ -60,7 +60,7 @@ De forts effets situationnels et de modestes corrélations de traits ne détermi
 
 ## Lectures essentielles
 
-- **Thielmann et ses collègues (2020) :** synthèse sur la personnalité et les caractéristiques situationnelles.
-- **Popov et Thielmann (2025) :** test direct, incluant des prédictions peu soutenues.
-- **Yelbuz et Thielmann (2026) :** générosité générale et sélectivité.
-- **Darley et Batson (1973) :** manipulation classique de la pression temporelle.
+- **{{< cite thielmann2020 narrative >}} :** synthèse sur la personnalité et les caractéristiques situationnelles.
+- **{{< cite popov2025 narrative >}} :** test direct, incluant des prédictions peu soutenues.
+- **{{< cite yelbuz2026 narrative >}} :** générosité générale et sélectivité.
+- **{{< cite darley1973 narrative >}} :** manipulation classique de la pression temporelle.

@@ -64,6 +64,11 @@ def read_pages(lang):
 
 
 pages = {lang: read_pages(lang) for lang in ROUTES}
+BIB = ROOT / "data/references.json"
+sources = json.loads(BIB.read_text(encoding="utf8"))
+reference_ids = {source["id"] for source in sources}
+if len(reference_ids) != len(sources):
+    raise ValueError("Duplicate bibliography key")
 WORK.mkdir(parents=True, exist_ok=True)
 image = ROOT / ".tools/manual-poc/fingers.jpg"
 if not PUBLISH and not image.exists():
@@ -104,6 +109,8 @@ def prepare(lang, primer):
     shutil.copy(ROOT / "static/logo.svg", book)
     shutil.copy(ROOT / "static/reading-links.js", book)
     shutil.copy(HERE / "sage.css", book)
+    shutil.copy(HERE / "apa.csl", book)
+    shutil.copy(BIB, book)
     diagram = f"student-project-decision-tree-{lang}"
     shutil.copy(HERE / "spacing.typ", book)
     if not primer:
@@ -133,6 +140,9 @@ logo:
   type: book
   resources: [reading-links.js]
 lang: {lang}
+bibliography: references.json
+csl: apa.csl
+link-citations: true
 book:
   title: {title}
   author: {lab}
@@ -143,7 +153,7 @@ book:
     collapse-level: 1
   chapters:
     - index.qmd
-{parts}
+{parts}    - references.qmd
 number-sections: false
 format:
   html:
@@ -158,6 +168,7 @@ format:
     toc: true
     toc-depth: 2
   typst:
+    citeproc: true
     toc: true
 {style}
 """, encoding="utf8")
@@ -175,6 +186,12 @@ format:
 
     selected = {chapters[k][0] for k in keys}
     targets = {canonical[lang][name]: name for name in selected}
+
+    def citation(match):
+        key, narrative = match.groups()
+        if key not in reference_ids:
+            raise ValueError(f"Unknown reference {key} in {slug}")
+        return f"@{key}" if narrative else f"[@{key}]"
 
     def expand(text):
         # Keep the external keyboard illustration at its source on the public
@@ -209,6 +226,7 @@ format:
         text = re.sub(r'{{< (student_project_tree) (.*?) >}}()', shortcode, text)
         text = re.sub(r'{{< relref "([^"]+?)\.md" >}}',
                       lambda m: "../" + m[1].removesuffix("/_index") + "/", text)
+        text = re.sub(r"{{< cite ([a-z0-9]+)( narrative)? >}}", citation, text)
         if "{{" in text:
             raise ValueError(f"Unhandled shortcode in {slug}")
 
@@ -236,6 +254,12 @@ format:
                   f'::: {{.content-visible when-format="typst"}}\n\n{note}(https://labosage.com/{PRIMER_ROUTES[lang]}/).\n\n:::\n')
     index += actions("index")
     (book / "index.qmd").write_text(index, encoding="utf8")
+    heading = "Références" if fr else "References"
+    (book / "references.qmd").write_text(
+        f"# {heading} {{.unnumbered}}\n" + actions("references") +
+        "~~~{=typst}\n#set par(justify: false, hanging-indent: 1.5em, spacing: 1.3em)\n~~~\n\n"
+        "::: {#refs}\n:::\n",
+        encoding="utf8")
     for key in keys:
         slug, heading, _, body = chapters[key]
         if not PUBLISH:

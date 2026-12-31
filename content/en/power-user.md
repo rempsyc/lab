@@ -9,11 +9,11 @@ reading_time: false
 share: false
 ---
 
-Being a **power user** is about reducing friction. I look for small steps I repeat often, such as typing the same sign-off, hunting for a meeting link, or opening a menu for a command I use every day. In behavioural science, **sludge** refers to unnecessary or excessive friction that makes it harder to get something done. Here, the idea is to notice where those extra steps add up and set up your tools so you can get on with the work. [Read more about sludge in the OECD’s guide](https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/06/fixing-frictions-sludge-audits-around-the-world_1b4bbf1a/5e9bb35c-en.pdf).
+Being a **power user** is about reducing friction. I look for small steps I repeat often, such as typing the same sign-off, hunting for a meeting link, or opening a menu for a command I use every day. In behavioural science, **sludge** refers to unnecessary or excessive friction that makes it harder to get something done {{< cite oecd2024 >}}. Here, the idea is to notice where those extra steps add up and set up your tools so you can get on with the work.
 
 ## Speed reading for the gist
 
-Start with the title, headings, and opening lines. Then [scan for the words](https://www.psychologicalscience.org/journals/pspi/1529100615623267/) that carry the main ideas. You can jump between sections and skip words such as “the” or “a” on this first pass. For example, “sleep,” “students,” and “exam scores” quickly bring the topic to mind. Related concepts can cue one another, an idea from research on [semantic priming](https://doi.org/10.1111/cogs.12007).
+Start with the title, headings, and opening lines {{< cite rayner2016 >}}. Then scan for the words that carry the main ideas. You can jump between sections and skip words such as “the” or “a” on this first pass. For example, “sleep,” “students,” and “exam scores” quickly bring the topic to mind. Related concepts can cue one another, an idea from research on semantic priming {{< cite lerner2012 >}}.
 
 Once you’ve found the passage you need, slow down to check what the author actually claims. A word like “not” or “only” can change the meaning.
 

@@ -1,5 +1,16 @@
 # SAGE Lab manual in Quarto
 
+## Citing a source
+
+The manual and primer share [one CSL JSON library](../data/references.json) in English and French. Add a record once, with a stable lowercase alphanumeric ID. Reuse the same ID in each translation. Keep practical links such as forms, software documentation, and university regulations inline.
+
+- Use `{{< cite dunlosky2013 >}}` for a parenthetical citation.
+- Use `{{< cite dunlosky2013 narrative >}}` when the authors are the subject of the sentence.
+
+The [Hugo shortcode](../layouts/shortcodes/cite.html) provides a simple preview. The Quarto build translates those two forms to `[@dunlosky2013]` and `@dunlosky2013`. Citeproc generates an unnumbered References chapter in each book from the sources cited there. HTML and Typst use the same [APA 7 style](https://github.com/citation-style-language/styles/blob/master/apa.csl), vendored as `apa.csl` under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Author credits are in the style file. Rendering requires no metadata downloads.
+
+The build rejects duplicate and unknown keys, and checks that citations resolve to the book’s bibliography. After editing, check both language versions and the PDF. The standalone Hugo publication records under `content/*/publications/` continue to supply their own BibTeX downloads.
+
 ## Try it on Windows
 
 From PowerShell in the repository, run the following commands.

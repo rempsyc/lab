@@ -16,10 +16,12 @@ class Links(HTMLParser):
         self.refs = []
         self.switch = None
         self.downloads = []
+        self.citations = set()
         self.feed(path.read_text(encoding="utf8"))
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        self.citations.update(a.get("data-cites", "").split())
         if "id" in a:
             self.ids.add(a["id"])
         ref = a.get("href" if tag in ("a", "link") else "src")
@@ -38,13 +40,15 @@ def check_books(site, pages, routes, primer=False):
         other = "en" if lang == "fr" else "fr"
         search = json.loads((folder / "search.json").read_text(encoding="utf8"))
         indexed = {item["href"].split("#")[0] for item in search}
-        for key, (slug, *_) in pages[lang].items():
+        cited = set()
+        for key, (slug, *_) in {**pages[lang], "references": ("references",)}.items():
             name = "index" if key in ("lab-manual", "concept-primers") else slug
             path = folder / (name + ".html")
             doc = documents[path.resolve()] = Links(path)
+            cited.update(doc.citations)
             if path.name not in indexed:
                 raise ValueError(f"Not indexed: {path}")
-            peer = "index" if name == "index" else pages[other][key][0]
+            peer = name if name in ("index", "references") else pages[other][key][0]
             if (folder / doc.switch).resolve() != site / routes[other] / (peer + ".html"):
                 raise ValueError(f"Incorrect language switch on {path}")
             expected = [f"primer-{lang}.pdf" if primer else f"sage-{lang}.pdf"]
@@ -56,6 +60,11 @@ def check_books(site, pages, routes, primer=False):
                 with (folder / pdf).open("rb") as stream:
                     if stream.read(5) != b"%PDF-":
                         raise ValueError(f"Invalid PDF: {pdf}")
+        refs = documents[(folder / "references.html").resolve()]
+        entries = {anchor[4:] for anchor in refs.ids if anchor.startswith("ref-")}
+        if not cited or cited != entries:
+            raise ValueError(f"Bibliography mismatch in {route}: {cited ^ entries}")
+        print(f"Verified {len(entries)} references in {route}")
     for path, doc in documents.items():
         for ref in doc.refs:
             url = urlsplit(ref)
@@ -103,6 +112,9 @@ def install(site, public, pages, routes, canonical, redirects, previous_routes=N
         if not re.search(r'href=["\x27]?[^ >"\x27]*/' + route + r'/["\x27 >]', html):
             raise ValueError(f"Hugo navigation is missing /{route}/")
         shutil.copytree(site / route, public / route, dirs_exist_ok=True)
+        refs = public / route / "references.html"
+        refs.write_text(refs.read_text(encoding="utf8").replace(
+            '<main ', '<main data-pagefind-body ', 1), encoding="utf8")
         if not primer:
             shutil.copy(site / route / f"sage-{lang}.pdf",
                         public / "downloads" / f"sage-lab-manual-{lang}.pdf")

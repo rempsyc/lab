@@ -41,7 +41,7 @@ At UQAR, **[one credit represents about 45 hours](https://www.uqar.ca/app/upload
 
 Study time varies widely. In the [2023 National Survey of Student Engagement](https://uwaterloo.ca/institutional-analysis-planning/sites/default/files/uploads/documents/nsse23-frequencies-and-statistical-comparisons-uwaterloo.pdf), about 18% of first-year Waterloo respondents reported 10 hours or less per week preparing for **all their classes**, and 21% reported more than 30 hours. The survey’s estimated average was 20.3 hours per week (standard deviation about 9.5 hours). These are self-reported estimates across courses at Waterloo. The published table shows how study time varies across respondents. It does not show the grades of students who reported around 20 hours, or whether those reporting more than 30 hours earned higher grades. To see how much preparation you need for a particular UQAR course, check what you can do with the material.
 
-Try explaining a concept without your notes, applying it to a new example, or answering a practice question. [Space those checks across the week](https://doi.org/10.1177/1529100612453266) and use feedback from your first assessments to adjust both your schedule and your study methods.
+Try explaining a concept without your notes, applying it to a new example, or answering a practice question. Space those checks across the week {{< cite dunlosky2013 >}} and use feedback from your first assessments to adjust both your schedule and your study methods.
 
 ### Can an exam cover a chapter that wasn’t discussed in class?
 
@@ -132,6 +132,6 @@ The number of letters and who can write them vary by program or scholarship. For
 
 ## About this FAQ
 
-Studies by [Collier and Morgan](https://eric.ed.gov/?id=EJ787423) and [Jack](https://doi.org/10.1177/0038040715614913) describe how students’ backgrounds shape their understanding of faculty expectations and how they approach instructors. [Bangera and Brownell](https://doi.org/10.1187/cbe.14-06-0099) explain how the way research opportunities are offered can affect access. This FAQ applies those ideas to the undergraduate psychology program at UQAR. For admissions or degree planning decisions, use the official page for your program.
+Studies by {{< cite collier2008 narrative >}} and {{< cite jack2016 narrative >}} describe how students’ backgrounds shape their understanding of faculty expectations and how they approach instructors. {{< cite bangera2014 narrative >}} explain how the way research opportunities are offered can affect access. This FAQ applies those ideas to the undergraduate psychology program at UQAR. For admissions or degree planning decisions, use the official page for your program.
 
 Institutional references checked November 23, 2026.

@@ -26,7 +26,7 @@ Cette distinction est centrale pour les travaux du Labo SAGE sur les interventio
 | Détresse personnelle | Ressentir un malaise centré sur soi devant la souffrance d’autrui | Si le soulagement viendra de l’aide ou du retrait. |
 | Compassion | Se soucier de la souffrance et souhaiter la soulager | La compétence ou un bénéfice réel. |
 
-Le vocabulaire se recoupe selon les traditions. [Singer et Klimecki (2014)](https://doi.org/10.1016/j.cub.2014.06.054) distinguent le partage émotionnel, la détresse et la sollicitude compatissante. [Goetz, Keltner et Simon-Thomas (2010)](https://doi.org/10.1037/a0018807) examinent le profil affectif et évolutif proposé de la compassion. Ces distinctions sont utiles sans constituer un vocabulaire universel.
+Le vocabulaire se recoupe selon les traditions. {{< cite singer2014 narrative >}} distinguent le partage émotionnel, la détresse et la sollicitude compatissante. {{< cite goetz2010 narrative >}} examinent le profil affectif et évolutif proposé de la compassion. Ces distinctions sont utiles sans constituer un vocabulaire universel.
 
 **Illustration :** on peut comprendre l’inquiétude d’un collègue sans l’éprouver, en être bouleversé sans savoir comment répondre, ou offrir une aide réfléchie sans partager la même émotion.
 
@@ -38,21 +38,21 @@ Une corrélation entre sollicitude déclarée et aide n’identifie pas le motif
 
 ## Comment la mesurer
 
-[Davis (1983)](https://doi.org/10.1037/0022-3514.44.1.113) propose une approche multidimensionnelle qui distingue la prise de perspective, la sollicitude empathique, la détresse personnelle et l’imagination narrative. Ces sous-échelles ne sont pas interchangeables.
+{{< cite davis1983 narrative >}} propose une approche multidimensionnelle qui distingue la prise de perspective, la sollicitude empathique, la détresse personnelle et l’imagination narrative. Ces sous-échelles ne sont pas interchangeables.
 
 Utiliser des items ou des tâches distincts pour les processus proposés. Distinguer une déclaration sur l’épisode présent d’un questionnaire portant sur les réactions habituelles. Vérifier si une mesure nommée « compassion » évalue la sollicitude, la détresse, les intentions ou les comportements passés.
 
 Associer les résultats psychologiques à une occasion comportementale pertinente. Documenter les options, les coûts et les résultats pour le bénéficiaire. Les mesures physiologiques ou cérébrales peuvent éclairer une hypothèse de processus, sans remplacer les données comportementales ou les bénéfices pour autrui.
 
-[Eyal, Steffel et Epley (2018)](https://doi.org/10.1037/pspa0000115) distinguent l’imagination du point de vue d’autrui de l’obtention directe d’information. Pour la prise de perspective, distinguer l’effort de compréhension de son exactitude. Si le bénéficiaire peut décrire son expérience, comparer l’inférence à cette description plutôt que de présumer que l’imagination a réussi.
+{{< cite eyal2018 narrative >}} distinguent l’imagination du point de vue d’autrui de l’obtention directe d’information. Pour la prise de perspective, distinguer l’effort de compréhension de son exactitude. Si le bénéficiaire peut décrire son expérience, comparer l’inférence à cette description plutôt que de présumer que l’imagination a réussi.
 
 ## Quelques résultats sur la formation
 
-[Weng et ses collègues (2013)](https://doi.org/10.1177/0956797612469537) observent davantage de redistribution à une victime après une formation à la compassion qu’après une formation à la réévaluation, chez de jeunes adultes en santé. Ce résultat concerne une tâche et une comparaison précises, pas une transformation permanente de toute l’aide.
+{{< cite weng2013 narrative >}} observent davantage de redistribution à une victime après une formation à la compassion qu’après une formation à la réévaluation, chez de jeunes adultes en santé. Ce résultat concerne une tâche et une comparaison précises, pas une transformation permanente de toute l’aide.
 
-[Böckler et ses collègues (2018)](https://doi.org/10.1038/s41598-018-31813-8) observent des effets différents selon le module d’entraînement et selon que le résultat est comportemental ou autodéclaré. Le contenu de la formation et la mesure doivent donc être examinés séparément.
+{{< cite bockler2018 narrative >}} observent des effets différents selon le module d’entraînement et selon que le résultat est comportemental ou autodéclaré. Le contenu de la formation et la mesure doivent donc être examinés séparément.
 
-[Kreplin, Farias et Brazil (2018)](https://doi.org/10.1038/s41598-018-20299-z) montrent que les conclusions sur les effets prosociaux de la méditation dépendent des résultats et des caractéristiques méthodologiques. Le type de pratique, le comparateur et le suivi comptent.
+{{< cite kreplin2018 narrative >}} montrent que les conclusions sur les effets prosociaux de la méditation dépendent des résultats et des caractéristiques méthodologiques. Le type de pratique, le comparateur et le suivi comptent.
 
 ## Questions ouvertes
 

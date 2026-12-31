@@ -55,7 +55,7 @@ We use AI to raise scientific standards, reinvesting time saved in verification,
 
 ## Sharpen the saw
 
-Doing high-quality science requires more than enthusiasm; it requires a mastery of fundamental tools and methods. As Stephen Covey emphasized in *The 7 Habits of Highly Effective People* (Covey, 1989), we must take time to "sharpen the saw"—developing core capabilities that make our primary work more effective and reliable.
+Doing high-quality science requires more than enthusiasm; it requires a mastery of fundamental tools and methods. As Stephen Covey emphasized in *The 7 Habits of Highly Effective People* {{< cite covey1989 >}}, we must take time to "sharpen the saw"—developing core capabilities that make our primary work more effective and reliable.
 
 > *"If I had eight hours to chop down a tree, I’d spend six hours sharpening my axe."*
 > — Attributed to Abraham Lincoln
@@ -74,13 +74,13 @@ High performance in science is not about working until burnout; it is about deli
 
 We encourage lab members to look for ways to constantly improve their personal effectiveness. For shortcuts you can practise during everyday work, see [Become a Power User]({{< relref "power-user.md" >}}). The following books have been particularly influential in shaping our approach to personal management and productivity:
 
-* **High Performance Habits: How Extraordinary People Become That Way** (Burchard, 2017).
+* **High Performance Habits: How Extraordinary People Become That Way** {{< cite burchard2017 >}}.
   Focuses on deliberate habits—such as generating energy, raising necessity, and demonstrating courage—that sustain long-term success without compromising well-being.
-* **The 7 Habits of Highly Effective People** (Covey, 1989).
+* **The 7 Habits of Highly Effective People** {{< cite covey1989 >}}.
   A classic framework for personal integrity, proactivity, prioritizing what matters most, and seeking mutual benefit in collaborative work.
-* **Getting Things Done: The Art of Stress-Free Productivity** (Allen, 2001).
+* **Getting Things Done: The Art of Stress-Free Productivity** {{< cite allen2001 >}}.
   A practical workflow system for capturing tasks, clarifying commitments, and organizing actions to maintain a clear mind and reduce cognitive overload.
-* **Willpower: Rediscovering the Greatest Human Strength** (Baumeister & Tierney, 2011).
+* **Willpower: Rediscovering the Greatest Human Strength** {{< cite baumeister2011 >}}.
   Examines the science of self-control, ego depletion, and how to structure environments and routines to preserve mental energy for what truly matters.
 
 ## Deep work and slow productivity: Cal Newport's influence
@@ -89,13 +89,13 @@ Our lab mentality is strongly influenced by the writings of Cal Newport, whose w
 
 Modern academic life can easily degrade into reactive communication—checking emails, responding to messaging channels, and attending fragmented meetings—at the expense of sustained intellectual focus. We actively resist this trend by adopting principles from Newport's key works:
 
-* **Deep Work: Rules for Focused Success in a Distracted World** (Newport, 2016).
+* **Deep Work: Rules for Focused Success in a Distracted World** {{< cite newport2016 >}}.
   Scientific discovery and rigorous scholarship require long periods of uninterrupted, focused concentration. We protect blocks of time for deep thinking, reading, writing, and complex data analysis.
-* **Slow Productivity: The Lost Art of Accomplishment Without Burnout** (Newport, 2024).
+* **Slow Productivity: The Lost Art of Accomplishment Without Burnout** {{< cite newport2024 >}}.
   We embrace a pace of work that prioritizes doing fewer things, working at a natural intensity, and obsessing over quality. Meaningful scientific contributions are built slowly and deliberately over time.
-* **A World Without Email: Reimagining Work in an Age of Communication Overload** (Newport, 2021).
+* **A World Without Email: Reimagining Work in an Age of Communication Overload** {{< cite newport2021 >}}.
   We aim to structure lab communication intentionally, reducing hyperactive hive-mind messaging so members can spend more time thinking and less time managing inboxes.
-* **So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love** (Newport, 2012).
+* **So Good They Can't Ignore You: Why Skills Trump Passion in the Quest for Work You Love** {{< cite newport2012 >}}.
   We adopt a "craftsman mindset," focusing on acquiring rare and valuable skills through deliberate practice rather than waiting for motivation or passion to strike.
 
 ## Writing and navigating academia
@@ -104,9 +104,9 @@ Writing is not merely a vehicle for reporting finished research; it is the prima
 
 To navigate academic writing and career growth with clarity and purpose, we recommend the following guides:
 
-* **How to Write a Lot: A Practical Guide to Productive Academic Writing** (Silvia, 2007).
+* **How to Write a Lot: A Practical Guide to Productive Academic Writing** {{< cite silvia2007 >}}.
   A concise, practical guide to overcoming writing blocks by establishing regular, non-negotiable writing schedules and treating writing as a routine habit rather than an emotional event.
-* **The Compleat Academic: A Career Guide** (Zanna & Darley, 2004).
+* **The Compleat Academic: A Career Guide** {{< cite darley2004 >}}.
   A comprehensive resource for navigating the academic profession, offering practical advice on grant writing, publishing, teaching, research ethics, and career development.
 
 By combining rigorous quality controls, deliberate skill building, efficient personal habits, deep focus, and sustainable writing practices, we aim to build a research environment where both science and researchers thrive.

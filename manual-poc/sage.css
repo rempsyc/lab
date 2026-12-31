@@ -6,6 +6,9 @@ h1,h2,h3,.sidebar-title { font-weight: 650; letter-spacing: -.025em; }
 .sidebar-item-text.active, #TOC .active, main a { color: inherit !important; }
 .sidebar-item-text.active, #TOC .active { font-weight: bold; border-color: currentColor !important; }
 main a { text-underline-offset: .18em; }
+#refs .csl-entry { overflow-wrap: anywhere; scroll-margin-top: 6rem; }
+#refs .csl-entry + .csl-entry { margin-top: 1em; }
+#refs .csl-entry:target { background-color: rgba(214, 173, 63, .18); }
 /* Keep chapter lists distinct from the sidebar and the section outline. */
 main :is(ul, ol):not(.breadcrumb) > li + li { margin-block-start: .7em; }
 main li > :is(ul, ol) > li + li { margin-block-start: .4em; }
